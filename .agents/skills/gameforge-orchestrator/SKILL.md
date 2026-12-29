@@ -33,7 +33,7 @@ User brief, existing codebase state, target devices, delivery origin constraints
 Verify current official documentation, installed package versions, and applicable `standards/game-architecture-standard.md` rules before making version-dependent changes. Review `docs/research/agent-skills-standard.md` for baseline context.
 
 ## Decision Rules
-Skip unrelated stages only with a written rationale. Never load all 70 skills at once. Route slow games to profiling before rendering edits.
+Skip unrelated stages only with a written rationale. Never load all 75 skills at once. Route slow games to profiling before rendering edits.
 
 ## Step-by-Step Workflow
 1. Classify genre, dimensionality (2D/2.5D/3D), and target devices.
@@ -70,6 +70,11 @@ Validate external inputs/configs scoped to `gameforge-orchestrator` and avoid ha
 - `game-design-document`
 - `browser-game-engine-selector`
 - `game-release-auditor`
+- `procedural-game-generation` (seeded world/level generation & reachability checks)
+- `cloudflare-realtime-game-backend` (Durable Objects WebSocket Hibernation & D1/R2/KV multiplayer)
+- `real-device-game-performance-testing` (physical vs emulation device matrix & benchmark report gates)
+- `data-driven-game-content-pipeline` (versioned JSON content packs & cross-ref validation)
+- `gameplay-ai-behavior-testing` (FSM/BT/Utility AI verification, stuck/oscillation tests & tick budgets)
 
 ## Supporting References
 - [Specialist technical guide](references/specialist-guide.md)

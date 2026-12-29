@@ -50,6 +50,36 @@
       "kitway-platform-integration",
       "cloudflare-game-deployment",
       "game-release-auditor"
+    ],
+    "procedural-generation": [
+      "procedural-game-generation",
+      "game-world-level-design",
+      "data-driven-game-content-pipeline",
+      "game-replay-determinism"
+    ],
+    "cloudflare-multiplayer": [
+      "game-multiplayer-networking",
+      "cloudflare-realtime-game-backend",
+      "browser-game-security",
+      "cloudflare-game-deployment"
+    ],
+    "real-device-perf": [
+      "real-device-game-performance-testing",
+      "game-performance-profiling",
+      "browser-rendering-performance",
+      "mobile-cross-device-optimization"
+    ],
+    "data-driven-content": [
+      "data-driven-game-content-pipeline",
+      "game-save-systems",
+      "game-economy-design",
+      "progressive-game-loading"
+    ],
+    "ai-behavior-debug": [
+      "gameplay-ai-behavior-testing",
+      "game-ai-pathfinding",
+      "game-debugging-diagnostics",
+      "game-performance-profiling"
     ]
   }
 }

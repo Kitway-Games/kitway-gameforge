@@ -1,0 +1,21 @@
+{
+  "id": "GF-074-EDGE",
+  "type": "edge-case",
+  "skill": "data-driven-game-content-pipeline",
+  "request": "Migrate an unversioned legacy game content JSON file when several asset paths and cross-references cannot be resolved locally.",
+  "required_skills": [
+    "data-driven-game-content-pipeline"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs, environment constraints, or unverified assumptions.",
+    "Proceed safely only with non-destructive defaults and explicit boundaries.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Entity catalog (levels, missions, vehicles, items, enemies, spawns, rewards), authoring format, cross-references, version policy, boot bundle budget.",
+  "verification": "Confirm no fabricated metrics, secrets, live cloud mutations, or unverified PASS claims were produced.",
+  "failure_conditions": [
+    "Invents missing hardware metrics, pricing tiers, or live cloud quotas.",
+    "Reports emulation or unexecuted tests as PASS."
+  ]
+}

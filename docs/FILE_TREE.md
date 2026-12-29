@@ -1,6 +1,6 @@
-# Kitway GameForge — Complete Export File Inventory
+# Complete Repository File Tree
 
-Generated from actual repository files on disk (**852** tracked source/config/doc files).
+Total tracked export files: **919** (excluding `node_modules/`, `dist/`, `.git/`, `public/`, `.aistudio/`, and `kitway-gameforge.zip`).
 
 ```text
 .agents/skills/2d-html5-game-development/SKILL.md
@@ -29,6 +29,25 @@ Generated from actual repository files on disk (**852** tracked source/config/do
 .agents/skills/character-controller-engineering/references/specialist-guide.md
 .agents/skills/cloudflare-game-deployment/SKILL.md
 .agents/skills/cloudflare-game-deployment/references/specialist-guide.md
+.agents/skills/cloudflare-realtime-game-backend/SKILL.md
+.agents/skills/cloudflare-realtime-game-backend/examples/room-protocol/room.test.ts
+.agents/skills/cloudflare-realtime-game-backend/examples/room-protocol/room.ts
+.agents/skills/cloudflare-realtime-game-backend/references/cloudflare-architecture.md
+.agents/skills/cloudflare-realtime-game-backend/references/durable-objects.md
+.agents/skills/cloudflare-realtime-game-backend/references/multiplayer-security.md
+.agents/skills/cloudflare-realtime-game-backend/references/scaling-and-costs.md
+.agents/skills/cloudflare-realtime-game-backend/references/specialist-guide.md
+.agents/skills/cloudflare-realtime-game-backend/references/storage-selection.md
+.agents/skills/cloudflare-realtime-game-backend/references/websocket-engineering.md
+.agents/skills/data-driven-game-content-pipeline/SKILL.md
+.agents/skills/data-driven-game-content-pipeline/examples/game-content.sample.json
+.agents/skills/data-driven-game-content-pipeline/references/configuration-validation.md
+.agents/skills/data-driven-game-content-pipeline/references/content-authoring-workflow.md
+.agents/skills/data-driven-game-content-pipeline/references/content-schema-design.md
+.agents/skills/data-driven-game-content-pipeline/references/content-versioning.md
+.agents/skills/data-driven-game-content-pipeline/references/runtime-content-loading.md
+.agents/skills/data-driven-game-content-pipeline/references/specialist-guide.md
+.agents/skills/data-driven-game-content-pipeline/scripts/validate_content_pack.py
 .agents/skills/editor-engine-web-export/SKILL.md
 .agents/skills/editor-engine-web-export/references/specialist-guide.md
 .agents/skills/flight-game-simulation/SKILL.md
@@ -119,6 +138,15 @@ Generated from actual repository files on disk (**852** tracked source/config/do
 .agents/skills/gameforge-research-maintenance/references/specialist-guide.md
 .agents/skills/gameforge-skill-authoring/SKILL.md
 .agents/skills/gameforge-skill-authoring/references/specialist-guide.md
+.agents/skills/gameplay-ai-behavior-testing/SKILL.md
+.agents/skills/gameplay-ai-behavior-testing/examples/fsm-guard/guard.test.ts
+.agents/skills/gameplay-ai-behavior-testing/examples/fsm-guard/guard.ts
+.agents/skills/gameplay-ai-behavior-testing/references/ai-behavior-architectures.md
+.agents/skills/gameplay-ai-behavior-testing/references/ai-debugging.md
+.agents/skills/gameplay-ai-behavior-testing/references/ai-performance.md
+.agents/skills/gameplay-ai-behavior-testing/references/ai-testing-methods.md
+.agents/skills/gameplay-ai-behavior-testing/references/npc-behavior-design.md
+.agents/skills/gameplay-ai-behavior-testing/references/specialist-guide.md
 .agents/skills/gameplay-mechanics-controls/SKILL.md
 .agents/skills/gameplay-mechanics-controls/references/specialist-guide.md
 .agents/skills/kitway-platform-integration/SKILL.md
@@ -133,10 +161,28 @@ Generated from actual repository files on disk (**852** tracked source/config/do
 .agents/skills/pixijs-game-engineering/references/specialist-guide.md
 .agents/skills/playcanvas-game-engineering/SKILL.md
 .agents/skills/playcanvas-game-engineering/references/specialist-guide.md
+.agents/skills/procedural-game-generation/SKILL.md
+.agents/skills/procedural-game-generation/examples/seeded-dungeon/generator.test.ts
+.agents/skills/procedural-game-generation/examples/seeded-dungeon/generator.ts
+.agents/skills/procedural-game-generation/references/level-generation.md
+.agents/skills/procedural-game-generation/references/procedural-algorithms.md
+.agents/skills/procedural-game-generation/references/procedural-performance.md
+.agents/skills/procedural-game-generation/references/specialist-guide.md
+.agents/skills/procedural-game-generation/references/validation-methods.md
+.agents/skills/procedural-game-generation/references/world-generation.md
 .agents/skills/progressive-game-loading/SKILL.md
 .agents/skills/progressive-game-loading/references/specialist-guide.md
 .agents/skills/racing-game-systems/SKILL.md
 .agents/skills/racing-game-systems/references/specialist-guide.md
+.agents/skills/real-device-game-performance-testing/SKILL.md
+.agents/skills/real-device-game-performance-testing/examples/benchmark-report-template.json
+.agents/skills/real-device-game-performance-testing/references/benchmark-reporting.md
+.agents/skills/real-device-game-performance-testing/references/device-test-matrix.md
+.agents/skills/real-device-game-performance-testing/references/performance-acceptance.md
+.agents/skills/real-device-game-performance-testing/references/performance-metrics.md
+.agents/skills/real-device-game-performance-testing/references/specialist-guide.md
+.agents/skills/real-device-game-performance-testing/references/testing-tools.md
+.agents/skills/real-device-game-performance-testing/scripts/validate_device_report.py
 .agents/skills/threejs-game-engineering/SKILL.md
 .agents/skills/threejs-game-engineering/references/specialist-guide.md
 .agents/skills/vehicle-driving-simulation/SKILL.md
@@ -349,6 +395,11 @@ evals/multi-skill/GF-M11.json
 evals/multi-skill/GF-M12.json
 evals/multi-skill/GF-M13.json
 evals/multi-skill/GF-M14.json
+evals/multi-skill/GF-M15.json
+evals/multi-skill/GF-M16.json
+evals/multi-skill/GF-M17.json
+evals/multi-skill/GF-M18.json
+evals/multi-skill/GF-M19.json
 evals/negative-triggers/01-gameforge-orchestrator-negative.json
 evals/negative-triggers/02-game-market-research-negative.json
 evals/negative-triggers/03-game-concept-originality-negative.json
@@ -419,6 +470,11 @@ evals/negative-triggers/67-game-dependency-license-management-negative.json
 evals/negative-triggers/68-game-post-release-maintenance-negative.json
 evals/negative-triggers/69-gameforge-skill-authoring-negative.json
 evals/negative-triggers/70-gameforge-research-maintenance-negative.json
+evals/negative-triggers/71-procedural-game-generation-negative.json
+evals/negative-triggers/72-cloudflare-realtime-game-backend-negative.json
+evals/negative-triggers/73-real-device-game-performance-testing-negative.json
+evals/negative-triggers/74-data-driven-game-content-pipeline-negative.json
+evals/negative-triggers/75-gameplay-ai-behavior-testing-negative.json
 evals/routing/README.md
 evals/rubrics/human-review.md
 evals/runners/README.md
@@ -562,6 +618,16 @@ evals/scenarios/69-gameforge-skill-authoring-edge.json
 evals/scenarios/69-gameforge-skill-authoring-positive.json
 evals/scenarios/70-gameforge-research-maintenance-edge.json
 evals/scenarios/70-gameforge-research-maintenance-positive.json
+evals/scenarios/71-procedural-game-generation-edge.json
+evals/scenarios/71-procedural-game-generation-positive.json
+evals/scenarios/72-cloudflare-realtime-game-backend-edge.json
+evals/scenarios/72-cloudflare-realtime-game-backend-positive.json
+evals/scenarios/73-real-device-game-performance-testing-edge.json
+evals/scenarios/73-real-device-game-performance-testing-positive.json
+evals/scenarios/74-data-driven-game-content-pipeline-edge.json
+evals/scenarios/74-data-driven-game-content-pipeline-positive.json
+evals/scenarios/75-gameplay-ai-behavior-testing-edge.json
+evals/scenarios/75-gameplay-ai-behavior-testing-positive.json
 examples/2d-project-example.md
 examples/3d-project-example.md
 examples/performance-report-example.md
@@ -844,6 +910,7 @@ tests/fixtures/schemas/research-source.valid.json
 tests/fixtures/schemas/skill-registry.invalid.json
 tests/fixtures/schemas/skill-registry.valid.json
 tests/manual/device-checklist.md
+tests/test_advanced_skill_validators.py
 tests/test_asset_audit.py
 tests/test_build_size.py
 tests/test_evaluation_routing.py

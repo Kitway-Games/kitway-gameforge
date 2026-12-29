@@ -1,0 +1,25 @@
+{
+  "id": "GF-075-POS",
+  "type": "positive-trigger",
+  "skill": "gameplay-ai-behavior-testing",
+  "request": "Design and test a patrol/chase/search NPC state machine with hysteresis, stuck detection, oscillation loop detection, and unreachable-target fallback.",
+  "required_skills": [
+    "gameplay-ai-behavior-testing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Activate gameplay-ai-behavior-testing and review its SKILL.md and focused references.",
+    "Apply specialist decision rules and boundary separation vs adjacent skills.",
+    "Run the documented verification script or test suite."
+  ],
+  "required_outputs": "Decision model spec, transition table with hysteresis & fallbacks, headless simulation module, automated anomaly test suite, ring-buffer debug contract.",
+  "verification": "Run guard.test.ts confirming normal transitions, stuck recovery, oscillation detection, unreachable fallback, invalid-edge rejection, and bounded ring buffer.",
+  "failure_conditions": [
+    "Loads all 75 skills unnecessarily.",
+    "Fabricates measurements, prices, URLs, or hardware claims.",
+    "Skips verification checks."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-074-NEG",
+  "type": "negative-trigger",
+  "skill": "data-driven-game-content-pipeline",
+  "request": "I only need help with: fixing mobile landscape CSS safe-area padding. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "data-driven-game-content-pipeline"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate data-driven-game-content-pipeline."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm data-driven-game-content-pipeline was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates data-driven-game-content-pipeline.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "pack_id": "kitway-sample-pack",
+  "content_revision": "2026.12.1",
+  "difficulty_tiers": [
+    {
+      "id": "diff_normal",
+      "name_key": "difficulty.normal.name",
+      "enemy_hp_mult": 1.0,
+      "enemy_speed_mult": 1.0,
+      "reward_mult": 1.0,
+      "time_limit_mult": 1.0
+    },
+    {
+      "id": "diff_hard",
+      "name_key": "difficulty.hard.name",
+      "enemy_hp_mult": 1.4,
+      "enemy_speed_mult": 1.15,
+      "reward_mult": 1.5,
+      "time_limit_mult": 0.9
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh_compact_01",
+      "name_key": "vehicle.compact_01.name",
+      "asset_path": "assets/vehicles/compact_01.glb",
+      "mass_kg": 1180,
+      "max_speed_mps": 38.0,
+      "accel_mps2": 6.4,
+      "brake_mps2": 9.8,
+      "turn_rate_deg_s": 95.0,
+      "unlock_cost": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "itm_repair_kit",
+      "name_key": "item.repair_kit.name",
+      "category": "consumable",
+      "stack_max": 5,
+      "effect_type": "restore_hull_pct",
+      "effect_value": 40
+    }
+  ],
+  "rewards": [
+    {
+      "id": "rew_mission_delivery_01",
+      "coins": 250,
+      "xp": 120,
+      "item_grants": [
+        { "item_id": "itm_repair_kit", "qty": 1 }
+      ]
+    },
+    {
+      "id": "rew_puzzle_grid_01",
+      "coins": 100,
+      "xp": 60,
+      "item_grants": []
+    }
+  ],
+  "enemies": [
+    {
+      "id": "enm_patrol_drone",
+      "archetype": "patrol",
+      "asset_path": "assets/enemies/patrol_drone.glb",
+      "max_hp": 60,
+      "speed_mps": 5.2,
+      "detect_radius_m": 14.0,
+      "score_value": 150
+    }
+  ],
+  "missions": [
+    {
+      "id": "mis_city_delivery_01",
+      "title_key": "mission.city_delivery_01.title",
+      "mode": "simulator",
+      "difficulty_id": "diff_normal",
+      "vehicle_id": "veh_compact_01",
+      "time_limit_sec": 120,
+      "objectives": [
+        { "type": "reach_zone", "target_zone_id": "zone_harbor_dock", "count": 1 }
+      ],
+      "reward_id": "rew_mission_delivery_01"
+    }
+  ],
+  "levels": [
+    {
+      "id": "lvl_grid_puzzle_01",
+      "name_key": "level.grid_puzzle_01.name",
+      "mode": "puzzle",
+      "difficulty_id": "diff_normal",
+      "par_time_sec": 45,
+      "grid": { "cols": 6, "rows": 6 },
+      "spawns": [
+        { "enemy_id": "enm_patrol_drone", "delay_sec": 2.0, "count": 2, "interval_sec": 5.0, "zone_id": "zone_north" }
+      ],
+      "reward_id": "rew_puzzle_grid_01"
+    }
+  ]
+}

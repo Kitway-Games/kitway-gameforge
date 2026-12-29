@@ -1,11 +1,11 @@
 # Kitway GameForge Agent Instructions
 
 Start with `gameforge-orchestrator` for new browser games or multi-stage tasks.
-`.agents/skills/` is the canonical collection of 70 specialist Agent Skills.
+`.agents/skills/` is the canonical collection of 75 specialist Agent Skills.
 
 ## Core Operating Rules
 
-1. **Progressive Disclosure**: Load only the specialist skills relevant to the current task stage. Never load all 70 skills at once.
+1. **Progressive Disclosure**: Load only the specialist skills relevant to the current task stage. Never load all 75 skills at once.
 2. **Evidence First**: Measure baseline performance before optimizing. Never claim FPS, load time, memory, or mobile compatibility without observed evidence.
 3. **Engine Independence**: Select the simplest engine that meets project requirements (Canvas, Phaser, PixiJS, Babylon.js, PlayCanvas, Three.js, or justified web export).
 4. **Standards Compliance**: Consult the relevant `standards/*.md` rules before implementing architecture, physics, rendering, security, or packaging changes.

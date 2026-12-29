@@ -1,0 +1,20 @@
+{
+  "id": "GF-073-NEG",
+  "type": "negative-trigger",
+  "skill": "real-device-game-performance-testing",
+  "request": "I only need help with: writing an Apache-2.0 license notice for a sound effect. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "real-device-game-performance-testing"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate real-device-game-performance-testing."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm real-device-game-performance-testing was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates real-device-game-performance-testing.",
+    "Modifies unrelated game systems."
+  ]
+}

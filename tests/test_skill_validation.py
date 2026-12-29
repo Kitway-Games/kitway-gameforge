@@ -6,8 +6,8 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 from validate_skills import check_skill, validate, EXPECTED
 
 class TestSkillValidation(unittest.TestCase):
-    def test_all_70_canonical_skills_valid(self):
-        self.assertEqual(len(EXPECTED), 70)
+    def test_all_75_canonical_skills_valid(self):
+        self.assertEqual(len(EXPECTED), 75)
         self.assertEqual(validate(), [])
 
     def test_rejects_bad_name(self):

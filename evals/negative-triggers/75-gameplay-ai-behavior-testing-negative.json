@@ -1,0 +1,20 @@
+{
+  "id": "GF-075-NEG",
+  "type": "negative-trigger",
+  "skill": "gameplay-ai-behavior-testing",
+  "request": "I only need help with: writing OpenGraph meta tags for a game landing page. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "gameplay-ai-behavior-testing"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate gameplay-ai-behavior-testing."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm gameplay-ai-behavior-testing was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates gameplay-ai-behavior-testing.",
+    "Modifies unrelated game systems."
+  ]
+}

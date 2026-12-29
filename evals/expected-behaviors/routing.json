@@ -1210,5 +1210,138 @@
     "forbidden": [
       "game-market-research"
     ]
+  },
+  "GF-071-POS": {
+    "required": [
+      "procedural-game-generation"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-071-NEG": {
+    "required": [],
+    "forbidden": [
+      "procedural-game-generation"
+    ]
+  },
+  "GF-072-POS": {
+    "required": [
+      "cloudflare-realtime-game-backend"
+    ],
+    "forbidden": [
+      "game-2d-asset-pipeline",
+      "blender-game-asset-workflow"
+    ]
+  },
+  "GF-072-NEG": {
+    "required": [],
+    "forbidden": [
+      "cloudflare-realtime-game-backend"
+    ]
+  },
+  "GF-073-POS": {
+    "required": [
+      "real-device-game-performance-testing"
+    ],
+    "forbidden": [
+      "game-economy-design",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-073-NEG": {
+    "required": [],
+    "forbidden": [
+      "real-device-game-performance-testing"
+    ]
+  },
+  "GF-074-POS": {
+    "required": [
+      "data-driven-game-content-pipeline"
+    ],
+    "forbidden": [
+      "game-material-shader-engineering",
+      "game-audio-engineering"
+    ]
+  },
+  "GF-074-NEG": {
+    "required": [],
+    "forbidden": [
+      "data-driven-game-content-pipeline"
+    ]
+  },
+  "GF-075-POS": {
+    "required": [
+      "gameplay-ai-behavior-testing"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-075-NEG": {
+    "required": [],
+    "forbidden": [
+      "gameplay-ai-behavior-testing"
+    ]
+  },
+  "GF-M15": {
+    "required": [
+      "procedural-game-generation",
+      "data-driven-game-content-pipeline",
+      "game-world-level-design"
+    ],
+    "forbidden": [
+      "cloudflare-realtime-game-backend",
+      "game-page-seo-metadata"
+    ]
+  },
+  "GF-M16": {
+    "required": [
+      "cloudflare-realtime-game-backend",
+      "game-multiplayer-networking",
+      "browser-game-security",
+      "cloudflare-game-deployment"
+    ],
+    "forbidden": [
+      "blender-game-asset-workflow",
+      "game-2d-asset-pipeline"
+    ]
+  },
+  "GF-M17": {
+    "required": [
+      "real-device-game-performance-testing",
+      "game-performance-profiling",
+      "browser-rendering-performance",
+      "mobile-cross-device-optimization"
+    ],
+    "forbidden": [
+      "game-economy-design",
+      "game-localization"
+    ]
+  },
+  "GF-M18": {
+    "required": [
+      "data-driven-game-content-pipeline",
+      "game-save-systems",
+      "game-economy-design"
+    ],
+    "forbidden": [
+      "gameplay-ai-behavior-testing",
+      "game-vfx-particles"
+    ]
+  },
+  "GF-M19": {
+    "required": [
+      "gameplay-ai-behavior-testing",
+      "game-ai-pathfinding",
+      "game-debugging-diagnostics",
+      "game-performance-profiling"
+    ],
+    "forbidden": [
+      "cloudflare-realtime-game-backend",
+      "game-page-seo-metadata"
+    ]
   }
 }

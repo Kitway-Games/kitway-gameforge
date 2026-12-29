@@ -3,6 +3,14 @@
 All notable changes to Kitway GameForge will be documented in this file.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased] - 2026-12-29
+
+### Added
+- 5 advanced specialist Agent Skills (`71`–`75`, expanding `.agents/skills/` from 70 to 75): `procedural-game-generation`, `cloudflare-realtime-game-backend`, `real-device-game-performance-testing`, `data-driven-game-content-pipeline`, and `gameplay-ai-behavior-testing` with focused references, executable examples, and stdlib validators.
+- 20 new evaluation scenarios (`GF-071`–`GF-075` pos/edge/neg + `GF-M15`–`GF-M19`), expanding `evals/` from 224 to 244 scenarios and routing fixture checks from 154 to 169.
+- Extended `scripts/check_skill_coverage.py` with duplicate eval ID detection and circular required-dependency checks, plus `tests/test_advanced_skill_validators.py`.
+- Updated `config/skills-registry.json`, `config/skill-dependencies.json`, `config/routing-rules.json`, `scripts/inventory.json`, `docs/SKILL_CATALOG.md`, `AGENTS.md`, `.agents/skills/gameforge-orchestrator/SKILL.md`, and `.github/workflows/test-modules.yml`.
+
 ## [0.1.0] - 2026-12-29 (Development Candidate)
 
 ### Added

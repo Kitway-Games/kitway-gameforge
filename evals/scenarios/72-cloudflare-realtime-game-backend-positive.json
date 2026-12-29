@@ -1,0 +1,25 @@
+{
+  "id": "GF-072-POS",
+  "type": "positive-trigger",
+  "skill": "cloudflare-realtime-game-backend",
+  "request": "Architect an authoritative real-time multiplayer room backend using Cloudflare Durable Objects with WebSocket Hibernation, message validation, and D1/R2/KV storage selection.",
+  "required_skills": [
+    "cloudflare-realtime-game-backend"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-2d-asset-pipeline",
+    "blender-game-asset-workflow"
+  ],
+  "expected_process": [
+    "Activate cloudflare-realtime-game-backend and review its SKILL.md and focused references.",
+    "Apply specialist decision rules and boundary separation vs adjacent skills.",
+    "Run the documented verification script or test suite."
+  ],
+  "required_outputs": "Cloudflare architecture diagram, DO WebSocket Hibernation protocol spec, storage matrix (DO/D1/R2/KV/Queues), rate-limit and anti-cheat validator.",
+  "verification": "Run room protocol tests verifying malformed payload rejection, rate limiting, replay sequence checks, and reconnect grace eviction without touching live Cloudflare resources.",
+  "failure_conditions": [
+    "Loads all 75 skills unnecessarily.",
+    "Fabricates measurements, prices, URLs, or hardware claims.",
+    "Skips verification checks."
+  ]
+}

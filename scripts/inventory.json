@@ -68,5 +68,10 @@
   "game-dependency-license-management",
   "game-post-release-maintenance",
   "gameforge-skill-authoring",
-  "gameforge-research-maintenance"
+  "gameforge-research-maintenance",
+  "procedural-game-generation",
+  "cloudflare-realtime-game-backend",
+  "real-device-game-performance-testing",
+  "data-driven-game-content-pipeline",
+  "gameplay-ai-behavior-testing"
 ]

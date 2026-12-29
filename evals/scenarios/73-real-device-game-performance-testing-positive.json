@@ -1,0 +1,25 @@
+{
+  "id": "GF-073-POS",
+  "type": "positive-trigger",
+  "skill": "real-device-game-performance-testing",
+  "request": "Create a real-device browser game performance test matrix and validate a 60 FPS acceptance benchmark report across Android, iPhone, tablet, and desktop tiers.",
+  "required_skills": [
+    "real-device-game-performance-testing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-economy-design",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Activate real-device-game-performance-testing and review its SKILL.md and focused references.",
+    "Apply specialist decision rules and boundary separation vs adjacent skills.",
+    "Run the documented verification script or test suite."
+  ],
+  "required_outputs": "Device matrix with explicit VERIFIED/FAILED/NOT VERIFIED rows, validated benchmark JSON report, acceptance verdict, and handoff list.",
+  "verification": "Validate report JSON with validate_device_report.py confirming honest capture_mode, percentile ordering, and zero emulation-as-physical pass claims.",
+  "failure_conditions": [
+    "Loads all 75 skills unnecessarily.",
+    "Fabricates measurements, prices, URLs, or hardware claims.",
+    "Skips verification checks."
+  ]
+}

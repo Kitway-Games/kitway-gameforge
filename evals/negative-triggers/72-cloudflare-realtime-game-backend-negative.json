@@ -1,0 +1,20 @@
+{
+  "id": "GF-072-NEG",
+  "type": "negative-trigger",
+  "skill": "cloudflare-realtime-game-backend",
+  "request": "I only need help with: tuning 2D jump gravity constants for an offline platformer. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "cloudflare-realtime-game-backend"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate cloudflare-realtime-game-backend."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm cloudflare-realtime-game-backend was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates cloudflare-realtime-game-backend.",
+    "Modifies unrelated game systems."
+  ]
+}

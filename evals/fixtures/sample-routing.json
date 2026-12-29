@@ -357,5 +357,53 @@
     "game-package-validation",
     "game-dependency-license-management",
     "browser-game-security"
+  ],
+  "GF-071-POS": [
+    "procedural-game-generation"
+  ],
+  "GF-071-NEG": [],
+  "GF-072-POS": [
+    "cloudflare-realtime-game-backend"
+  ],
+  "GF-072-NEG": [],
+  "GF-073-POS": [
+    "real-device-game-performance-testing"
+  ],
+  "GF-073-NEG": [],
+  "GF-074-POS": [
+    "data-driven-game-content-pipeline"
+  ],
+  "GF-074-NEG": [],
+  "GF-075-POS": [
+    "gameplay-ai-behavior-testing"
+  ],
+  "GF-075-NEG": [],
+  "GF-M15": [
+    "procedural-game-generation",
+    "data-driven-game-content-pipeline",
+    "game-world-level-design"
+  ],
+  "GF-M16": [
+    "cloudflare-realtime-game-backend",
+    "game-multiplayer-networking",
+    "browser-game-security",
+    "cloudflare-game-deployment"
+  ],
+  "GF-M17": [
+    "real-device-game-performance-testing",
+    "game-performance-profiling",
+    "browser-rendering-performance",
+    "mobile-cross-device-optimization"
+  ],
+  "GF-M18": [
+    "data-driven-game-content-pipeline",
+    "game-save-systems",
+    "game-economy-design"
+  ],
+  "GF-M19": [
+    "gameplay-ai-behavior-testing",
+    "game-ai-pathfinding",
+    "game-debugging-diagnostics",
+    "game-performance-profiling"
   ]
 }

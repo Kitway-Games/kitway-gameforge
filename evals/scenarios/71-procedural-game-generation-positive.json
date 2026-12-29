@@ -1,0 +1,25 @@
+{
+  "id": "GF-071-POS",
+  "type": "positive-trigger",
+  "skill": "procedural-game-generation",
+  "request": "Build a deterministic seeded dungeon generator with room placement, corridor connection, and automated reachability verification across 50 seeds.",
+  "required_skills": [
+    "procedural-game-generation"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Activate procedural-game-generation and review its SKILL.md and focused references.",
+    "Apply specialist decision rules and boundary separation vs adjacent skills.",
+    "Run the documented verification script or test suite."
+  ],
+  "required_outputs": "Deterministic generator spec, seeded PRNG module, reachability/validity checks, multi-seed fuzz test suite.",
+  "verification": "Run seeded generator tests verifying identical outputs per seed, BFS reachability across 50 seeds, and rejection of unsafe dimensions.",
+  "failure_conditions": [
+    "Loads all 75 skills unnecessarily.",
+    "Fabricates measurements, prices, URLs, or hardware claims.",
+    "Skips verification checks."
+  ]
+}

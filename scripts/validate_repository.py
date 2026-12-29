@@ -82,7 +82,9 @@ def main() -> int:
         if len(errors) > 40:
             print(f"... and {len(errors) - 40} more errors")
     else:
-        print("PASS: static repository checks (70 skills, 30 standards, 10 engines, 30 blueprints, 12 templates, 12 benchmarks, 224 evals, JSON, links, secrets)")
+        skills_count = len([d for d in (ROOT / ".agents" / "skills").iterdir() if d.is_dir()])
+        evals_count = sum(len(list((ROOT / "evals" / f).glob("*.json"))) for f in ("scenarios", "negative-triggers", "multi-skill"))
+        print(f"PASS: static repository checks ({skills_count} skills, 30 standards, 10 engines, 30 blueprints, 12 templates, 12 benchmarks, {evals_count} evals, JSON, links, secrets)")
 
     comp = subprocess.run([sys.executable, "-m", "compileall", "-q", "scripts", "tests", "tools", "benchmarks"], cwd=ROOT)
     print("PASS: Python compileall" if comp.returncode == 0 else "FAIL: Python compileall")

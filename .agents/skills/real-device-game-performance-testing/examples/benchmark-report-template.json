@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "build_id": "UNRECORDED",
+    "scenario": "steady-state-peak-load",
+    "capture_date": "NOT VERIFIED",
+    "capture_mode": "emulation",
+    "acceptance_tier": "60fps"
+  },
+  "device": {
+    "device_name": "NOT VERIFIED",
+    "tier": "mid-range",
+    "os": "NOT VERIFIED",
+    "os_version": "NOT VERIFIED",
+    "browser": "NOT VERIFIED",
+    "browser_version": "NOT VERIFIED",
+    "viewport_css": "NOT VERIFIED",
+    "dpr": null,
+    "canvas_resolution": "NOT VERIFIED",
+    "power_state": "unknown"
+  },
+  "run_config": {
+    "warmup_seconds": 30,
+    "duration_seconds": 180,
+    "cache_state": "warm",
+    "repeat_count": 3,
+    "visibility_interruptions": 0
+  },
+  "metrics": {
+    "avg_fps": null,
+    "p50_frame_ms": null,
+    "p95_frame_ms": null,
+    "p99_frame_ms": null,
+    "max_frame_ms": null,
+    "dropped_frame_pct": null,
+    "long_task_count": null,
+    "worst_long_task_ms": null,
+    "input_latency_p95_ms": null,
+    "load_time_ms": null
+  },
+  "memory_notes": "NOT VERIFIED (performance.memory is non-standard Chromium-only diagnostics).",
+  "limitations": [
+    "Template only: no physical or emulated measurements recorded yet.",
+    "Do not mark physical-device acceptance PASS until captured on real target hardware."
+  ],
+  "claims_physical_device_pass": false,
+  "verdict": "NOT VERIFIED"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "GF-074-POS",
+  "type": "positive-trigger",
+  "skill": "data-driven-game-content-pipeline",
+  "request": "Move hardcoded racing vehicles, simulator missions, puzzle levels, enemies, and rewards into a validated, versioned JSON content pipeline.",
+  "required_skills": [
+    "data-driven-game-content-pipeline"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-material-shader-engineering",
+    "game-audio-engineering"
+  ],
+  "expected_process": [
+    "Activate data-driven-game-content-pipeline and review its SKILL.md and focused references.",
+    "Apply specialist decision rules and boundary separation vs adjacent skills.",
+    "Run the documented verification script or test suite."
+  ],
+  "required_outputs": "Versioned content pack schema, sample JSON pack, stdlib validator catching duplicates/broken refs/bad bounds, versioning policy, and lazy loader pattern.",
+  "verification": "Validate sample pack with validate_content_pack.py and confirm negative fixtures (duplicate ID, missing ref, traversal path, bad bounds) fail loudly.",
+  "failure_conditions": [
+    "Loads all 75 skills unnecessarily.",
+    "Fabricates measurements, prices, URLs, or hardware claims.",
+    "Skips verification checks."
+  ]
+}

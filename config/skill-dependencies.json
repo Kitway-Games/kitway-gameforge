@@ -563,6 +563,46 @@
         "browser-game-engine-selector",
         "browser-compatibility-testing"
       ]
+    },
+    "procedural-game-generation": {
+      "required": [],
+      "recommended": [
+        "game-world-level-design",
+        "game-world-streaming",
+        "game-replay-determinism"
+      ]
+    },
+    "cloudflare-realtime-game-backend": {
+      "required": [],
+      "recommended": [
+        "game-multiplayer-networking",
+        "browser-game-security",
+        "cloudflare-game-deployment"
+      ]
+    },
+    "real-device-game-performance-testing": {
+      "required": [],
+      "recommended": [
+        "game-performance-profiling",
+        "browser-rendering-performance",
+        "mobile-cross-device-optimization"
+      ]
+    },
+    "data-driven-game-content-pipeline": {
+      "required": [],
+      "recommended": [
+        "game-save-systems",
+        "game-economy-design",
+        "procedural-game-generation"
+      ]
+    },
+    "gameplay-ai-behavior-testing": {
+      "required": [],
+      "recommended": [
+        "game-ai-pathfinding",
+        "game-replay-determinism",
+        "game-debugging-diagnostics"
+      ]
     }
   }
 }

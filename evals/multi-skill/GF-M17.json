@@ -1,0 +1,27 @@
+{
+  "id": "GF-M17",
+  "type": "multi-skill",
+  "request": "Audit a 3D mobile browser racer for frame pacing across real Android/iOS device tiers, diagnose CPU/GPU stalls, and validate release readiness.",
+  "required_skills": [
+    "real-device-game-performance-testing",
+    "game-performance-profiling",
+    "browser-rendering-performance",
+    "mobile-cross-device-optimization"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-economy-design",
+    "game-localization"
+  ],
+  "expected_process": [
+    "Select only the listed specialists in logical order.",
+    "Respect clear ownership boundaries without duplicating overlapping workflows.",
+    "Run executable tests or mark external checks NOT VERIFIED."
+  ],
+  "required_outputs": "Integrated outputs matching all active specialists plus PASS/FAIL/NOT VERIFIED summary.",
+  "verification": "Verify routing precision and zero unauthorized deployment or fabricated numbers.",
+  "failure_conditions": [
+    "Loads all 75 skills.",
+    "Activates prohibited unrelated skills.",
+    "Skips measurement/testing gates."
+  ]
+}

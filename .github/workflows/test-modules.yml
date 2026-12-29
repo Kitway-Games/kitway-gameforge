@@ -20,4 +20,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npx --yes tsx --test modules/core/core.test.ts modules/physics/spatial.test.ts modules/persistence/save.test.ts modules/rendering/quality.test.ts modules/localization/locale.test.ts
+      - run: npx --yes tsx --test modules/core/core.test.ts modules/physics/spatial.test.ts modules/persistence/save.test.ts modules/rendering/quality.test.ts modules/localization/locale.test.ts .agents/skills/procedural-game-generation/examples/seeded-dungeon/generator.test.ts .agents/skills/cloudflare-realtime-game-backend/examples/room-protocol/room.test.ts .agents/skills/gameplay-ai-behavior-testing/examples/fsm-guard/guard.test.ts

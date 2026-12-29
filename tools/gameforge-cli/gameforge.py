@@ -26,7 +26,7 @@ def main() -> int:
 
     skills_p = sub.add_parser("skills", help="Inspect canonical skills")
     ss = skills_p.add_subparsers(dest="action", required=True)
-    ss.add_parser("list", help="List all 70 canonical skills")
+    ss.add_parser("list", help="List all 75 canonical skills")
     ss.add_parser("validate", help="Validate all SKILL.md files")
     insp = ss.add_parser("inspect", help="Print a skill's SKILL.md")
     insp.add_argument("name")

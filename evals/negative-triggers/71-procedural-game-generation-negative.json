@@ -1,0 +1,20 @@
+{
+  "id": "GF-071-NEG",
+  "type": "negative-trigger",
+  "skill": "procedural-game-generation",
+  "request": "I only need help with: updating favicon PNG sizes in index.html. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "procedural-game-generation"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate procedural-game-generation."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm procedural-game-generation was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates procedural-game-generation.",
+    "Modifies unrelated game systems."
+  ]
+}

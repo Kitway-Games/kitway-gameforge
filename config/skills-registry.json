@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "collection": "kitway-gameforge",
-  "count": 70,
+  "count": 75,
   "skills": [
     {
       "id": "gameforge-orchestrator",
@@ -2573,6 +2573,196 @@
       "skill_path": ".agents/skills/gameforge-research-maintenance/SKILL.md",
       "guide_path": ".agents/skills/gameforge-research-maintenance/references/specialist-guide.md",
       "verification": "Confirm all source records conform to schemas/research-source.schema.json and link properly."
+    },
+    {
+      "id": "procedural-game-generation",
+      "number": 71,
+      "title": "Procedural Game Generation",
+      "version": "0.1.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "procedural generation",
+          "seeded level generator",
+          "procedural dungeon",
+          "noise terrain",
+          "wave function collapse",
+          "reproducible random world"
+        ],
+        "exclude": [
+          "Cloudflare Durable Objects",
+          "sprite atlas compression",
+          "SEO metadata tags"
+        ]
+      },
+      "inputs": "Genre, target grid/world dimensions, seed policy, difficulty constraints, playability invariants, frame/memory budget.",
+      "outputs": "Deterministic generator spec, seeded PRNG module, reachability/validity checks, multi-seed fuzz test suite.",
+      "dependencies": [],
+      "optional": [
+        "game-world-level-design",
+        "game-world-streaming",
+        "game-replay-determinism",
+        "data-driven-game-content-pipeline"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/agent-skills-standard.md",
+      "skill_path": ".agents/skills/procedural-game-generation/SKILL.md",
+      "guide_path": ".agents/skills/procedural-game-generation/references/specialist-guide.md",
+      "verification": "Run seeded generator tests verifying identical outputs per seed, BFS reachability across 50 seeds, and rejection of unsafe dimensions."
+    },
+    {
+      "id": "cloudflare-realtime-game-backend",
+      "number": 72,
+      "title": "Cloudflare Realtime Game Backend",
+      "version": "0.1.0",
+      "group": "E",
+      "category": "Data, Security & Platform",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Cloudflare Durable Objects",
+          "WebSocket Hibernation API",
+          "realtime multiplayer backend",
+          "authoritative game room",
+          "Turnstile multiplayer anti-abuse",
+          "D1 R2 KV game storage"
+        ],
+        "exclude": [
+          "single-player CSS layout",
+          "Blender UV unwrapping",
+          "local canvas particle emitter"
+        ]
+      },
+      "inputs": "Concurrency target, room lifecycle rules, authoritative tick rate, storage needs (ephemeral vs persistent), abuse threats, cost constraints.",
+      "outputs": "Cloudflare architecture diagram, DO WebSocket Hibernation protocol spec, storage matrix (DO/D1/R2/KV/Queues), rate-limit and anti-cheat validator.",
+      "dependencies": [],
+      "optional": [
+        "game-multiplayer-networking",
+        "browser-game-security",
+        "cloudflare-game-deployment",
+        "kitway-platform-integration"
+      ],
+      "standard": "standards/game-security-standard.md",
+      "research": "docs/research/cloudflare-game-delivery.md",
+      "skill_path": ".agents/skills/cloudflare-realtime-game-backend/SKILL.md",
+      "guide_path": ".agents/skills/cloudflare-realtime-game-backend/references/specialist-guide.md",
+      "verification": "Run room protocol tests verifying malformed payload rejection, rate limiting, replay sequence checks, and reconnect grace eviction without touching live Cloudflare resources."
+    },
+    {
+      "id": "real-device-game-performance-testing",
+      "number": 73,
+      "title": "Real-Device Game Performance Testing",
+      "version": "0.1.0",
+      "group": "F",
+      "category": "Testing & Release",
+      "status": "active",
+      "activation": {
+        "include": [
+          "real device performance testing",
+          "phone frame pacing audit",
+          "mobile thermal throttling test",
+          "device test matrix",
+          "browser game benchmark report",
+          "emulation vs physical device"
+        ],
+        "exclude": [
+          "Cloudflare DNS routing",
+          "game economy reward math",
+          "FSM patrol guard design"
+        ]
+      },
+      "inputs": "Build URL/version, target device tiers (low/mid/flagship mobile, tablet, desktop), gameplay scenario, acceptance tier (30/60/90/120 Hz/sim-heavy), capture mode.",
+      "outputs": "Device matrix with explicit VERIFIED/FAILED/NOT VERIFIED rows, validated benchmark JSON report, acceptance verdict, and handoff list.",
+      "dependencies": [],
+      "optional": [
+        "game-performance-profiling",
+        "browser-rendering-performance",
+        "mobile-cross-device-optimization",
+        "browser-compatibility-testing"
+      ],
+      "standard": "standards/mobile-device-matrix.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/real-device-game-performance-testing/SKILL.md",
+      "guide_path": ".agents/skills/real-device-game-performance-testing/references/specialist-guide.md",
+      "verification": "Validate report JSON with validate_device_report.py confirming honest capture_mode, percentile ordering, and zero emulation-as-physical pass claims."
+    },
+    {
+      "id": "data-driven-game-content-pipeline",
+      "number": 74,
+      "title": "Data-Driven Game Content Pipeline",
+      "version": "0.1.0",
+      "group": "K",
+      "category": "Production Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "data-driven game content",
+          "content schema design",
+          "game JSON content validation",
+          "content pack versioning",
+          "externalize levels missions vehicles",
+          "runtime content catalog"
+        ],
+        "exclude": [
+          "WebGL shader compilation",
+          "player cloud save encryption",
+          "procedural noise octaves"
+        ]
+      },
+      "inputs": "Entity catalog (levels, missions, vehicles, items, enemies, spawns, rewards), authoring format, cross-references, version policy, boot bundle budget.",
+      "outputs": "Versioned content pack schema, sample JSON pack, stdlib validator catching duplicates/broken refs/bad bounds, versioning policy, and lazy loader pattern.",
+      "dependencies": [],
+      "optional": [
+        "game-save-systems",
+        "game-economy-design",
+        "procedural-game-generation",
+        "progressive-game-loading"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/agent-skills-standard.md",
+      "skill_path": ".agents/skills/data-driven-game-content-pipeline/SKILL.md",
+      "guide_path": ".agents/skills/data-driven-game-content-pipeline/references/specialist-guide.md",
+      "verification": "Validate sample pack with validate_content_pack.py and confirm negative fixtures (duplicate ID, missing ref, traversal path, bad bounds) fail loudly."
+    },
+    {
+      "id": "gameplay-ai-behavior-testing",
+      "number": 75,
+      "title": "Gameplay AI Behavior Testing",
+      "version": "0.1.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "gameplay AI behavior",
+          "NPC state machine testing",
+          "behavior tree debugging",
+          "AI stuck oscillation loop",
+          "traffic racing AI tick budget",
+          "deterministic AI simulation test"
+        ],
+        "exclude": [
+          "LLM chatbot prompt tuning",
+          "Cloudflare R2 CORS headers",
+          "GLTF mesh decimation"
+        ]
+      },
+      "inputs": "Agent archetypes, decision architecture (FSM/HSM/BT/Utility/GOAP), sensor interface, tick budget, failure invariants (stuck/oscillation/unreachable timeouts).",
+      "outputs": "Decision model spec, transition table with hysteresis & fallbacks, headless simulation module, automated anomaly test suite, ring-buffer debug contract.",
+      "dependencies": [],
+      "optional": [
+        "game-ai-pathfinding",
+        "game-replay-determinism",
+        "game-debugging-diagnostics",
+        "game-performance-profiling"
+      ],
+      "standard": "standards/physics-simulation-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/gameplay-ai-behavior-testing/SKILL.md",
+      "guide_path": ".agents/skills/gameplay-ai-behavior-testing/references/specialist-guide.md",
+      "verification": "Run guard.test.ts confirming normal transitions, stuck recovery, oscillation detection, unreachable fallback, invalid-edge rejection, and bounded ring buffer."
     }
   ]
 }
