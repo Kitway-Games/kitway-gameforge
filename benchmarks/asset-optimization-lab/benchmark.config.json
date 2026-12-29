@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "asset-optimization-lab",
+  "title": "Asset Optimization Lab",
+  "status": "runnable-locally",
+  "baseline_recorded": false,
+  "requires_engine_install": false
+}

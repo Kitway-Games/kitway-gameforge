@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a reproducible bug in skills, scripts, modules, or templates.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Commit SHA, OS, Python, Node, browser/device.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true

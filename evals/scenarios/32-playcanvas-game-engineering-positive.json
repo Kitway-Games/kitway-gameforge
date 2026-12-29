@@ -1,0 +1,27 @@
+{
+  "id": "GF-032-POS",
+  "type": "positive-trigger",
+  "skill": "playcanvas-game-engineering",
+  "request": "Help me with PlayCanvas for an original Kitway browser game project: Build compact, fast-loading PlayCanvas engine-only or editor-exported 3D games with entities, components, batching, and asset registries.",
+  "required_skills": [
+    "playcanvas-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Create graphics device preferring WebGL2 (optional WebGPU feature-detect) and register only required component systems.",
+    "Build modular Entities and Script/Component update hooks with deterministic cleanup on destroy.",
+    "Use `app.assets` / container loading with progress tracking and error callbacks.",
+    "Configure static/dynamic BatchGroups for repeated props and share Material instances.",
+    "Call `app.destroy()` and remove resize/input listeners cleanly during teardown."
+  ],
+  "required_outputs": "Modular PlayCanvas runtime code, batching config, clean teardown hooks.",
+  "verification": "Verify zero unused component systems bundled, asset load error recovery, and resize scaling.",
+  "failure_conditions": [
+    "Check PlayCanvas engine (MIT) vs Editor account/export licensing before team adoption.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

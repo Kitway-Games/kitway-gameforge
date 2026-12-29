@@ -1,0 +1,20 @@
+{
+  "id": "GF-064-NEG",
+  "type": "negative-trigger",
+  "skill": "game-replay-determinism",
+  "request": "I only need help with: CSS layout. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-replay-determinism"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-replay-determinism."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-replay-determinism was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-replay-determinism.",
+    "Modifies unrelated game systems."
+  ]
+}

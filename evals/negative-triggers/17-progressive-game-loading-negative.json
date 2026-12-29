@@ -1,0 +1,20 @@
+{
+  "id": "GF-017-NEG",
+  "type": "negative-trigger",
+  "skill": "progressive-game-loading",
+  "request": "I only need help with: vehicle steering curve. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "progressive-game-loading"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate progressive-game-loading."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm progressive-game-loading was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates progressive-game-loading.",
+    "Modifies unrelated game systems."
+  ]
+}

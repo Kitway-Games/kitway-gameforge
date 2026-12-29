@@ -1,0 +1,27 @@
+{
+  "id": "GF-005-POS",
+  "type": "positive-trigger",
+  "skill": "browser-game-engine-selector",
+  "request": "Help me with choose engine for an original Kitway browser game project: Select the simplest capable browser engine using requirements, licensing, bundle trade-offs, and vertical-slice evidence.",
+  "required_skills": [
+    "browser-game-engine-selector"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "List mandatory features (physics, skeletal animation, tilemaps, glTF extensions, UI, WebGPU).",
+    "Shortlist 2-3 candidates from config/engine-selection.json.",
+    "Verify runtime license vs editor license and current browser compatibility.",
+    "For ambiguous 3D projects, build an identical micro-vertical-slice on the top 2 candidates.",
+    "Record decision matrix, trade-offs, fallback plan, and explicit unverified metrics."
+  ],
+  "required_outputs": "ADR/decision matrix, selected engine rationale, rejected alternatives, known risks.",
+  "verification": "Confirm chosen engine supports required export format, codecs, and target browsers via official docs or slice.",
+  "failure_conditions": [
+    "Do not claim exact KB sizes without actually bundling and measuring the chosen version.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

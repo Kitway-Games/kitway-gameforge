@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/performance-budget.schema.json",
+  "title": "Performance Budget",
+  "type": "object",
+  "required": [
+    "target_fps",
+    "fallback_fps",
+    "initial_mib",
+    "first_playable_seconds"
+  ],
+  "properties": {
+    "target_fps": {
+      "type": "number",
+      "minimum": 1
+    },
+    "fallback_fps": {
+      "type": "number",
+      "minimum": 1
+    },
+    "initial_mib": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "first_playable_seconds": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  }
+}

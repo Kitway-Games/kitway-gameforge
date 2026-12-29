@@ -1,0 +1,27 @@
+{
+  "id": "GF-019-POS",
+  "type": "positive-trigger",
+  "skill": "game-ui-ux-accessibility",
+  "request": "Help me with game menu for an original Kitway browser game project: Design readable, unobtrusive menus, HUDs, pause/settings dialogs, keyboard focus flows, and accessible controls.",
+  "required_skills": [
+    "game-ui-ux-accessibility"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Map complete flows: Loading -> Title -> HUD -> Pause -> Settings -> Victory/Game Over.",
+    "Use native semantic controls (<button>, <input>, <select>) with clear labels and visible focus rings.",
+    "Enforce >= 4.5:1 contrast for body/HUD text and generous click/tap targets.",
+    "Add volume sliders, graphics quality selector, pause shortcut (P/Esc), and reduced-motion option.",
+    "Prevent UI text clipping across dynamic resizing and longer translated strings."
+  ],
+  "required_outputs": "UI components, focus-flow map, accessibility & contrast checklist.",
+  "verification": "Navigate menus using Tab/Enter/Space/Esc only and verify screen-reader accessible names.",
+  "failure_conditions": [
+    "Ensure Escape/Back always returns to a reachable menu or resumes cleanly without trapping focus.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

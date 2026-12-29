@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "max_concurrent_skills_recommended": 8,
+  "always_profile_before_optimizing": true,
+  "require_approval_for_deploy": true,
+  "stage_routes": {
+    "new-2d-game": [
+      "gameforge-orchestrator",
+      "game-concept-originality",
+      "game-design-document",
+      "browser-game-engine-selector",
+      "2d-html5-game-development",
+      "gameplay-mechanics-controls",
+      "game-qa-testing",
+      "game-release-auditor"
+    ],
+    "new-3d-driving": [
+      "gameforge-orchestrator",
+      "game-concept-originality",
+      "game-design-document",
+      "browser-game-engine-selector",
+      "3d-browser-game-development",
+      "vehicle-driving-simulation",
+      "game-camera-engineering",
+      "game-world-streaming",
+      "game-adaptive-quality",
+      "game-qa-testing",
+      "game-release-auditor"
+    ],
+    "optimize-slow-game": [
+      "game-performance-profiling",
+      "browser-rendering-performance",
+      "game-memory-resource-management",
+      "game-adaptive-quality"
+    ],
+    "asset-optimization": [
+      "3d-asset-pipeline",
+      "blender-game-asset-workflow",
+      "game-performance-profiling"
+    ],
+    "mobile-fix": [
+      "mobile-cross-device-optimization",
+      "gameplay-mechanics-controls",
+      "game-ui-ux-accessibility",
+      "browser-compatibility-testing"
+    ],
+    "kitway-release": [
+      "game-package-validation",
+      "browser-game-security",
+      "kitway-platform-integration",
+      "cloudflare-game-deployment",
+      "game-release-auditor"
+    ]
+  }
+}

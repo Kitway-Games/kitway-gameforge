@@ -1,0 +1,27 @@
+{
+  "id": "GF-025-POS",
+  "type": "positive-trigger",
+  "skill": "cloudflare-game-deployment",
+  "request": "Help me with Cloudflare R2 for an original Kitway browser game project: Plan secure versioned Cloudflare R2 asset delivery, caching headers, CORS rules, MIME types, promotion, and rollback.",
+  "required_skills": [
+    "cloudflare-game-deployment"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Design immutable versioned key structure (e.g., games/<slug>/<version>/...).",
+    "Specify MIME types (.wasm, .glb, .ktx2, .js, .mjs, .css, .json, .html, audio formats).",
+    "Apply immutable long cache headers to versioned assets and revalidation to mutable index.html/manifests.",
+    "Configure minimal CORS origins/methods (remember CORS is not authentication).",
+    "Document staged upload -> HTTP verification -> version pointer switch -> rollback to previous version."
+  ],
+  "required_outputs": "Deployment manifest, Cache-Control/MIME/CORS policy table, verification & rollback checklist.",
+  "verification": "Check headers and nested asset loads against staging URL via authorized HTTP verification.",
+  "failure_conditions": [
+    "Abort promotion and keep previous release pointer live if any asset returns 404 or wrong Content-Type.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

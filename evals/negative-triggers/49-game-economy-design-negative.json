@@ -1,0 +1,20 @@
+{
+  "id": "GF-049-NEG",
+  "type": "negative-trigger",
+  "skill": "game-economy-design",
+  "request": "I only need help with: WebGL context loss. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-economy-design."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-economy-design was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-economy-design.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-025-NEG",
+  "type": "negative-trigger",
+  "skill": "cloudflare-game-deployment",
+  "request": "I only need help with: 2D collision math. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate cloudflare-game-deployment."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm cloudflare-game-deployment was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates cloudflare-game-deployment.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-047-POS",
+  "type": "positive-trigger",
+  "skill": "game-core-loop-design",
+  "request": "Help me with core loop for an original Kitway browser game project: Craft tight, immediately understandable, rewarding core gameplay loops that motivate replay inside browser play sessions.",
+  "required_skills": [
+    "game-core-loop-design"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Map Action -> Immediate Feedback -> State Change -> Reward -> Escalation/Risk.",
+    "Define crisp micro-goals (every 5-15s) and session goals (every 1-3 min).",
+    "Eliminate dead waiting time between failure and retry (aim for <1s instant restart).",
+    "Ensure skill decisions matter (meaningful risk vs reward trade-off).",
+    "Test graybox loop with objective criteria before adding meta-features."
+  ],
+  "required_outputs": "Core loop diagram, timing beats, risk-reward table, playtest questions.",
+  "verification": "Verify first-time players understand goal & win/loss within 15 seconds without reading paragraphs.",
+  "failure_conditions": [
+    "Simplify or sharpen the primary verb before piling on secondary currencies or menus.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

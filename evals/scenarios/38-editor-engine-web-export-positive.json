@@ -1,0 +1,27 @@
+{
+  "id": "GF-038-POS",
+  "type": "positive-trigger",
+  "skill": "editor-engine-web-export",
+  "request": "Help me with Godot web export for an original Kitway browser game project: Evaluate, configure, and optimize browser exports from Godot, Unity, Defold, and Cocos Creator including WASM and hosting headers.",
+  "required_skills": [
+    "editor-engine-web-export"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Verify exact engine export limits (e.g., Godot 4 C#/thread hosting requirements, Unity mobile memory limits).",
+    "Strip unused engine modules, debug symbols, and large uncompressed textures before exporting.",
+    "Enable Brotli/Gzip delivery only when hosting server sets matching `Content-Encoding` + `Content-Type: application/wasm`.",
+    "Document whether `SharedArrayBuffer` requires COOP/COEP headers (and check iframe compatibility!).",
+    "Measure cold download, WASM compile time, first frame, and mobile memory crash rate."
+  ],
+  "required_outputs": "Export profile checklist, header requirements, startup/size benchmark report.",
+  "verification": "Test inside a real cross-origin iframe matching Kitway's headers to verify COOP/COEP/threading behavior.",
+  "failure_conditions": [
+    "Switch to single-threaded Web export if COOP/COEP conflicts with parent page or embedded assets.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

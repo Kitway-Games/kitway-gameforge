@@ -1,0 +1,361 @@
+{
+  "GF-001-POS": [
+    "gameforge-orchestrator"
+  ],
+  "GF-001-NEG": [],
+  "GF-002-POS": [
+    "game-market-research"
+  ],
+  "GF-002-NEG": [],
+  "GF-003-POS": [
+    "game-concept-originality"
+  ],
+  "GF-003-NEG": [],
+  "GF-004-POS": [
+    "game-design-document"
+  ],
+  "GF-004-NEG": [],
+  "GF-005-POS": [
+    "browser-game-engine-selector"
+  ],
+  "GF-005-NEG": [],
+  "GF-006-POS": [
+    "browser-game-architecture"
+  ],
+  "GF-006-NEG": [],
+  "GF-007-POS": [
+    "2d-html5-game-development"
+  ],
+  "GF-007-NEG": [],
+  "GF-008-POS": [
+    "3d-browser-game-development"
+  ],
+  "GF-008-NEG": [],
+  "GF-009-POS": [
+    "gameplay-mechanics-controls"
+  ],
+  "GF-009-NEG": [],
+  "GF-010-POS": [
+    "game-physics-simulation"
+  ],
+  "GF-010-NEG": [],
+  "GF-011-POS": [
+    "game-ai-pathfinding"
+  ],
+  "GF-011-NEG": [],
+  "GF-012-POS": [
+    "game-world-level-design"
+  ],
+  "GF-012-NEG": [],
+  "GF-013-POS": [
+    "game-art-direction"
+  ],
+  "GF-013-NEG": [],
+  "GF-014-POS": [
+    "3d-asset-pipeline"
+  ],
+  "GF-014-NEG": [],
+  "GF-015-POS": [
+    "browser-rendering-performance"
+  ],
+  "GF-015-NEG": [],
+  "GF-016-POS": [
+    "game-performance-profiling"
+  ],
+  "GF-016-NEG": [],
+  "GF-017-POS": [
+    "progressive-game-loading"
+  ],
+  "GF-017-NEG": [],
+  "GF-018-POS": [
+    "mobile-cross-device-optimization"
+  ],
+  "GF-018-NEG": [],
+  "GF-019-POS": [
+    "game-ui-ux-accessibility"
+  ],
+  "GF-019-NEG": [],
+  "GF-020-POS": [
+    "game-audio-engineering"
+  ],
+  "GF-020-NEG": [],
+  "GF-021-POS": [
+    "game-save-systems"
+  ],
+  "GF-021-NEG": [],
+  "GF-022-POS": [
+    "game-multiplayer-networking"
+  ],
+  "GF-022-NEG": [],
+  "GF-023-POS": [
+    "browser-game-security"
+  ],
+  "GF-023-NEG": [],
+  "GF-024-POS": [
+    "kitway-platform-integration"
+  ],
+  "GF-024-NEG": [],
+  "GF-025-POS": [
+    "cloudflare-game-deployment"
+  ],
+  "GF-025-NEG": [],
+  "GF-026-POS": [
+    "game-qa-testing"
+  ],
+  "GF-026-NEG": [],
+  "GF-027-POS": [
+    "browser-compatibility-testing"
+  ],
+  "GF-027-NEG": [],
+  "GF-028-POS": [
+    "game-analytics-privacy"
+  ],
+  "GF-028-NEG": [],
+  "GF-029-POS": [
+    "game-page-seo-metadata"
+  ],
+  "GF-029-NEG": [],
+  "GF-030-POS": [
+    "game-release-auditor"
+  ],
+  "GF-030-NEG": [],
+  "GF-031-POS": [
+    "babylonjs-game-engineering"
+  ],
+  "GF-031-NEG": [],
+  "GF-032-POS": [
+    "playcanvas-game-engineering"
+  ],
+  "GF-032-NEG": [],
+  "GF-033-POS": [
+    "threejs-game-engineering"
+  ],
+  "GF-033-NEG": [],
+  "GF-034-POS": [
+    "phaser-game-engineering"
+  ],
+  "GF-034-NEG": [],
+  "GF-035-POS": [
+    "pixijs-game-engineering"
+  ],
+  "GF-035-NEG": [],
+  "GF-036-POS": [
+    "canvas-game-engineering"
+  ],
+  "GF-036-NEG": [],
+  "GF-037-POS": [
+    "webgl-webgpu-engineering"
+  ],
+  "GF-037-NEG": [],
+  "GF-038-POS": [
+    "editor-engine-web-export"
+  ],
+  "GF-038-NEG": [],
+  "GF-039-POS": [
+    "vehicle-driving-simulation"
+  ],
+  "GF-039-NEG": [],
+  "GF-040-POS": [
+    "racing-game-systems"
+  ],
+  "GF-040-NEG": [],
+  "GF-041-POS": [
+    "flight-game-simulation"
+  ],
+  "GF-041-NEG": [],
+  "GF-042-POS": [
+    "machinery-construction-simulation"
+  ],
+  "GF-042-NEG": [],
+  "GF-043-POS": [
+    "character-controller-engineering"
+  ],
+  "GF-043-NEG": [],
+  "GF-044-POS": [
+    "game-camera-engineering"
+  ],
+  "GF-044-NEG": [],
+  "GF-045-POS": [
+    "game-animation-systems"
+  ],
+  "GF-045-NEG": [],
+  "GF-046-POS": [
+    "game-combat-action-systems"
+  ],
+  "GF-046-NEG": [],
+  "GF-047-POS": [
+    "game-core-loop-design"
+  ],
+  "GF-047-NEG": [],
+  "GF-048-POS": [
+    "game-progression-balancing"
+  ],
+  "GF-048-NEG": [],
+  "GF-049-POS": [
+    "game-economy-design"
+  ],
+  "GF-049-NEG": [],
+  "GF-050-POS": [
+    "game-tutorial-onboarding"
+  ],
+  "GF-050-NEG": [],
+  "GF-051-POS": [
+    "game-feel-polish"
+  ],
+  "GF-051-NEG": [],
+  "GF-052-POS": [
+    "game-playtesting-research"
+  ],
+  "GF-052-NEG": [],
+  "GF-053-POS": [
+    "game-localization"
+  ],
+  "GF-053-NEG": [],
+  "GF-054-POS": [
+    "game-lighting-shadows"
+  ],
+  "GF-054-NEG": [],
+  "GF-055-POS": [
+    "game-material-shader-engineering"
+  ],
+  "GF-055-NEG": [],
+  "GF-056-POS": [
+    "game-vfx-particles"
+  ],
+  "GF-056-NEG": [],
+  "GF-057-POS": [
+    "game-2d-asset-pipeline"
+  ],
+  "GF-057-NEG": [],
+  "GF-058-POS": [
+    "blender-game-asset-workflow"
+  ],
+  "GF-058-NEG": [],
+  "GF-059-POS": [
+    "game-world-streaming"
+  ],
+  "GF-059-NEG": [],
+  "GF-060-POS": [
+    "game-adaptive-quality"
+  ],
+  "GF-060-NEG": [],
+  "GF-061-POS": [
+    "game-memory-resource-management"
+  ],
+  "GF-061-NEG": [],
+  "GF-062-POS": [
+    "game-build-bundle-optimization"
+  ],
+  "GF-062-NEG": [],
+  "GF-063-POS": [
+    "game-debugging-diagnostics"
+  ],
+  "GF-063-NEG": [],
+  "GF-064-POS": [
+    "game-replay-determinism"
+  ],
+  "GF-064-NEG": [],
+  "GF-065-POS": [
+    "game-worker-parallelism"
+  ],
+  "GF-065-NEG": [],
+  "GF-066-POS": [
+    "game-package-validation"
+  ],
+  "GF-066-NEG": [],
+  "GF-067-POS": [
+    "game-dependency-license-management"
+  ],
+  "GF-067-NEG": [],
+  "GF-068-POS": [
+    "game-post-release-maintenance"
+  ],
+  "GF-068-NEG": [],
+  "GF-069-POS": [
+    "gameforge-skill-authoring"
+  ],
+  "GF-069-NEG": [],
+  "GF-070-POS": [
+    "gameforge-research-maintenance"
+  ],
+  "GF-070-NEG": [],
+  "GF-M01": [
+    "gameforge-orchestrator",
+    "2d-html5-game-development",
+    "phaser-game-engineering",
+    "character-controller-engineering",
+    "game-qa-testing"
+  ],
+  "GF-M02": [
+    "gameforge-orchestrator",
+    "browser-game-engine-selector",
+    "3d-browser-game-development",
+    "vehicle-driving-simulation",
+    "game-camera-engineering",
+    "mobile-cross-device-optimization"
+  ],
+  "GF-M03": [
+    "gameforge-orchestrator",
+    "vehicle-driving-simulation",
+    "game-ai-pathfinding",
+    "game-world-streaming",
+    "game-adaptive-quality"
+  ],
+  "GF-M04": [
+    "game-performance-profiling",
+    "browser-rendering-performance",
+    "babylonjs-game-engineering"
+  ],
+  "GF-M05": [
+    "3d-asset-pipeline",
+    "blender-game-asset-workflow",
+    "game-performance-profiling"
+  ],
+  "GF-M06": [
+    "gameplay-mechanics-controls",
+    "mobile-cross-device-optimization",
+    "game-qa-testing"
+  ],
+  "GF-M07": [
+    "progressive-game-loading",
+    "game-build-bundle-optimization",
+    "game-qa-testing"
+  ],
+  "GF-M08": [
+    "game-performance-profiling",
+    "game-memory-resource-management",
+    "game-debugging-diagnostics"
+  ],
+  "GF-M09": [
+    "game-ai-pathfinding",
+    "game-performance-profiling",
+    "vehicle-driving-simulation"
+  ],
+  "GF-M10": [
+    "game-localization",
+    "game-ui-ux-accessibility",
+    "game-qa-testing"
+  ],
+  "GF-M11": [
+    "game-package-validation",
+    "kitway-platform-integration",
+    "game-qa-testing"
+  ],
+  "GF-M12": [
+    "kitway-platform-integration",
+    "browser-game-security",
+    "browser-compatibility-testing"
+  ],
+  "GF-M13": [
+    "cloudflare-game-deployment",
+    "browser-game-security",
+    "game-post-release-maintenance"
+  ],
+  "GF-M14": [
+    "game-release-auditor",
+    "game-qa-testing",
+    "game-package-validation",
+    "game-dependency-license-management",
+    "browser-game-security"
+  ]
+}

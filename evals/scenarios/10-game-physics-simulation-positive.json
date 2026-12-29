@@ -1,0 +1,27 @@
+{
+  "id": "GF-010-POS",
+  "type": "positive-trigger",
+  "skill": "game-physics-simulation",
+  "request": "Help me with physics for an original Kitway browser game project: Build stable, bounded fixed-timestep collision, gravity, trigger, raycast, and rigid-body simulations.",
+  "required_skills": [
+    "game-physics-simulation"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Configure fixed simulation step (e.g., 1/60s) with accumulator clamped (max 0.05-0.1s) and step cap.",
+    "Define collision matrix layers so irrelevant pairs skip narrow-phase checks.",
+    "Add broad-phase spatial partitioning (SpatialHash/BVH/engine broad-phase) for dense entities.",
+    "Use continuous collision detection or raycast sweeps only for fast projectiles/thin walls.",
+    "Interpolate visual transform between previous and current physics states."
+  ],
+  "required_outputs": "Simulation configuration, collider definitions, determinism/stability tests.",
+  "verification": "Verify identical jump height / braking distance at simulated 30, 60, and 120 FPS render cadences.",
+  "failure_conditions": [
+    "Clamp runaway delta spikes after tab resume; log and respawn NaN or out-of-bounds bodies safely.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,16 @@
+name: Skill Improvement
+description: Improve specificity, anti-patterns, or verification in an existing skill.
+labels: ["skills"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Canonical Skill ID
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Concrete Improvement & Evidence
+    validations:
+      required: true

@@ -1,0 +1,27 @@
+name: asset-validation
+
+'on':
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python benchmarks/physics-simulation-lab/run.py
+      - run: python benchmarks/memory-lifecycle-lab/run.py
+      - run: python benchmarks/world-streaming-lab/run.py
+      - run: python benchmarks/mobile-adaptive-quality-lab/run.py
+      - run: python scripts/check_asset_licenses.py templates/games/babylon-driving-simulator/asset-manifest.json

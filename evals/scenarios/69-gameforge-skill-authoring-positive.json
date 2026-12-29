@@ -1,0 +1,27 @@
+{
+  "id": "GF-069-POS",
+  "type": "positive-trigger",
+  "skill": "gameforge-skill-authoring",
+  "request": "Help me with create skill for an original Kitway browser game project: Author, review, validate, evaluate, and deprecate canonical Kitway GameForge Agent Skills compliant with the open spec.",
+  "required_skills": [
+    "gameforge-skill-authoring"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Verify proposed skill does not overlap existing canonical IDs in config/skills-registry.json.",
+    "Author valid YAML frontmatter (name matches dir, <=64 chars, clear description <=1024 chars).",
+    "Include distinct inputs, decision rules, concrete workflow, tools, failure handling, and verification.",
+    "Create positive, negative, and edge-case eval scenarios under evals/.",
+    "Run validate_skills.py, check_skill_coverage.py, and validate_repository.py."
+  ],
+  "required_outputs": "Canonical skill dir, specialist guide, registry entry, 3 eval scenarios, passing validation.",
+  "verification": "Ensure frontmatter parses cleanly, all relative links resolve, and zero placeholder terms remain.",
+  "failure_conditions": [
+    "Reject skills that repeat generic instructions or break existing cross-skill references.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

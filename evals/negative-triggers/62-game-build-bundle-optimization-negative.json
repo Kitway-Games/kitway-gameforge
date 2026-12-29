@@ -1,0 +1,20 @@
+{
+  "id": "GF-062-NEG",
+  "type": "negative-trigger",
+  "skill": "game-build-bundle-optimization",
+  "request": "I only need help with: NPC AI. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-build-bundle-optimization"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-build-bundle-optimization."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-build-bundle-optimization was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-build-bundle-optimization.",
+    "Modifies unrelated game systems."
+  ]
+}

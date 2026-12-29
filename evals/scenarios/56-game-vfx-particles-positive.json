@@ -1,0 +1,27 @@
+{
+  "id": "GF-056-POS",
+  "type": "positive-trigger",
+  "skill": "game-vfx-particles",
+  "request": "Help me with particles for an original Kitway browser game project: Create crisp, readable, memory-pooled particle systems, skid marks, trails, weather, and impact flashes without frame drops.",
+  "required_skills": [
+    "game-vfx-particles"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Define particle cap budgets per quality tier (High/Medium/Low).",
+    "Pre-allocate particle buffers/structs at scene init — zero per-particle `new` inside bursts.",
+    "Pack soft glow/smoke/spark shapes into a single small power-of-two sprite atlas.",
+    "Avoid gigantic overlapping full-screen smoke quads that explode mobile fragment overdraw.",
+    "Respect reduced-motion settings for intense flashing/strobing VFX."
+  ],
+  "required_outputs": "Pooled VFX manager, particle tier config, overdraw & GC-allocation verification.",
+  "verification": "Trigger worst-case simultaneous bursts and inspect frame-time spikes and active count clamps.",
+  "failure_conditions": [
+    "Drop oldest low-priority particles when pool saturates instead of allocating unbounded arrays.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

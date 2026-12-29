@@ -1,0 +1,21 @@
+{
+  "id": "GF-032-EDGE",
+  "type": "edge-case",
+  "skill": "playcanvas-game-engineering",
+  "request": "Handle PlayCanvas when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "playcanvas-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Workflow mode (engine-only vs Editor), pinned engine version, GLB/compressed assets.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Check PlayCanvas engine (MIT) vs Editor account/export licensing before team adoption."
+  ]
+}

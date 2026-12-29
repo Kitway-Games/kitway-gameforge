@@ -1,0 +1,27 @@
+{
+  "id": "GF-053-POS",
+  "type": "positive-trigger",
+  "skill": "game-localization",
+  "request": "Help me with localization for an original Kitway browser game project: Prepare games for multilingual delivery including English, Arabic, RTL mirroring, dynamic font loading, and text expansion.",
+  "required_skills": [
+    "game-localization"
+  ],
+  "prohibited_unnecessary_skills": [
+    "cloudflare-game-deployment",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Store UI text in typed locale JSON dictionaries keyed by semantic ID (`hud.score`, `menu.play`).",
+    "Support `dir='rtl'` / `dir='ltr'` document/container flipping and logical CSS properties (`margin-inline-start`).",
+    "Design flexible buttons/HUD boxes accommodating 30-45% string expansion.",
+    "Format numbers, dates, and times via `Intl.NumberFormat(locale)`.",
+    "Load subsetted Arabic/Latin webfonts cleanly with fallback metrics and Canvas RTL awareness."
+  ],
+  "required_outputs": "Locale dictionary structure, RTL-safe layout rules, pseudo-localization test report.",
+  "verification": "Test long strings, missing-key fallback, and full Arabic RTL layout without clipped icons or arrows.",
+  "failure_conditions": [
+    "Keep directional gameplay icons (left/right steer buttons, mini-map) physically accurate even in RTL.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-015-POS",
+  "type": "positive-trigger",
+  "skill": "browser-rendering-performance",
+  "request": "Help me with optimize rendering for an original Kitway browser game project: Diagnose and eliminate CPU submission, GPU fill/shader, draw-call, shadow, overdraw, and rendering frame-time bottlenecks.",
+  "required_skills": [
+    "browser-rendering-performance"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Verify baseline measurements match camera route, resolution, seed, and object counts.",
+    "For CPU/draw-call bound scenes: apply instancing/thin instances, material consolidation, static cell merging, culling.",
+    "For GPU/fill-rate bound scenes: cap DPR, reduce transparent overdraw, simplify shaders/post-FX, bake lights, tighten shadow frustum.",
+    "For GC/spike bound scenes: pool particles/temp vectors, avoid object literals inside loops, cache uniform lookups.",
+    "Re-run identical benchmark and keep the patch only if p95/p99 frame time genuinely improves without breaking visuals."
+  ],
+  "required_outputs": "Root-cause analysis, minimal controlled patch, before/after measured comparison table.",
+  "verification": "Verify visuals, interaction, culling bounds, and shadows remain intact after optimization.",
+  "failure_conditions": [
+    "Revert any speculative tweak that increases frame time or introduces visual artifacts; note unmeasurable GPU timing.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

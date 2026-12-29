@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "template": "playcanvas-3d",
+  "engine": "playcanvas",
+  "assets": [
+    {
+      "path": "./index.html",
+      "creator": "Kitway GameForge",
+      "source": "original",
+      "license": "Apache-2.0",
+      "permission_basis": "author-created",
+      "modified": false,
+      "redistribution_allowed": true
+    },
+    {
+      "path": "./game.js",
+      "creator": "Kitway GameForge",
+      "source": "original",
+      "license": "Apache-2.0",
+      "permission_basis": "author-created",
+      "modified": false,
+      "redistribution_allowed": true
+    }
+  ]
+}

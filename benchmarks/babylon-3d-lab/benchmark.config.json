@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "babylon-3d-lab",
+  "title": "Babylon.js 3D Lab",
+  "status": "methodology-and-config",
+  "baseline_recorded": false,
+  "requires_engine_install": true
+}

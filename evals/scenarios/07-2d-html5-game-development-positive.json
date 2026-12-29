@@ -1,0 +1,27 @@
+{
+  "id": "GF-007-POS",
+  "type": "positive-trigger",
+  "skill": "2d-html5-game-development",
+  "request": "Help me with 2D game for an original Kitway browser game project: Build responsive original 2D browser games covering sprites, tilemaps, cameras, collisions, particles, and scaling.",
+  "required_skills": [
+    "2d-html5-game-development"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Set up coordinate space, logical viewport scaling, and DPR clamping (typically max 2.0).",
+    "Implement playable player entity, core mechanic, hazards/targets, scoring, and level progression.",
+    "Add sprite animation states, camera follow/bounds/shake, and pooled particle feedback.",
+    "Map mouse and touch coordinates consistently through canvas bounding rect transforms.",
+    "Handle pause, mute, restart, and resize cleanly across desktop and mobile aspect ratios."
+  ],
+  "required_outputs": "Playable 2D game source, assets manifest, responsive layout, core unit tests.",
+  "verification": "Test collision accuracy, edge-case tunneling, restart reset, and mobile viewport touch mapping.",
+  "failure_conditions": [
+    "Drop to a deterministic entity test harness when diagnosing hitbox or coordinate drift.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

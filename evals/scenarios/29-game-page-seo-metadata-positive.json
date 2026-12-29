@@ -1,0 +1,27 @@
+{
+  "id": "GF-029-POS",
+  "type": "positive-trigger",
+  "skill": "game-page-seo-metadata",
+  "request": "Help me with SEO for an original Kitway browser game project: Write accurate, original host-page descriptions, controls, instructions, thumbnail briefs, and valid structured-data inputs.",
+  "required_skills": [
+    "game-page-seo-metadata"
+  ],
+  "prohibited_unnecessary_skills": [
+    "cloudflare-game-deployment",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Play or inspect the approved game to verify every described mechanic and control.",
+    "Draft original concise title, meta description, OpenGraph copy, and clear How to Play instructions.",
+    "Define thumbnail and screenshot composition specs (readable silhouettes, zero misleading renders).",
+    "List verified accessibility features (touch support, mute, reduced motion, keyboard).",
+    "Output clean JSON metadata inputs matching platforms/kitway/schemas/game-manifest.schema.json."
+  ],
+  "required_outputs": "Host-page copy, controls table, thumbnail brief, factual metadata JSON.",
+  "verification": "Cross-check every single feature claim against the live approved build.",
+  "failure_conditions": [
+    "Omit speculative features, unverified FPS claims, and fabricated review stars.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

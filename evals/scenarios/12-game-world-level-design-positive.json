@@ -1,0 +1,27 @@
+{
+  "id": "GF-012-POS",
+  "type": "positive-trigger",
+  "skill": "game-world-level-design",
+  "request": "Help me with level design for an original Kitway browser game project: Design compact, readable, seed-reproducible levels, roads, terrain, spawn systems, and bounded world chunks.",
+  "required_skills": [
+    "game-world-level-design"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Graybox critical path, sightlines, landmarks, boundaries, and spawn clearances first.",
+    "Use seeded PRNG (SeededRandom) so every generated layout is reproducible and debuggable.",
+    "Partition large worlds into spatial cells/chunks sized to camera view distance.",
+    "Validate reachability, collision clearances, and no-softlock invariants automatically.",
+    "Document progressive unlock pacing and environment storytelling cues."
+  ],
+  "required_outputs": "Level definitions/generators, spatial boundary map, seed validation tests.",
+  "verification": "Run automated reachability checks across multiple seeds and test boundary collision edges.",
+  "failure_conditions": [
+    "Reject invalid generated seeds and fall back to a verified default seed.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

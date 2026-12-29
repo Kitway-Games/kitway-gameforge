@@ -1,0 +1,27 @@
+{
+  "id": "GF-031-POS",
+  "type": "positive-trigger",
+  "skill": "babylonjs-game-engineering",
+  "request": "Help me with Babylon.js for an original Kitway browser game project: Implement modular, high-performance Babylon.js 3D browser games using ES tree-shaking, instancing, LOD, AssetContainers, and clean disposal.",
+  "required_skills": [
+    "babylonjs-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Initialize Engine (adaptToDeviceRatio carefully) and Scene with clean resize/dispose hooks.",
+    "Structure reusable AssetContainers for instanced level loading and fast restarts.",
+    "Configure HemisphericLight + single tuned DirectionalLight with tight shadow ortho bounds.",
+    "Apply freezeWorldMatrix() on static meshes, freezeActiveMeshes only when safe, and share PBR/Standard materials.",
+    "Support hardwareScalingLevel for High/Medium/Low quality tiers and dispose all textures/materials/buffers on unload."
+  ],
+  "required_outputs": "Modular Babylon.js game/scene code, disposal hooks, profiling counters.",
+  "verification": "Verify active meshes, draw calls, material count, and WebGL context recovery across restarts.",
+  "failure_conditions": [
+    "Fall back cleanly from WebGPU to WebGL2 if adapter creation fails.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

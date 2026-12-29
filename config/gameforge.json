@@ -1,0 +1,15 @@
+{
+  "name": "Kitway GameForge",
+  "repository": "kitway-gameforge",
+  "version": "0.1.0",
+  "status": "development-candidate",
+  "license": "Apache-2.0",
+  "default_visibility": "private",
+  "canonical_skills_dir": ".agents/skills",
+  "skill_count": 70,
+  "standards_count": 30,
+  "engine_packs_count": 10,
+  "blueprints_count": 30,
+  "templates_count": 12,
+  "benchmarks_count": 12
+}

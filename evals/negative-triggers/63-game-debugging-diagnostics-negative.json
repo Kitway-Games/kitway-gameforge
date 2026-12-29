@@ -1,0 +1,20 @@
+{
+  "id": "GF-063-NEG",
+  "type": "negative-trigger",
+  "skill": "game-debugging-diagnostics",
+  "request": "I only need help with: market research. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-debugging-diagnostics"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-debugging-diagnostics."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-debugging-diagnostics was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-debugging-diagnostics.",
+    "Modifies unrelated game systems."
+  ]
+}

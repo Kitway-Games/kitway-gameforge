@@ -1,0 +1,27 @@
+{
+  "id": "GF-027-POS",
+  "type": "positive-trigger",
+  "skill": "browser-compatibility-testing",
+  "request": "Help me with browser compatibility for an original Kitway browser game project: Test and honestly report compatibility across Chromium, Edge, Firefox, Safari, Android, and iOS browsers.",
+  "required_skills": [
+    "browser-compatibility-testing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Inventory required Web APIs (WebGL2, WebGPU, AudioContext, Fullscreen, IndexedDB, Pointer Events).",
+    "Run automated smoke checks across installed Playwright engines.",
+    "Execute physical device checklist for Android Chrome, iPhone Safari, iPad Safari, desktop Chrome/Edge/Firefox/macOS Safari.",
+    "Verify fallbacks for WebGL context loss, audio unlock, storage denial, and fullscreen limits.",
+    "Record exact OS, browser version, viewport, and PASS/FAIL/NOT VERIFIED per row."
+  ],
+  "required_outputs": "Populated compatibility matrix with versions, observed defects, and fallback guidance.",
+  "verification": "Every PASS entry must reference an actual test session or device log.",
+  "failure_conditions": [
+    "Keep unexecuted combinations strictly labeled NOT VERIFIED.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-040-POS",
+  "type": "positive-trigger",
+  "skill": "racing-game-systems",
+  "request": "Help me with racing game for an original Kitway browser game project: Implement race state flows, ordered checkpoints, lap timing, standings, opponent rubber-banding/racing lines, and countdowns.",
+  "required_skills": [
+    "racing-game-systems"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Build sequential checkpoint volume graph with wrong-way detection banner.",
+    "Implement race state machine: GRID -> COUNTDOWN -> RACING -> FINISHED -> RESULTS.",
+    "Compute high-precision elapsed/lap/best split times decoupled from render fps.",
+    "Drive AI opponents along waypoint splines with speed zones and gentle overtaking avoidance.",
+    "Add optional best-lap ghost recording/playback using compact quantized samples."
+  ],
+  "required_outputs": "Checkpoint & lap manager, standings calculator, race AI spline follower, unit tests.",
+  "verification": "Test missed checkpoint recovery, wrong-way warning, photo-finish ties, and instant race restart.",
+  "failure_conditions": [
+    "Reset car cleanly to last valid checkpoint facing forward if player leaves track bounds.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

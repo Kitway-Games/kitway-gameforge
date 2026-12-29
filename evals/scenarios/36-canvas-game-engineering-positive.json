@@ -1,0 +1,27 @@
+{
+  "id": "GF-036-POS",
+  "type": "positive-trigger",
+  "skill": "canvas-game-engineering",
+  "request": "Help me with Canvas 2D for an original Kitway browser game project: Build ultra-fast, zero-dependency HTML5 Canvas 2D games with crisp DPR scaling, offscreen caching, pooling, and responsive input.",
+  "required_skills": [
+    "canvas-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Size backing buffer by `clientWidth * Math.min(devicePixelRatio, 2)` and apply `ctx.setTransform(dpr,0,0,dpr,0,0)`.",
+    "Cache complex static backgrounds, grids, and glows on an offscreen canvas instead of redrawing paths each frame.",
+    "Batch stroke/fill calls by color and eliminate `shadowBlur` inside hot particle loops.",
+    "Implement fixed-timestep physics and bounded particle/projectile pools.",
+    "Scale pointer events cleanly using `getBoundingClientRect()`."
+  ],
+  "required_outputs": "Dependency-free Canvas 2D game source, offscreen cache helper, frame-time harness.",
+  "verification": "Test crispness on HiDPI and resizing across mobile portrait and desktop widescreen.",
+  "failure_conditions": [
+    "Degrade particle caps cleanly if sustained frame intervals cross budget.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

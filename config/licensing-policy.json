@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "allowed_spdx": [
+    "Apache-2.0",
+    "MIT",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "CC0-1.0",
+    "Zlib"
+  ],
+  "review_required_spdx": [
+    "CC-BY-4.0",
+    "MPL-2.0",
+    "LGPL-2.1-only",
+    "LGPL-3.0-only"
+  ],
+  "blocked_without_legal_approval": [
+    "GPL-2.0-only",
+    "GPL-3.0-only",
+    "AGPL-3.0-only",
+    "CC-BY-NC-4.0",
+    "UNKNOWN"
+  ]
+}

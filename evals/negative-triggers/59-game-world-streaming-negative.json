@@ -1,0 +1,20 @@
+{
+  "id": "GF-059-NEG",
+  "type": "negative-trigger",
+  "skill": "game-world-streaming",
+  "request": "I only need help with: single-screen puzzle. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-world-streaming"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-world-streaming."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-world-streaming was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-world-streaming.",
+    "Modifies unrelated game systems."
+  ]
+}

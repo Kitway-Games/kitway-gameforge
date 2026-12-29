@@ -1,0 +1,27 @@
+{
+  "id": "GF-006-POS",
+  "type": "positive-trigger",
+  "skill": "browser-game-architecture",
+  "request": "Help me with project architecture for an original Kitway browser game project: Design clean, modular HTML5 project architecture with strict lifecycle, state, input, and resource disposal boundaries.",
+  "required_skills": [
+    "browser-game-architecture"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Define explicit states: BOOT -> LOADING -> MENU -> PLAYING -> PAUSED -> RESULT -> ERROR.",
+    "Separate modules: core loop, simulation, rendering, input actions, audio, persistence, UI.",
+    "Wire deterministic init/update/render/dispose contracts with zero duplicate rAF loops on restart.",
+    "Configure strict TypeScript (tsconfig.json), clean relative build paths, and test seams.",
+    "Add top-level error boundary and WebGL context-loss recovery path."
+  ],
+  "required_outputs": "Directory layout, state transition diagram, lifecycle contracts, build/test scripts.",
+  "verification": "Run 10 consecutive start -> pause -> restart -> dispose cycles confirming zero duplicate updates or lingering listeners.",
+  "failure_conditions": [
+    "Isolate lifecycle leaks in a minimal headless state test before rewriting gameplay systems.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

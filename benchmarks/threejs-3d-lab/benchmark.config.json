@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "threejs-3d-lab",
+  "title": "Three.js 3D Lab",
+  "status": "methodology-and-config",
+  "baseline_recorded": false,
+  "requires_engine_install": true
+}

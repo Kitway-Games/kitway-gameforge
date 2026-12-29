@@ -1,0 +1,21 @@
+{
+  "id": "GF-065-EDGE",
+  "type": "edge-case",
+  "skill": "game-worker-parallelism",
+  "request": "Handle Web Worker when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "game-worker-parallelism"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Measured main-thread bottleneck, data payload size, serialization frequency, fallback requirement.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Ensure CSP `worker-src` permits worker scripts (avoid unexpected blob blocks) and surface worker errors safely."
+  ]
+}

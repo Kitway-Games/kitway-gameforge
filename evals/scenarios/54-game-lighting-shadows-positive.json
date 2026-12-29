@@ -1,0 +1,27 @@
+{
+  "id": "GF-054-POS",
+  "type": "positive-trigger",
+  "skill": "game-lighting-shadows",
+  "request": "Help me with lighting for an original Kitway browser game project: Craft crisp, readable, mobile-friendly lighting combining hemisphere fills, baked lightmaps, blob shadows, and bounded real-time shadows.",
+  "required_skills": [
+    "game-lighting-shadows"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Combine HemisphereLight (cool sky / warm ground bounce) with ONE key DirectionalLight.",
+    "Fit directional shadow frustum tightly around the playable camera area and tune bias/normalBias against acne.",
+    "Bake static environment lighting/AO offline where geometry is fixed.",
+    "Use inexpensive projected blob/circle shadows under moving vehicles/characters on Low tier.",
+    "Freeze static shadow map updates when camera/sun don't move."
+  ],
+  "required_outputs": "Lighting rig setup, shadow budget config per quality tier, acne/peter-panning check.",
+  "verification": "Inspect moving objects, distant horizon cutoffs, and Low-tier readability without shadows.",
+  "failure_conditions": [
+    "Disable real-time shadow maps smoothly on Low tier while keeping ground contact blobs.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

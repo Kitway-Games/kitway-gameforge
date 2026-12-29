@@ -1,0 +1,20 @@
+{
+  "id": "GF-048-NEG",
+  "type": "negative-trigger",
+  "skill": "game-progression-balancing",
+  "request": "I only need help with: Draco decoder. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-progression-balancing"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-progression-balancing."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-progression-balancing was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-progression-balancing.",
+    "Modifies unrelated game systems."
+  ]
+}

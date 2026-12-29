@@ -1,0 +1,20 @@
+{
+  "id": "GF-041-NEG",
+  "type": "negative-trigger",
+  "skill": "flight-game-simulation",
+  "request": "I only need help with: 2D tower defense. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "flight-game-simulation"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate flight-game-simulation."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm flight-game-simulation was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates flight-game-simulation.",
+    "Modifies unrelated game systems."
+  ]
+}

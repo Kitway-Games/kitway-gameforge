@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "recommendations": {
+    "simple-2d-puzzle": {
+      "primary": "canvas",
+      "alternative": "phaser"
+    },
+    "2d-arcade": {
+      "primary": "canvas",
+      "alternative": "phaser"
+    },
+    "2d-platformer": {
+      "primary": "phaser",
+      "alternative": "defold"
+    },
+    "2d-sprite-heavy": {
+      "primary": "pixijs",
+      "alternative": "phaser"
+    },
+    "2.5d-isometric": {
+      "primary": "pixijs",
+      "alternative": "babylonjs"
+    },
+    "3d-parking-simulator": {
+      "primary": "babylonjs",
+      "alternative": "playcanvas"
+    },
+    "3d-driving-simulator": {
+      "primary": "babylonjs",
+      "alternative": "playcanvas"
+    },
+    "3d-lightweight-runner": {
+      "primary": "playcanvas",
+      "alternative": "babylonjs"
+    },
+    "3d-farming-construction": {
+      "primary": "babylonjs",
+      "alternative": "playcanvas"
+    },
+    "3d-flight-simulator": {
+      "primary": "babylonjs",
+      "alternative": "threejs"
+    },
+    "3d-custom-visual": {
+      "primary": "threejs",
+      "alternative": "playcanvas"
+    },
+    "existing-godot": {
+      "primary": "godot",
+      "alternative": "babylonjs"
+    },
+    "existing-unity": {
+      "primary": "unity",
+      "alternative": "babylonjs"
+    }
+  }
+}

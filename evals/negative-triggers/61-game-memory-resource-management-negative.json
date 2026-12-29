@@ -1,0 +1,20 @@
+{
+  "id": "GF-061-NEG",
+  "type": "negative-trigger",
+  "skill": "game-memory-resource-management",
+  "request": "I only need help with: core loop. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-memory-resource-management"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-memory-resource-management."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-memory-resource-management was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-memory-resource-management.",
+    "Modifies unrelated game systems."
+  ]
+}

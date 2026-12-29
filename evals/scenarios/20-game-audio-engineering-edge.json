@@ -1,0 +1,21 @@
+{
+  "id": "GF-020-EDGE",
+  "type": "edge-case",
+  "skill": "game-audio-engineering",
+  "request": "Handle game audio when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "game-audio-engineering"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Authorized/original audio files or procedural Web Audio specs, event triggers, volume defaults.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Catch autoplay NotAllowedError and decode errors gracefully; never block start transition on audio."
+  ]
+}

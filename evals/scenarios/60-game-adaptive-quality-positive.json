@@ -1,0 +1,27 @@
+{
+  "id": "GF-060-POS",
+  "type": "positive-trigger",
+  "skill": "game-adaptive-quality",
+  "request": "Help me with adaptive quality for an original Kitway browser game project: Implement hysteresis-based High/Medium/Low graphics tiers and dynamic resolution scaling that preserve gameplay fairness.",
+  "required_skills": [
+    "game-adaptive-quality"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Define explicit High / Medium / Low presets in config/quality-tiers.json.",
+    "Sample sustained frame-time median/p95 over multi-second windows (ignore brief load spikes!).",
+    "Downshift one knob at a time (e.g., shadow res -> DPR -> particles -> draw distance) with cooldown.",
+    "Apply separate stricter upshift threshold so quality doesn't oscillate every 5 seconds.",
+    "Persist manual player quality preference and bypass auto-adjust when manually locked."
+  ],
+  "required_outputs": "Quality tier config, hysteresis scaler module, oscillation unit tests.",
+  "verification": "Simulate sustained slow/fast frame streams verifying cooldowns, floor clamping, and manual lock.",
+  "failure_conditions": [
+    "Clamp dynamic DPR floor (e.g., >= 0.65x) so UI/text stays legible; HUD DOM remains crisp native resolution.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

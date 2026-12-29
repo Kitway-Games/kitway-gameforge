@@ -1,0 +1,6 @@
+{
+  "name": "Kitway GameForge",
+  "description": "Modular AI Agent Skills repository for building, optimizing, testing, and delivering original 2D and 3D browser games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

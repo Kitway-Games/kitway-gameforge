@@ -1,0 +1,27 @@
+{
+  "id": "GF-044-POS",
+  "type": "positive-trigger",
+  "skill": "game-camera-engineering",
+  "request": "Help me with follow camera for an original Kitway browser game project: Implement smooth, readable, collision-aware follow, orbit, chase, isometric, and transition cameras without motion sickness.",
+  "required_skills": [
+    "game-camera-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Select camera archetype (chase vehicle, damped 3rd-person, orbit, top-down/iso, rails).",
+    "Compute damped position and look-at target using exponential smoothing independent of FPS.",
+    "Add raycast/sphere-cast spring arm pull-in so walls/buildings never block the player.",
+    "Add subtle speed-based FOV kick and decaying impact shake (respecting reduced-motion setting).",
+    "Provide smooth ease transitions between menu, gameplay, reverse/parking, and finish cameras."
+  ],
+  "required_outputs": "Camera controller module, collision pull-in logic, FOV/shake config.",
+  "verification": "Verify zero jitter at 30/60/120Hz, tight-corner wall avoidance, and clean camera reset on restart.",
+  "failure_conditions": [
+    "Snap safely to fallback offset if obstruction probe fails or target exits bounds.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-026-NEG",
+  "type": "negative-trigger",
+  "skill": "game-qa-testing",
+  "request": "I only need help with: write lore. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-qa-testing"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-qa-testing."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-qa-testing was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-qa-testing.",
+    "Modifies unrelated game systems."
+  ]
+}

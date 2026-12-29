@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "engines": [
+    {
+      "id": "canvas",
+      "name": "HTML5 Canvas 2D",
+      "dim": [
+        "2d"
+      ],
+      "webgpu": false,
+      "license": "Web Standard"
+    },
+    {
+      "id": "phaser",
+      "name": "Phaser",
+      "dim": [
+        "2d",
+        "2.5d"
+      ],
+      "webgpu": false,
+      "license": "MIT"
+    },
+    {
+      "id": "pixijs",
+      "name": "PixiJS",
+      "dim": [
+        "2d",
+        "2.5d"
+      ],
+      "webgpu": true,
+      "license": "MIT"
+    },
+    {
+      "id": "babylonjs",
+      "name": "Babylon.js",
+      "dim": [
+        "3d",
+        "2.5d"
+      ],
+      "webgpu": true,
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "playcanvas",
+      "name": "PlayCanvas Engine",
+      "dim": [
+        "3d",
+        "2.5d"
+      ],
+      "webgpu": true,
+      "license": "MIT (engine)"
+    },
+    {
+      "id": "threejs",
+      "name": "Three.js",
+      "dim": [
+        "3d"
+      ],
+      "webgpu": true,
+      "license": "MIT"
+    },
+    {
+      "id": "defold",
+      "name": "Defold",
+      "dim": [
+        "2d",
+        "3d"
+      ],
+      "webgpu": false,
+      "license": "Defold License (check terms)"
+    },
+    {
+      "id": "cocos-creator",
+      "name": "Cocos Creator",
+      "dim": [
+        "2d",
+        "3d"
+      ],
+      "webgpu": false,
+      "license": "Verify current license"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Web Export",
+      "dim": [
+        "2d",
+        "3d"
+      ],
+      "webgpu": false,
+      "license": "MIT (engine)"
+    },
+    {
+      "id": "unity",
+      "name": "Unity Web Export",
+      "dim": [
+        "2d",
+        "3d"
+      ],
+      "webgpu": false,
+      "license": "Proprietary / Commercial terms"
+    }
+  ]
+}

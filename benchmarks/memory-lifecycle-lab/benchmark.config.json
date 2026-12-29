@@ -1,0 +1,8 @@
+{
+  "benchmark_id": "memory-lifecycle-lab",
+  "title": "Memory Lifecycle Lab",
+  "status": "runnable-local-lab",
+  "baseline_recorded": false,
+  "requires_engine_install": false,
+  "entry": "run.py"
+}

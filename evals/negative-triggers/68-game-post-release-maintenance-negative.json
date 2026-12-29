@@ -1,0 +1,20 @@
+{
+  "id": "GF-068-NEG",
+  "type": "negative-trigger",
+  "skill": "game-post-release-maintenance",
+  "request": "I only need help with: initial concept brainstorm. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-post-release-maintenance"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-post-release-maintenance."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-post-release-maintenance was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-post-release-maintenance.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-069-NEG",
+  "type": "negative-trigger",
+  "skill": "gameforge-skill-authoring",
+  "request": "I only need help with: build 2D puzzle. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "gameforge-skill-authoring"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate gameforge-skill-authoring."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm gameforge-skill-authoring was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates gameforge-skill-authoring.",
+    "Modifies unrelated game systems."
+  ]
+}

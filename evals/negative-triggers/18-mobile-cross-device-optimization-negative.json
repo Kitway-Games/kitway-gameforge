@@ -1,0 +1,20 @@
+{
+  "id": "GF-018-NEG",
+  "type": "negative-trigger",
+  "skill": "mobile-cross-device-optimization",
+  "request": "I only need help with: multiplayer anti-cheat. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "mobile-cross-device-optimization"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate mobile-cross-device-optimization."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm mobile-cross-device-optimization was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates mobile-cross-device-optimization.",
+    "Modifies unrelated game systems."
+  ]
+}

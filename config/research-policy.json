@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "review_intervals_days": {
+    "agent-skills": 90,
+    "integrations": 90,
+    "deployment": 90,
+    "engines": 120,
+    "testing": 120,
+    "performance": 180,
+    "assets": 180,
+    "poki-public": 180,
+    "security": 180,
+    "licensing": 365
+  }
+}

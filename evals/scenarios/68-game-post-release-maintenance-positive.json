@@ -1,0 +1,27 @@
+{
+  "id": "GF-068-POS",
+  "type": "positive-trigger",
+  "skill": "game-post-release-maintenance",
+  "request": "Help me with post-release for an original Kitway browser game project: Manage post-launch defect triage, patch versioning, regression prevention, safe hotfixes, and rollback execution plans.",
+  "required_skills": [
+    "game-post-release-maintenance"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Reproduce reported live issue against exact tagged release revision.",
+    "Classify severity (P0 crash/security/data loss -> P1 progression block -> P2 visual/minor).",
+    "Prepare isolated patch branch with focused regression test and bumped SemVer patch.",
+    "Re-run affected QA, packaging, and release gate checks without skipping critical gates.",
+    "Update CHANGELOG.md and retain rollback pointer before requesting publish approval."
+  ],
+  "required_outputs": "Triage summary, minimal patch plan, release note, rollback verification checklist.",
+  "verification": "Confirm rollback to previous version path works cleanly in staging/manifest checks.",
+  "failure_conditions": [
+    "Roll back immediately if a patch introduces higher crash rates or broken saves.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

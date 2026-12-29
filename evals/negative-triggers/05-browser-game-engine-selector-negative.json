@@ -1,0 +1,20 @@
+{
+  "id": "GF-005-NEG",
+  "type": "negative-trigger",
+  "skill": "browser-game-engine-selector",
+  "request": "I only need help with: SEO description. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "browser-game-engine-selector"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate browser-game-engine-selector."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm browser-game-engine-selector was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates browser-game-engine-selector.",
+    "Modifies unrelated game systems."
+  ]
+}

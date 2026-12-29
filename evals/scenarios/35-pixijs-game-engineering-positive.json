@@ -1,0 +1,27 @@
+{
+  "id": "GF-035-POS",
+  "type": "positive-trigger",
+  "skill": "pixijs-game-engineering",
+  "request": "Help me with PixiJS for an original Kitway browser game project: Build high-throughput sprite-heavy 2D games and custom renderers using PixiJS scene graphs, texture atlases, batching, and explicit disposal.",
+  "required_skills": [
+    "pixijs-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Initialize Application asynchronously (supporting WebGL/WebGPU fallback per pinned Pixi version).",
+    "Group sprites sharing atlas textures so draw-call batching stays tight.",
+    "Avoid unnecessary masks, filters, and blend-mode interleaving that break sprite batches.",
+    "Drive simulation from fixed timestep outside ticker or with clamped delta.",
+    "Call `destroy({ children: true, texture: false })` on transient containers and unload unused bundles."
+  ],
+  "required_outputs": "Modular PixiJS renderer layer, atlas config, batch-count & disposal checks.",
+  "verification": "Confirm sprite counts scale smoothly without surging draw calls from interleaved filters.",
+  "failure_conditions": [
+    "Replace expensive per-sprite blur/drop-shadow filters with baked sprite shadows on mobile.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

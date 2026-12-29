@@ -1,0 +1,20 @@
+{
+  "id": "GF-038-NEG",
+  "type": "negative-trigger",
+  "skill": "editor-engine-web-export",
+  "request": "I only need help with: vanilla Canvas 2D. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "editor-engine-web-export"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate editor-engine-web-export."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm editor-engine-web-export was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates editor-engine-web-export.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "device": "fixture-desktop",
+  "browser": "chromium-fixture",
+  "conditions": "synthetic-test-only",
+  "frame_ms": [16.2, 16.5, 16.8, 17.1, 16.4],
+  "load_ms": 420,
+  "playable_ms": 680,
+  "gpu_time_ms": null
+}

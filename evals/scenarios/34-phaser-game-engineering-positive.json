@@ -1,0 +1,27 @@
+{
+  "id": "GF-034-POS",
+  "type": "positive-trigger",
+  "skill": "phaser-game-engineering",
+  "request": "Help me with Phaser for an original Kitway browser game project: Build polished 2D games in Phaser with structured scenes, tilemaps, Arcade/Matter physics, atlases, object groups, and clean restarts.",
+  "required_skills": [
+    "phaser-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Organize scenes: BootScene -> PreloadScene -> MenuScene -> GameScene -> UIScene -> GameOverScene.",
+    "Configure `Phaser.Scale.FIT` / `RESIZE` with safe DPR and integer pixelArt option when needed.",
+    "Pack sprites into texture atlases and pool bullets/enemies/particles via `physics.add.group`.",
+    "Create Tiled tilemaps with explicit collision layers and culled camera bounds.",
+    "Detach scene event listeners on `shutdown` and `destroy` events to prevent duplicate restart callbacks."
+  ],
+  "required_outputs": "Multi-scene Phaser codebase, atlas/tilemap setup, clean shutdown/restart tests.",
+  "verification": "Run repeated scene restarts confirming listener count, score, and object pools reset cleanly.",
+  "failure_conditions": [
+    "Avoid keeping heavy audio/textures duplicated across scene caches; inspect cache keys on unload.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

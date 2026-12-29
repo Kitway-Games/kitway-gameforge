@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "assets/original/kitway-spark.svg",
+      "creator": "Kitway GameForge",
+      "source": "original procedural vector",
+      "license": "Apache-2.0",
+      "permission_basis": "original-creation",
+      "modified": false,
+      "redistribution_allowed": true
+    }
+  ]
+}

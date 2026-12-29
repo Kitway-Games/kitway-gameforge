@@ -1,0 +1,1214 @@
+{
+  "GF-001-POS": {
+    "required": [
+      "gameforge-orchestrator"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-001-NEG": {
+    "required": [],
+    "forbidden": [
+      "gameforge-orchestrator"
+    ]
+  },
+  "GF-002-POS": {
+    "required": [
+      "game-market-research"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-002-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-market-research"
+    ]
+  },
+  "GF-003-POS": {
+    "required": [
+      "game-concept-originality"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-003-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-concept-originality"
+    ]
+  },
+  "GF-004-POS": {
+    "required": [
+      "game-design-document"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-004-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-design-document"
+    ]
+  },
+  "GF-005-POS": {
+    "required": [
+      "browser-game-engine-selector"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-005-NEG": {
+    "required": [],
+    "forbidden": [
+      "browser-game-engine-selector"
+    ]
+  },
+  "GF-006-POS": {
+    "required": [
+      "browser-game-architecture"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-006-NEG": {
+    "required": [],
+    "forbidden": [
+      "browser-game-architecture"
+    ]
+  },
+  "GF-007-POS": {
+    "required": [
+      "2d-html5-game-development"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-007-NEG": {
+    "required": [],
+    "forbidden": [
+      "2d-html5-game-development"
+    ]
+  },
+  "GF-008-POS": {
+    "required": [
+      "3d-browser-game-development"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-008-NEG": {
+    "required": [],
+    "forbidden": [
+      "3d-browser-game-development"
+    ]
+  },
+  "GF-009-POS": {
+    "required": [
+      "gameplay-mechanics-controls"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-009-NEG": {
+    "required": [],
+    "forbidden": [
+      "gameplay-mechanics-controls"
+    ]
+  },
+  "GF-010-POS": {
+    "required": [
+      "game-physics-simulation"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-010-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-physics-simulation"
+    ]
+  },
+  "GF-011-POS": {
+    "required": [
+      "game-ai-pathfinding"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-011-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-ai-pathfinding"
+    ]
+  },
+  "GF-012-POS": {
+    "required": [
+      "game-world-level-design"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-012-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-world-level-design"
+    ]
+  },
+  "GF-013-POS": {
+    "required": [
+      "game-art-direction"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-013-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-art-direction"
+    ]
+  },
+  "GF-014-POS": {
+    "required": [
+      "3d-asset-pipeline"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-014-NEG": {
+    "required": [],
+    "forbidden": [
+      "3d-asset-pipeline"
+    ]
+  },
+  "GF-015-POS": {
+    "required": [
+      "browser-rendering-performance"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-015-NEG": {
+    "required": [],
+    "forbidden": [
+      "browser-rendering-performance"
+    ]
+  },
+  "GF-016-POS": {
+    "required": [
+      "game-performance-profiling"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-016-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-performance-profiling"
+    ]
+  },
+  "GF-017-POS": {
+    "required": [
+      "progressive-game-loading"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-economy-design"
+    ]
+  },
+  "GF-017-NEG": {
+    "required": [],
+    "forbidden": [
+      "progressive-game-loading"
+    ]
+  },
+  "GF-018-POS": {
+    "required": [
+      "mobile-cross-device-optimization"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-018-NEG": {
+    "required": [],
+    "forbidden": [
+      "mobile-cross-device-optimization"
+    ]
+  },
+  "GF-019-POS": {
+    "required": [
+      "game-ui-ux-accessibility"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-019-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-ui-ux-accessibility"
+    ]
+  },
+  "GF-020-POS": {
+    "required": [
+      "game-audio-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-020-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-audio-engineering"
+    ]
+  },
+  "GF-021-POS": {
+    "required": [
+      "game-save-systems"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-021-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-save-systems"
+    ]
+  },
+  "GF-022-POS": {
+    "required": [
+      "game-multiplayer-networking"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-022-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-multiplayer-networking"
+    ]
+  },
+  "GF-023-POS": {
+    "required": [
+      "browser-game-security"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-023-NEG": {
+    "required": [],
+    "forbidden": [
+      "browser-game-security"
+    ]
+  },
+  "GF-024-POS": {
+    "required": [
+      "kitway-platform-integration"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-economy-design"
+    ]
+  },
+  "GF-024-NEG": {
+    "required": [],
+    "forbidden": [
+      "kitway-platform-integration"
+    ]
+  },
+  "GF-025-POS": {
+    "required": [
+      "cloudflare-game-deployment"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-economy-design"
+    ]
+  },
+  "GF-025-NEG": {
+    "required": [],
+    "forbidden": [
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-026-POS": {
+    "required": [
+      "game-qa-testing"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-026-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-qa-testing"
+    ]
+  },
+  "GF-027-POS": {
+    "required": [
+      "browser-compatibility-testing"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-027-NEG": {
+    "required": [],
+    "forbidden": [
+      "browser-compatibility-testing"
+    ]
+  },
+  "GF-028-POS": {
+    "required": [
+      "game-analytics-privacy"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-028-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-analytics-privacy"
+    ]
+  },
+  "GF-029-POS": {
+    "required": [
+      "game-page-seo-metadata"
+    ],
+    "forbidden": [
+      "cloudflare-game-deployment",
+      "game-economy-design"
+    ]
+  },
+  "GF-029-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-page-seo-metadata"
+    ]
+  },
+  "GF-030-POS": {
+    "required": [
+      "game-release-auditor"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-030-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-release-auditor"
+    ]
+  },
+  "GF-031-POS": {
+    "required": [
+      "babylonjs-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-031-NEG": {
+    "required": [],
+    "forbidden": [
+      "babylonjs-game-engineering"
+    ]
+  },
+  "GF-032-POS": {
+    "required": [
+      "playcanvas-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-032-NEG": {
+    "required": [],
+    "forbidden": [
+      "playcanvas-game-engineering"
+    ]
+  },
+  "GF-033-POS": {
+    "required": [
+      "threejs-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-033-NEG": {
+    "required": [],
+    "forbidden": [
+      "threejs-game-engineering"
+    ]
+  },
+  "GF-034-POS": {
+    "required": [
+      "phaser-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-034-NEG": {
+    "required": [],
+    "forbidden": [
+      "phaser-game-engineering"
+    ]
+  },
+  "GF-035-POS": {
+    "required": [
+      "pixijs-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-035-NEG": {
+    "required": [],
+    "forbidden": [
+      "pixijs-game-engineering"
+    ]
+  },
+  "GF-036-POS": {
+    "required": [
+      "canvas-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-036-NEG": {
+    "required": [],
+    "forbidden": [
+      "canvas-game-engineering"
+    ]
+  },
+  "GF-037-POS": {
+    "required": [
+      "webgl-webgpu-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-037-NEG": {
+    "required": [],
+    "forbidden": [
+      "webgl-webgpu-engineering"
+    ]
+  },
+  "GF-038-POS": {
+    "required": [
+      "editor-engine-web-export"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-economy-design"
+    ]
+  },
+  "GF-038-NEG": {
+    "required": [],
+    "forbidden": [
+      "editor-engine-web-export"
+    ]
+  },
+  "GF-039-POS": {
+    "required": [
+      "vehicle-driving-simulation"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-039-NEG": {
+    "required": [],
+    "forbidden": [
+      "vehicle-driving-simulation"
+    ]
+  },
+  "GF-040-POS": {
+    "required": [
+      "racing-game-systems"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-040-NEG": {
+    "required": [],
+    "forbidden": [
+      "racing-game-systems"
+    ]
+  },
+  "GF-041-POS": {
+    "required": [
+      "flight-game-simulation"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-041-NEG": {
+    "required": [],
+    "forbidden": [
+      "flight-game-simulation"
+    ]
+  },
+  "GF-042-POS": {
+    "required": [
+      "machinery-construction-simulation"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-042-NEG": {
+    "required": [],
+    "forbidden": [
+      "machinery-construction-simulation"
+    ]
+  },
+  "GF-043-POS": {
+    "required": [
+      "character-controller-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-043-NEG": {
+    "required": [],
+    "forbidden": [
+      "character-controller-engineering"
+    ]
+  },
+  "GF-044-POS": {
+    "required": [
+      "game-camera-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-044-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-camera-engineering"
+    ]
+  },
+  "GF-045-POS": {
+    "required": [
+      "game-animation-systems"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-045-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-animation-systems"
+    ]
+  },
+  "GF-046-POS": {
+    "required": [
+      "game-combat-action-systems"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-046-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-combat-action-systems"
+    ]
+  },
+  "GF-047-POS": {
+    "required": [
+      "game-core-loop-design"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-047-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-core-loop-design"
+    ]
+  },
+  "GF-048-POS": {
+    "required": [
+      "game-progression-balancing"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-048-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-progression-balancing"
+    ]
+  },
+  "GF-049-POS": {
+    "required": [
+      "game-economy-design"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-049-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-economy-design"
+    ]
+  },
+  "GF-050-POS": {
+    "required": [
+      "game-tutorial-onboarding"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-050-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-tutorial-onboarding"
+    ]
+  },
+  "GF-051-POS": {
+    "required": [
+      "game-feel-polish"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-051-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-feel-polish"
+    ]
+  },
+  "GF-052-POS": {
+    "required": [
+      "game-playtesting-research"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-052-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-playtesting-research"
+    ]
+  },
+  "GF-053-POS": {
+    "required": [
+      "game-localization"
+    ],
+    "forbidden": [
+      "cloudflare-game-deployment",
+      "game-economy-design"
+    ]
+  },
+  "GF-053-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-localization"
+    ]
+  },
+  "GF-054-POS": {
+    "required": [
+      "game-lighting-shadows"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-054-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-lighting-shadows"
+    ]
+  },
+  "GF-055-POS": {
+    "required": [
+      "game-material-shader-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-055-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-material-shader-engineering"
+    ]
+  },
+  "GF-056-POS": {
+    "required": [
+      "game-vfx-particles"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-056-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-vfx-particles"
+    ]
+  },
+  "GF-057-POS": {
+    "required": [
+      "game-2d-asset-pipeline"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-057-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-2d-asset-pipeline"
+    ]
+  },
+  "GF-058-POS": {
+    "required": [
+      "blender-game-asset-workflow"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-058-NEG": {
+    "required": [],
+    "forbidden": [
+      "blender-game-asset-workflow"
+    ]
+  },
+  "GF-059-POS": {
+    "required": [
+      "game-world-streaming"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-059-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-world-streaming"
+    ]
+  },
+  "GF-060-POS": {
+    "required": [
+      "game-adaptive-quality"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-060-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-adaptive-quality"
+    ]
+  },
+  "GF-061-POS": {
+    "required": [
+      "game-memory-resource-management"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-061-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-memory-resource-management"
+    ]
+  },
+  "GF-062-POS": {
+    "required": [
+      "game-build-bundle-optimization"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-062-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-build-bundle-optimization"
+    ]
+  },
+  "GF-063-POS": {
+    "required": [
+      "game-debugging-diagnostics"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-063-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-debugging-diagnostics"
+    ]
+  },
+  "GF-064-POS": {
+    "required": [
+      "game-replay-determinism"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-064-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-replay-determinism"
+    ]
+  },
+  "GF-065-POS": {
+    "required": [
+      "game-worker-parallelism"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-065-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-worker-parallelism"
+    ]
+  },
+  "GF-066-POS": {
+    "required": [
+      "game-package-validation"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-066-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-package-validation"
+    ]
+  },
+  "GF-067-POS": {
+    "required": [
+      "game-dependency-license-management"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-067-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-dependency-license-management"
+    ]
+  },
+  "GF-068-POS": {
+    "required": [
+      "game-post-release-maintenance"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-economy-design"
+    ]
+  },
+  "GF-068-NEG": {
+    "required": [],
+    "forbidden": [
+      "game-post-release-maintenance"
+    ]
+  },
+  "GF-069-POS": {
+    "required": [
+      "gameforge-skill-authoring"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-069-NEG": {
+    "required": [],
+    "forbidden": [
+      "gameforge-skill-authoring"
+    ]
+  },
+  "GF-070-POS": {
+    "required": [
+      "gameforge-research-maintenance"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-070-NEG": {
+    "required": [],
+    "forbidden": [
+      "gameforge-research-maintenance"
+    ]
+  },
+  "GF-M01": {
+    "required": [
+      "gameforge-orchestrator",
+      "2d-html5-game-development",
+      "phaser-game-engineering",
+      "character-controller-engineering",
+      "game-qa-testing"
+    ],
+    "forbidden": [
+      "flight-game-simulation",
+      "cloudflare-game-deployment"
+    ]
+  },
+  "GF-M02": {
+    "required": [
+      "gameforge-orchestrator",
+      "browser-game-engine-selector",
+      "3d-browser-game-development",
+      "vehicle-driving-simulation",
+      "game-camera-engineering",
+      "mobile-cross-device-optimization"
+    ],
+    "forbidden": [
+      "game-economy-design",
+      "game-multiplayer-networking"
+    ]
+  },
+  "GF-M03": {
+    "required": [
+      "gameforge-orchestrator",
+      "vehicle-driving-simulation",
+      "game-ai-pathfinding",
+      "game-world-streaming",
+      "game-adaptive-quality"
+    ],
+    "forbidden": [
+      "flight-game-simulation",
+      "game-localization"
+    ]
+  },
+  "GF-M04": {
+    "required": [
+      "game-performance-profiling",
+      "browser-rendering-performance",
+      "babylonjs-game-engineering"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-economy-design"
+    ]
+  },
+  "GF-M05": {
+    "required": [
+      "3d-asset-pipeline",
+      "blender-game-asset-workflow",
+      "game-performance-profiling"
+    ],
+    "forbidden": [
+      "2d-html5-game-development",
+      "game-multiplayer-networking"
+    ]
+  },
+  "GF-M06": {
+    "required": [
+      "gameplay-mechanics-controls",
+      "mobile-cross-device-optimization",
+      "game-qa-testing"
+    ],
+    "forbidden": [
+      "flight-game-simulation",
+      "game-page-seo-metadata"
+    ]
+  },
+  "GF-M07": {
+    "required": [
+      "progressive-game-loading",
+      "game-build-bundle-optimization",
+      "game-qa-testing"
+    ],
+    "forbidden": [
+      "game-combat-action-systems",
+      "game-economy-design"
+    ]
+  },
+  "GF-M08": {
+    "required": [
+      "game-performance-profiling",
+      "game-memory-resource-management",
+      "game-debugging-diagnostics"
+    ],
+    "forbidden": [
+      "game-page-seo-metadata",
+      "game-market-research"
+    ]
+  },
+  "GF-M09": {
+    "required": [
+      "game-ai-pathfinding",
+      "game-performance-profiling",
+      "vehicle-driving-simulation"
+    ],
+    "forbidden": [
+      "game-audio-engineering",
+      "game-localization"
+    ]
+  },
+  "GF-M10": {
+    "required": [
+      "game-localization",
+      "game-ui-ux-accessibility",
+      "game-qa-testing"
+    ],
+    "forbidden": [
+      "vehicle-driving-simulation",
+      "3d-asset-pipeline"
+    ]
+  },
+  "GF-M11": {
+    "required": [
+      "game-package-validation",
+      "kitway-platform-integration",
+      "game-qa-testing"
+    ],
+    "forbidden": [
+      "game-core-loop-design",
+      "blender-game-asset-workflow"
+    ]
+  },
+  "GF-M12": {
+    "required": [
+      "kitway-platform-integration",
+      "browser-game-security",
+      "browser-compatibility-testing"
+    ],
+    "forbidden": [
+      "game-economy-design",
+      "game-vfx-particles"
+    ]
+  },
+  "GF-M13": {
+    "required": [
+      "cloudflare-game-deployment",
+      "browser-game-security",
+      "game-post-release-maintenance"
+    ],
+    "forbidden": [
+      "character-controller-engineering",
+      "game-2d-asset-pipeline"
+    ]
+  },
+  "GF-M14": {
+    "required": [
+      "game-release-auditor",
+      "game-qa-testing",
+      "game-package-validation",
+      "game-dependency-license-management",
+      "browser-game-security"
+    ],
+    "forbidden": [
+      "game-market-research"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-003-NEG",
+  "type": "negative-trigger",
+  "skill": "game-concept-originality",
+  "request": "I only need help with: frame-time profiling. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-concept-originality"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-concept-originality."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-concept-originality was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-concept-originality.",
+    "Modifies unrelated game systems."
+  ]
+}

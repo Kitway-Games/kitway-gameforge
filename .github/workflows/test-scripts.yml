@@ -1,0 +1,26 @@
+name: test-scripts
+
+'on':
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/evaluate_routing.py evals/fixtures/sample-routing.json
+      - run: python benchmarks/asset-optimization-lab/run.py reports/asset-ci
+      - run: python scripts/analyze_build_size.py reports/asset-ci/raw --out reports/size-ci

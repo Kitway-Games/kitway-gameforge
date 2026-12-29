@@ -1,0 +1,27 @@
+{
+  "id": "GF-008-POS",
+  "type": "positive-trigger",
+  "skill": "3d-browser-game-development",
+  "request": "Help me with 3D browser game for an original Kitway browser game project: Architect and build smooth real-time 3D browser games with cameras, lighting, GLB assets, physics, and WebGL/WebGPU fallback.",
+  "required_skills": [
+    "3d-browser-game-development"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Stand up engine, WebGL2 context loss handler, camera, sky/fog, and graybox geometry.",
+    "Load versioned GLB assets asynchronously with explicit error and retry UI.",
+    "Integrate physics colliders (primitives/compounds over high-poly mesh colliders).",
+    "Implement gameplay triggers, animation blending, and third/first-person camera collision.",
+    "Add quality tier settings (High/Medium/Low) and instancing/LOD where scene profile warrants."
+  ],
+  "required_outputs": "Playable 3D game build, asset manifest, quality tier config, profiling evidence.",
+  "verification": "Verify camera clipping, lighting readability across all 3 quality tiers, and disposal on scene unload.",
+  "failure_conditions": [
+    "Render a clear WebGL-unavailable recovery UI instead of a blank or throwing canvas.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

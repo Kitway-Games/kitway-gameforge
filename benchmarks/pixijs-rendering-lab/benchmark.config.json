@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "pixijs-rendering-lab",
+  "title": "PixiJS Rendering Lab",
+  "status": "methodology-and-config",
+  "baseline_recorded": false,
+  "requires_engine_install": true
+}

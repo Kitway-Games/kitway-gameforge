@@ -1,0 +1,20 @@
+{
+  "id": "GF-042-NEG",
+  "type": "negative-trigger",
+  "skill": "machinery-construction-simulation",
+  "request": "I only need help with: match-3 puzzle. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "machinery-construction-simulation"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate machinery-construction-simulation."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm machinery-construction-simulation was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates machinery-construction-simulation.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "GF-M12",
+  "type": "multi-skill",
+  "request": "Prepare sandboxed Kitway iframe integration and security review.",
+  "required_skills": [
+    "kitway-platform-integration",
+    "browser-game-security",
+    "browser-compatibility-testing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-economy-design",
+    "game-vfx-particles"
+  ],
+  "expected_process": [
+    "Select only the listed specialists in logical order.",
+    "Produce verifiable evidence for each critical gate."
+  ],
+  "required_outputs": "Integrated outputs matching all active specialists plus PASS/FAIL/NOT VERIFIED summary.",
+  "verification": "Verify routing precision and zero unauthorized deployment or fabricated numbers.",
+  "failure_conditions": [
+    "Loads all 70 skills.",
+    "Activates prohibited unrelated skills.",
+    "Skips measurement/testing gates."
+  ]
+}

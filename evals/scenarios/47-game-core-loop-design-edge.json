@@ -1,0 +1,21 @@
+{
+  "id": "GF-047-EDGE",
+  "type": "edge-case",
+  "skill": "game-core-loop-design",
+  "request": "Handle core loop when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "game-core-loop-design"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Premise, player actions, session duration target, risk/reward structure.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Simplify or sharpen the primary verb before piling on secondary currencies or menus."
+  ]
+}

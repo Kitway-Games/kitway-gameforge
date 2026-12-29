@@ -1,0 +1,6 @@
+{
+  "device": "fixture-desktop",
+  "browser": "chromium-fixture",
+  "conditions": "synthetic-test-only",
+  "frame_ms": [-1, 0]
+}

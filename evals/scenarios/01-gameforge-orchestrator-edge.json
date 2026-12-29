@@ -1,0 +1,21 @@
+{
+  "id": "GF-001-EDGE",
+  "type": "edge-case",
+  "skill": "gameforge-orchestrator",
+  "request": "Handle new game when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "gameforge-orchestrator"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: User brief, existing codebase state, target devices, delivery origin constraints.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Halt release approval if critical stages lack evidence; report blockers explicitly."
+  ]
+}

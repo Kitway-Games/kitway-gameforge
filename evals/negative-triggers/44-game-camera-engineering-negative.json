@@ -1,0 +1,20 @@
+{
+  "id": "GF-044-NEG",
+  "type": "negative-trigger",
+  "skill": "game-camera-engineering",
+  "request": "I only need help with: save JSON schema. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-camera-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-camera-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-camera-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-camera-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

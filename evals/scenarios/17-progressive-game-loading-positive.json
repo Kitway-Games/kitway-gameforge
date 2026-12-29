@@ -1,0 +1,27 @@
+{
+  "id": "GF-017-POS",
+  "type": "positive-trigger",
+  "skill": "progressive-game-loading",
+  "request": "Help me with slow load for an original Kitway browser game project: Minimize time-to-first-playable by splitting critical boot bundles, streaming secondary content, and handling network retries.",
+  "required_skills": [
+    "progressive-game-loading"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Audit initial JS, WASM, audio, texture, and GLB waterfall under synthetic throttled profiles.",
+    "Split engine/editor plugins and level 2+ assets via dynamic import or queued fetch.",
+    "Implement bounded concurrent asset queue with AbortController cancellation.",
+    "Add exponential-backoff retry on transient failures and explicit manual retry UI on fatal errors.",
+    "Display truthful progress (loaded/total bytes or phases) without fake stalling bars."
+  ],
+  "required_outputs": "Loading dependency graph, progressive loader implementation, cold/warm load evidence.",
+  "verification": "Confirm level 1 is interactive before secondary assets finish, and test offline/500 failure recovery.",
+  "failure_conditions": [
+    "Fail gracefully with actionable retry button; never leave a permanently frozen spinner.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,53 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+env/
+.npm/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Generated builds, reports & temporary output
+dist/
+dist-ssr/
+build/
+reports/
+test-results/
+playwright-report/
+.playwright-cli/
+.tmp_build/
+*.log
+*.tmp
+*.zip
+kitway-gameforge.zip
+
+# Local credentials, secrets & private configs
+.env
+.env.*
+!.env.example
+secrets/
+*.local.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Runtime / platform scratch directories (not repository source)
+.aistudio/
+.claude/skills

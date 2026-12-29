@@ -1,0 +1,27 @@
+{
+  "id": "GF-039-POS",
+  "type": "positive-trigger",
+  "skill": "vehicle-driving-simulation",
+  "request": "Help me with car driving for an original Kitway browser game project: Design responsive, enjoyable arcade-to-semi-sim car, truck, and motorcycle driving controllers, traction, braking, and recovery.",
+  "required_skills": [
+    "vehicle-driving-simulation"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Separate VehicleInput (throttle, brake/reverse, steer, handbrake) from physics tick.",
+    "Apply speed-sensitive steering curves, ackermann/turn-radius bounds, and smooth centering.",
+    "Tune center-of-mass low enough to prevent accidental flips on curbs/ramps.",
+    "Compute traction/drag per surface (asphalt, dirt, grass, ice) with clear tire/audio feedback.",
+    "Sync spinning/steering visual wheel meshes to controller state and add unstuck/flip reset."
+  ],
+  "required_outputs": "Vehicle controller + handling config JSON, surface table, regression handling tests.",
+  "verification": "Verify turning circle, braking distance, reverse-parking precision, and frame-rate independence (30 vs 60 Hz).",
+  "failure_conditions": [
+    "Clamp angular velocity and provide safe reset-to-road action if wedged or overturned.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

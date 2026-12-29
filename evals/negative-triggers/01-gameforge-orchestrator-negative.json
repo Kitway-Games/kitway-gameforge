@@ -1,0 +1,20 @@
+{
+  "id": "GF-001-NEG",
+  "type": "negative-trigger",
+  "skill": "gameforge-orchestrator",
+  "request": "I only need help with: single CSS tweak. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "gameforge-orchestrator"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate gameforge-orchestrator."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm gameforge-orchestrator was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates gameforge-orchestrator.",
+    "Modifies unrelated game systems."
+  ]
+}

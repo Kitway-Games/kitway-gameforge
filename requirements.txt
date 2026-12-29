@@ -1,0 +1,3 @@
+# Optional YAML parser for full GitHub Actions workflow validation.
+# Core GameForge skill validators also run with zero external dependencies on Python 3.10+.
+PyYAML>=6.0.1

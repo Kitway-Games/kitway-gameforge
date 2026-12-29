@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/game-project.schema.json",
+  "title": "Game Project",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "version",
+    "engine",
+    "dimension",
+    "profile",
+    "entry"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "engine": {
+      "type": "string"
+    },
+    "dimension": {
+      "enum": [
+        "2d",
+        "2.5d",
+        "3d"
+      ]
+    },
+    "profile": {
+      "type": "string"
+    },
+    "entry": {
+      "type": "string"
+    }
+  }
+}

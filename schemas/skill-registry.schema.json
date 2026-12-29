@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/skill-registry.schema.json",
+  "title": "Skill Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "collection",
+    "count",
+    "skills"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer"
+    },
+    "collection": {
+      "type": "string"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "version",
+          "group",
+          "activation",
+          "skill_path"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 64
+          },
+          "title": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "group": {
+            "type": "string"
+          },
+          "activation": {
+            "type": "object",
+            "required": [
+              "include",
+              "exclude"
+            ]
+          },
+          "skill_path": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

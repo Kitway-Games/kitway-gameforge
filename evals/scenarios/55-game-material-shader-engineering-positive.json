@@ -1,0 +1,27 @@
+{
+  "id": "GF-055-POS",
+  "type": "positive-trigger",
+  "skill": "game-material-shader-engineering",
+  "request": "Help me with PBR material for an original Kitway browser game project: Optimize PBR materials, custom GLSL/WGSL shaders, texture channels, alpha modes, and shader compilation costs across browsers.",
+  "required_skills": [
+    "game-material-shader-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Audit total unique materials and merge duplicates differing only by tweakable tint/params.",
+    "Pack metalness/roughness/AO into single ORM channel texture to cut samplers.",
+    "Avoid expensive branches, dynamic loops, and excessive `discard` inside mobile fragment shaders.",
+    "Test shader precision (`highp` for positions/UVs, `mediump` for simple colors where safe).",
+    "Pre-warm critical materials during load screen to minimize first-frame compile hitch."
+  ],
+  "required_outputs": "Material catalog, channel-packing specs, shader compatibility notes.",
+  "verification": "Verify materials render identically across desktop and mobile precision modes with zero compile errors.",
+  "failure_conditions": [
+    "Provide simplified unlit/lambert/non-PBR fallback shader if mobile fill rate misses target.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

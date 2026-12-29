@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "phaser-2d-lab",
+  "title": "Phaser 2D Lab",
+  "status": "methodology-and-config",
+  "baseline_recorded": false,
+  "requires_engine_install": true
+}

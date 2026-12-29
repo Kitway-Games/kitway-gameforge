@@ -1,0 +1,8 @@
+{
+  "engine": "playcanvas",
+  "name": "PlayCanvas Engine",
+  "verified_date": "2026-12-29",
+  "recommended_baseline": "Check latest stable release via official docs before pinning",
+  "license_summary": "MIT (engine)",
+  "runtime_verification": "NOT VERIFIED"
+}

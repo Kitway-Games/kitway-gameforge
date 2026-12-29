@@ -1,0 +1,27 @@
+{
+  "id": "GF-024-POS",
+  "type": "positive-trigger",
+  "skill": "kitway-platform-integration",
+  "request": "Help me with Kitway integration for an original Kitway browser game project: Prepare standalone portable HTML5 builds, relative paths, fullscreen/Escape handling, and isolated iframe integration for Kitway Games.",
+  "required_skills": [
+    "kitway-platform-integration"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "game-economy-design"
+  ],
+  "expected_process": [
+    "Verify standalone build has index.html at root and strictly relative local asset paths.",
+    "Run scripts/packaging/check_relative_paths.py and check_external_resources.py.",
+    "Test serving under a nested subdirectory path (e.g., /games/slug/v1/) to catch broken root paths.",
+    "Verify responsive iframe resizing, focus transfer, Escape/fullscreen exit, and postMessage contract.",
+    "Package verified ZIP via scripts/packaging/package_game.py without modifying live infrastructure."
+  ],
+  "required_outputs": "Portable ZIP, integration manifest, local iframe host test result, CORS/header notes.",
+  "verification": "Open game inside platforms/kitway/examples/local-iframe-host/ and test resize, pause, fullscreen, audio.",
+  "failure_conditions": [
+    "Never touch production website, Workers, D1, or bucket permissions without explicit owner approval.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

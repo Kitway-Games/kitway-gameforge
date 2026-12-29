@@ -1,0 +1,27 @@
+{
+  "id": "GF-021-POS",
+  "type": "positive-trigger",
+  "skill": "game-save-systems",
+  "request": "Help me with save game for an original Kitway browser game project: Build resilient, versioned local/IndexedDB persistence with schema validation, migrations, and storage-denial fallback.",
+  "required_skills": [
+    "game-save-systems"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Split lightweight preferences (localStorage) from large structured progress/replays (IndexedDB).",
+    "Include explicit schemaVersion in every saved record and validate types strictly on load.",
+    "Write pure, unit-tested migration functions (v1 -> v2 -> ...) for backward compatibility.",
+    "Wrap reads/writes in try/catch with MemoryStorage fallback and non-blocking user notice.",
+    "Provide explicit Reset Progress action with safe confirmation."
+  ],
+  "required_outputs": "Versioned save adapter, migration functions, corruption/denial unit tests.",
+  "verification": "Test missing, malformed JSON, outdated schema, quota-exceeded, and blocked storage environments.",
+  "failure_conditions": [
+    "Preserve corrupt raw data under a backup key when possible instead of silently crashing on load.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

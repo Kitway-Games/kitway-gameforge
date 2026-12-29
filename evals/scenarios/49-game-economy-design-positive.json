@@ -1,0 +1,27 @@
+{
+  "id": "GF-049-POS",
+  "type": "positive-trigger",
+  "skill": "game-economy-design",
+  "request": "Help me with game economy for an original Kitway browser game project: Model balanced in-game currencies, sources, sinks, upgrade costs, and anti-exploit validation without manipulative dark patterns.",
+  "required_skills": [
+    "game-economy-design"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Map every currency Source (missions, combos, bonuses) and Sink (upgrades, unlocks, cosmetics).",
+    "Model expected earnings vs upgrade cost curves to prevent runaway inflation or starvation.",
+    "Prevent negative-balance, double-spend, and NaN/overflow exploits via strict integer math.",
+    "Ensure upgrades produce perceptible gameplay improvement.",
+    "Clamp persisted rewards and verify offline/save integrity."
+  ],
+  "required_outputs": "Sources/sinks table, cost curve JSON, edge-case validation tests.",
+  "verification": "Test zero-balance buy attempts, max-tier caps, integer overflow, and full-progression pacing.",
+  "failure_conditions": [
+    "Provide clear earn paths so players can never soft-lock by spending currency sub-optimally.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

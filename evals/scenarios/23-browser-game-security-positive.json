@@ -1,0 +1,27 @@
+{
+  "id": "GF-023-POS",
+  "type": "positive-trigger",
+  "skill": "browser-game-security",
+  "request": "Help me with iframe security for an original Kitway browser game project: Enforce least-privilege iframe sandboxing, CSP, strict postMessage validation, XSS prevention, and secret isolation.",
+  "required_skills": [
+    "browser-game-security"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Host games on a dedicated runtime origin separate from the main website/account cookies.",
+    "Apply minimal sandbox permissions (start with allow-scripts; justify every extra flag).",
+    "Draft restrictive Content-Security-Policy limiting script-src, img-src, media-src, connect-src.",
+    "Validate postMessage event.source, exact allowed origin, message schema, and permitted action.",
+    "Reject unsafe HTML injection, arbitrary redirects, and unreviewed external script dependencies."
+  ],
+  "required_outputs": "Origin & permission matrix, CSP draft, postMessage schema, dependency audit findings.",
+  "verification": "Test spoofed origins, malformed messages, XSS strings, and unauthorized external resource blocking.",
+  "failure_conditions": [
+    "Withhold release approval whenever trust boundaries or secret separation are unclear.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

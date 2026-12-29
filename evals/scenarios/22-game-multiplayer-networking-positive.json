@@ -1,0 +1,27 @@
+{
+  "id": "GF-022-POS",
+  "type": "positive-trigger",
+  "skill": "game-multiplayer-networking",
+  "request": "Help me with multiplayer for an original Kitway browser game project: Design secure, authoritative WebSocket/WebRTC multiplayer architectures with interpolation, reconciliation, and reconnect handling.",
+  "required_skills": [
+    "game-multiplayer-networking"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Specify authoritative state ownership and compact validated input/state messages.",
+    "Choose WebSockets for reliable server-authoritative matches; WebRTC DataChannels only when justified.",
+    "Implement client-side prediction, server reconciliation, and entity interpolation buffers.",
+    "Design lobby, timeout, disconnect, reconnect, and rate-limiting state transitions.",
+    "Validate message schemas, sequence bounds, and anti-cheat invariants on the server."
+  ],
+  "required_outputs": "Protocol spec, state authority model, disconnect/latency test plan.",
+  "verification": "Test packet delay, out-of-order messages, duplicate packets, forged scores, and mid-match drop/reconnect.",
+  "failure_conditions": [
+    "Fail closed on invalid inputs or authority mismatches; display clear reconnecting/disconnected state.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

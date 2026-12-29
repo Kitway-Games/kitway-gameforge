@@ -1,0 +1,20 @@
+{
+  "id": "GF-023-NEG",
+  "type": "negative-trigger",
+  "skill": "browser-game-security",
+  "request": "I only need help with: car suspension. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "browser-game-security"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate browser-game-security."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm browser-game-security was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates browser-game-security.",
+    "Modifies unrelated game systems."
+  ]
+}

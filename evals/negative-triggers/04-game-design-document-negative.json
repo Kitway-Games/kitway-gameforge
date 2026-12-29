@@ -1,0 +1,20 @@
+{
+  "id": "GF-004-NEG",
+  "type": "negative-trigger",
+  "skill": "game-design-document",
+  "request": "I only need help with: GLB compression. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-design-document"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-design-document."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-design-document was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-design-document.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/asset-manifest.schema.json",
+  "title": "Asset Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "assets"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "creator",
+          "source",
+          "license",
+          "permission_basis",
+          "modified",
+          "redistribution_allowed"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "creator": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "permission_basis": {
+            "type": "string"
+          },
+          "modified": {
+            "type": "boolean"
+          },
+          "redistribution_allowed": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

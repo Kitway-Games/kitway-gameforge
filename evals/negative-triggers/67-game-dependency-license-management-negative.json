@@ -1,0 +1,20 @@
+{
+  "id": "GF-067-NEG",
+  "type": "negative-trigger",
+  "skill": "game-dependency-license-management",
+  "request": "I only need help with: camera lerp. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-dependency-license-management"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-dependency-license-management."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-dependency-license-management was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-dependency-license-management.",
+    "Modifies unrelated game systems."
+  ]
+}

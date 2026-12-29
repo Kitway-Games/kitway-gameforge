@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/evaluation.schema.json",
+  "title": "Evaluation",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "request",
+    "required_skills",
+    "prohibited_unnecessary_skills",
+    "failure_conditions"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "positive-trigger",
+        "negative-trigger",
+        "edge-case",
+        "multi-skill"
+      ]
+    },
+    "request": {
+      "type": "string"
+    },
+    "required_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "prohibited_unnecessary_skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "failure_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-010-NEG",
+  "type": "negative-trigger",
+  "skill": "game-physics-simulation",
+  "request": "I only need help with: font loading. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-physics-simulation"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-physics-simulation."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-physics-simulation was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-physics-simulation.",
+    "Modifies unrelated game systems."
+  ]
+}

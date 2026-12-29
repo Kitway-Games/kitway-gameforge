@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "collection": "kitway-gameforge",
+  "count": 1,
+  "skills": [
+    {
+      "id": "gameforge-core",
+      "title": "GameForge Core",
+      "version": "1.0.0",
+      "group": "core",
+      "activation": { "include": ["game"], "exclude": ["non-game"] },
+      "skill_path": ".agents/skills/gameforge-core/SKILL.md"
+    }
+  ]
+}

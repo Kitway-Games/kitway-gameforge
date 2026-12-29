@@ -1,0 +1,27 @@
+{
+  "id": "GF-030-POS",
+  "type": "positive-trigger",
+  "skill": "game-release-auditor",
+  "request": "Help me with release audit for an original Kitway browser game project: Execute the final evidence-based release gate audit across originality, gameplay, visuals, performance, security, and packaging.",
+  "required_skills": [
+    "game-release-auditor"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Verify artifact hash/version matches every submitted test and performance report.",
+    "Evaluate all 8 gate groups in config/release-gates.json (originality, gameplay, visuals, performance, compatibility, security, packaging, deployment).",
+    "Assign PASS, FAIL, NOT VERIFIED, or NOT APPLICABLE (with justification) per gate.",
+    "Verify no secrets, debug panels, broken relative paths, or unapproved external calls exist.",
+    "Output decision (BLOCKED / HOLD / DEVELOPMENT CANDIDATE / RELEASE CANDIDATE / READY FOR APPROVAL) + remediation list."
+  ],
+  "required_outputs": "Signed-off release audit Markdown/JSON, gate matrix, exact blocker & follow-up list.",
+  "verification": "Confirm every PASS links to an identifiable report file, test log, or captured artifact.",
+  "failure_conditions": [
+    "Withhold approval and preserve previous live release whenever critical evidence is missing.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

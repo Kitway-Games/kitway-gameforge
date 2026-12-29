@@ -1,0 +1,21 @@
+{
+  "id": "GF-060-EDGE",
+  "type": "edge-case",
+  "skill": "game-adaptive-quality",
+  "request": "Handle adaptive quality when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "game-adaptive-quality"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Frame-time budget targets, visual knobs allowed to adjust, minimum resolution floor, manual user override.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Clamp dynamic DPR floor (e.g., >= 0.65x) so UI/text stays legible; HUD DOM remains crisp native resolution."
+  ]
+}

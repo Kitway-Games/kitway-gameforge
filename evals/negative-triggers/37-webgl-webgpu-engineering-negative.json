@@ -1,0 +1,20 @@
+{
+  "id": "GF-037-NEG",
+  "type": "negative-trigger",
+  "skill": "webgl-webgpu-engineering",
+  "request": "I only need help with: game economy. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "webgl-webgpu-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate webgl-webgpu-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm webgl-webgpu-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates webgl-webgpu-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

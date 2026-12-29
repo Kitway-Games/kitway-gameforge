@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/device-result.schema.json",
+  "title": "Device Result",
+  "type": "object",
+  "required": [
+    "device_id",
+    "os",
+    "browser",
+    "viewport",
+    "emulated",
+    "status"
+  ],
+  "properties": {
+    "device_id": {
+      "type": "string"
+    },
+    "os": {
+      "type": "string"
+    },
+    "browser": {
+      "type": "string"
+    },
+    "viewport": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "emulated": {
+      "type": "boolean"
+    },
+    "status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT VERIFIED"
+      ]
+    }
+  }
+}

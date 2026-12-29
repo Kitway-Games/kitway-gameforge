@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "platform": "Kitway Games",
+  "website_origin": "https://kitwaygames.com",
+  "runtime_origin": "https://games.kitwaygames.com",
+  "storage": "cloudflare-r2",
+  "format": "standalone-html5",
+  "entry": "index.html",
+  "relative_assets": true,
+  "sandboxed_iframe": true,
+  "ads_inside_iframe": false,
+  "auto_deploy": false,
+  "live_config_status": "NOT VERIFIED"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-009-NEG",
+  "type": "negative-trigger",
+  "skill": "gameplay-mechanics-controls",
+  "request": "I only need help with: R2 bucket CORS. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "gameplay-mechanics-controls"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate gameplay-mechanics-controls."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm gameplay-mechanics-controls was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates gameplay-mechanics-controls.",
+    "Modifies unrelated game systems."
+  ]
+}

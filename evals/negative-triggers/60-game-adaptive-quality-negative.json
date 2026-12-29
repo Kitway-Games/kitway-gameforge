@@ -1,0 +1,20 @@
+{
+  "id": "GF-060-NEG",
+  "type": "negative-trigger",
+  "skill": "game-adaptive-quality",
+  "request": "I only need help with: license generator. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-adaptive-quality"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-adaptive-quality."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-adaptive-quality was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-adaptive-quality.",
+    "Modifies unrelated game systems."
+  ]
+}

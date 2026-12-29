@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "tiers": {
+    "high": {
+      "hardware_scaling": 1.0,
+      "max_dpr": 2.0,
+      "shadows": "directional-pcf",
+      "shadow_map_size": 1024,
+      "particle_scale": 1.0,
+      "lod_bias": 1.0
+    },
+    "medium": {
+      "hardware_scaling": 1.25,
+      "max_dpr": 1.5,
+      "shadows": "directional-basic",
+      "shadow_map_size": 512,
+      "particle_scale": 0.6,
+      "lod_bias": 0.75
+    },
+    "low": {
+      "hardware_scaling": 1.6,
+      "max_dpr": 1.0,
+      "shadows": "blob-only",
+      "shadow_map_size": 0,
+      "particle_scale": 0.3,
+      "lod_bias": 0.5
+    }
+  },
+  "adaptation": {
+    "downshift_p95_ms": 34.0,
+    "upshift_p95_ms": 17.5,
+    "sample_window_frames": 90,
+    "cooldown_ms": 5000,
+    "preserve_gameplay": true
+  }
+}

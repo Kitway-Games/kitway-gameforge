@@ -1,0 +1,20 @@
+{
+  "id": "GF-021-NEG",
+  "type": "negative-trigger",
+  "skill": "game-save-systems",
+  "request": "I only need help with: shadow cascade. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-save-systems"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-save-systems."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-save-systems was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-save-systems.",
+    "Modifies unrelated game systems."
+  ]
+}

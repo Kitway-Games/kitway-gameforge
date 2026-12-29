@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-12-29",
+  "sources": [
+    {
+      "id": "agent-skills-spec",
+      "title": "Agent Skills Specification",
+      "url": "https://agentskills.io/specification",
+      "publisher": "Agent Skills",
+      "category": "agent-skills",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator",
+        "gameforge-skill-authoring"
+      ],
+      "limitations": "Discovery depends on client support."
+    },
+    {
+      "id": "agent-skills-repo",
+      "title": "Agent Skills GitHub Repository",
+      "url": "https://github.com/agentskills/agentskills",
+      "publisher": "Agent Skills",
+      "category": "agent-skills",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-skill-authoring"
+      ],
+      "limitations": "Check latest commits before upgrading schemas."
+    },
+    {
+      "id": "agent-skills-evals",
+      "title": "Evaluating Skill Output Quality",
+      "url": "https://agentskills.io/skill-creation/evaluating-skills",
+      "publisher": "Agent Skills",
+      "category": "evaluation",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-skill-authoring",
+        "game-qa-testing"
+      ],
+      "limitations": "Model evals require API or manual workspace runs."
+    },
+    {
+      "id": "openai-skills",
+      "title": "OpenAI Codex Skills",
+      "url": "https://github.com/openai/skills",
+      "publisher": "OpenAI",
+      "category": "integrations",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator"
+      ],
+      "limitations": "Client version dependent."
+    },
+    {
+      "id": "openai-codex-workflow",
+      "title": "Iterating Development Workflows with Codex",
+      "url": "https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex",
+      "publisher": "OpenAI",
+      "category": "integrations",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator"
+      ],
+      "limitations": "Not tested live in this container."
+    },
+    {
+      "id": "gemini-cli-skills",
+      "title": "Gemini CLI Skills Documentation",
+      "url": "https://geminicli.com/docs/cli/skills/",
+      "publisher": "Google",
+      "category": "integrations",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator"
+      ],
+      "limitations": "Not tested live in this container."
+    },
+    {
+      "id": "claude-code-skills",
+      "title": "Claude Code Skills Documentation",
+      "url": "https://code.claude.com/docs/en/skills",
+      "publisher": "Anthropic",
+      "category": "integrations",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator"
+      ],
+      "limitations": "Uses .claude/skills adapter path."
+    },
+    {
+      "id": "github-copilot-skills",
+      "title": "GitHub Copilot Agent Skills",
+      "url": "https://docs.github.com/en/copilot/concepts/customizations/agent-skills",
+      "publisher": "GitHub",
+      "category": "integrations",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator"
+      ],
+      "limitations": "Requires agent-enabled Copilot surface."
+    },
+    {
+      "id": "ai-studio-build",
+      "title": "Google AI Studio Build Mode",
+      "url": "https://ai.google.dev/gemini-api/docs/aistudio-build-mode",
+      "publisher": "Google",
+      "category": "integrations",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "gameforge-orchestrator"
+      ],
+      "limitations": "GitHub sync configured via Build mode UI."
+    },
+    {
+      "id": "poki-web-engine",
+      "title": "Choosing Your Web Game Engine",
+      "url": "https://developers.poki.com/guide/web-engine",
+      "publisher": "Poki",
+      "category": "poki-public",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "browser-game-engine-selector",
+        "progressive-game-loading"
+      ],
+      "limitations": "Platform-specific size guidance (5 MB initial / 8 MB total) is not universal for heavy 3D simulators."
+    },
+    {
+      "id": "poki-quality",
+      "title": "Poki Quality Requirements",
+      "url": "https://developers.poki.com/guide/requirements-quality",
+      "publisher": "Poki",
+      "category": "poki-public",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-qa-testing",
+        "game-release-auditor"
+      ],
+      "limitations": "SDK-specific rules excluded from Kitway defaults."
+    },
+    {
+      "id": "poki-look-for",
+      "title": "What Poki Looks For",
+      "url": "https://developers.poki.com/guide/what-we-look-for",
+      "publisher": "Poki",
+      "category": "poki-public",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-core-loop-design",
+        "game-market-research"
+      ],
+      "limitations": "Qualitative public guidance only."
+    },
+    {
+      "id": "poki-testing",
+      "title": "How Poki Testing Works",
+      "url": "https://developers.poki.com/guide/how-testing-works",
+      "publisher": "Poki",
+      "category": "poki-public",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-playtesting-research",
+        "game-qa-testing"
+      ],
+      "limitations": "Internal infrastructure is private and unknown."
+    },
+    {
+      "id": "mdn-webgl",
+      "title": "MDN WebGL Best Practices",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices",
+      "publisher": "MDN",
+      "category": "performance",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "webgl-webgpu-engineering",
+        "browser-rendering-performance"
+      ],
+      "limitations": "Driver-specific behavior still needs device tests."
+    },
+    {
+      "id": "mdn-webgpu",
+      "title": "MDN WebGPU API",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
+      "publisher": "MDN",
+      "category": "performance",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "webgl-webgpu-engineering"
+      ],
+      "limitations": "Always provide WebGL2 fallback."
+    },
+    {
+      "id": "mdn-raf",
+      "title": "MDN requestAnimationFrame",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame",
+      "publisher": "MDN",
+      "category": "performance",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "browser-game-architecture",
+        "game-physics-simulation"
+      ],
+      "limitations": "Not direct GPU timing."
+    },
+    {
+      "id": "mdn-offscreen",
+      "title": "MDN OffscreenCanvas",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/OffscreenCanvas",
+      "publisher": "MDN",
+      "category": "performance",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-worker-parallelism"
+      ],
+      "limitations": "Feature-detect before use."
+    },
+    {
+      "id": "mdn-iframe",
+      "title": "MDN iframe Reference",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe",
+      "publisher": "MDN",
+      "category": "security",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "browser-game-security",
+        "kitway-platform-integration"
+      ],
+      "limitations": "Sandbox flags interact with origin isolation."
+    },
+    {
+      "id": "gaffer-timestep",
+      "title": "Fix Your Timestep",
+      "url": "https://gafferongames.com/post/fix_your_timestep/",
+      "publisher": "Glenn Fiedler",
+      "category": "physics",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 365,
+      "next_review": "2027-12-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-physics-simulation",
+        "game-replay-determinism"
+      ],
+      "limitations": "Clamp frame accumulator to avoid spiral of death."
+    },
+    {
+      "id": "chrome-perf",
+      "title": "Chrome DevTools Performance Reference",
+      "url": "https://developer.chrome.com/docs/devtools/performance/",
+      "publisher": "Google Chrome",
+      "category": "performance",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-performance-profiling"
+      ],
+      "limitations": "Desktop traces differ from mobile GPUs."
+    },
+    {
+      "id": "babylon-docs",
+      "title": "Babylon.js Documentation & Instances",
+      "url": "https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/instances/",
+      "publisher": "Babylon.js",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "babylonjs-game-engineering",
+        "browser-rendering-performance"
+      ],
+      "limitations": "Pin engine version per project."
+    },
+    {
+      "id": "playcanvas-repo",
+      "title": "PlayCanvas Engine Repository",
+      "url": "https://github.com/playcanvas/engine",
+      "publisher": "PlayCanvas",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "playcanvas-game-engineering"
+      ],
+      "limitations": "Engine is MIT; editor licensing is separate."
+    },
+    {
+      "id": "threejs-gltf",
+      "title": "Three.js GLTFLoader Docs",
+      "url": "https://threejs.org/docs/pages/GLTFLoader.html",
+      "publisher": "Three.js",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "threejs-game-engineering",
+        "3d-asset-pipeline"
+      ],
+      "limitations": "Requires matching DRACO/Meshopt/KTX2 decoders."
+    },
+    {
+      "id": "phaser-repo",
+      "title": "Phaser Repository",
+      "url": "https://github.com/phaserjs/phaser",
+      "publisher": "Phaser Studio",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "phaser-game-engineering"
+      ],
+      "limitations": "Check Phaser 3/4 migration notes."
+    },
+    {
+      "id": "pixijs-repo",
+      "title": "PixiJS Repository",
+      "url": "https://github.com/pixijs/pixijs",
+      "publisher": "PixiJS",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "pixijs-game-engineering"
+      ],
+      "limitations": "Rendering library; assemble gameplay systems separately."
+    },
+    {
+      "id": "godot-web",
+      "title": "Godot Exporting for the Web",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_web.html",
+      "publisher": "Godot Engine",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "editor-engine-web-export"
+      ],
+      "limitations": "Requires WebGL2/WASM and careful COOP/COEP planning if threaded."
+    },
+    {
+      "id": "unity-web",
+      "title": "Unity Web Browser Compatibility",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/webgl-browsercompatibility.html",
+      "publisher": "Unity",
+      "category": "engines",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "editor-engine-web-export"
+      ],
+      "limitations": "Verify mobile memory and commercial license terms."
+    },
+    {
+      "id": "khronos-gltf",
+      "title": "Khronos glTF 2.0",
+      "url": "https://www.khronos.org/gltf/",
+      "publisher": "Khronos Group",
+      "category": "assets",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "3d-asset-pipeline",
+        "blender-game-asset-workflow"
+      ],
+      "limitations": "Extension support varies by engine loader."
+    },
+    {
+      "id": "meshoptimizer",
+      "title": "meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "publisher": "Arseny Kapoulkine",
+      "category": "assets",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 180,
+      "next_review": "2027-06-27",
+      "review_status": "reviewed",
+      "used_by": [
+        "3d-asset-pipeline"
+      ],
+      "limitations": "Measure decode time alongside download savings."
+    },
+    {
+      "id": "playwright-emulation",
+      "title": "Playwright Emulation & Browsers",
+      "url": "https://playwright.dev/docs/emulation",
+      "publisher": "Microsoft",
+      "category": "testing",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 120,
+      "next_review": "2027-04-28",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-qa-testing",
+        "browser-compatibility-testing"
+      ],
+      "limitations": "Emulation is not physical mobile device verification."
+    },
+    {
+      "id": "cloudflare-r2",
+      "title": "Cloudflare R2 Public Buckets & CORS",
+      "url": "https://developers.cloudflare.com/r2/buckets/public-buckets/",
+      "publisher": "Cloudflare",
+      "category": "deployment",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "cloudflare-game-deployment"
+      ],
+      "limitations": "Buckets are private by default; CORS is not auth."
+    },
+    {
+      "id": "cloudflare-cache",
+      "title": "Cloudflare Default Cache Behavior",
+      "url": "https://developers.cloudflare.com/cache/concepts/default-cache-behavior/",
+      "publisher": "Cloudflare",
+      "category": "deployment",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 90,
+      "next_review": "2027-03-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "cloudflare-game-deployment"
+      ],
+      "limitations": "Verify actual edge cache headers via HTTP."
+    },
+    {
+      "id": "apache-2",
+      "title": "Apache License 2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+      "publisher": "Apache Software Foundation",
+      "category": "licensing",
+      "reviewed_on": "2026-12-29",
+      "review_interval_days": 365,
+      "next_review": "2027-12-29",
+      "review_status": "reviewed",
+      "used_by": [
+        "game-dependency-license-management"
+      ],
+      "limitations": "Retain NOTICE and third-party license attribution."
+    }
+  ]
+}

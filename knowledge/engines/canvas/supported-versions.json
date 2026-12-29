@@ -1,0 +1,8 @@
+{
+  "engine": "canvas",
+  "name": "HTML5 Canvas 2D",
+  "verified_date": "2026-12-29",
+  "recommended_baseline": "Check latest stable release via official docs before pinning",
+  "license_summary": "Web Standard",
+  "runtime_verification": "NOT VERIFIED"
+}

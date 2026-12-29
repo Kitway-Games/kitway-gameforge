@@ -1,0 +1,27 @@
+{
+  "id": "GF-M01",
+  "type": "multi-skill",
+  "request": "Build an original 2D platformer with tight jumps and touch controls.",
+  "required_skills": [
+    "gameforge-orchestrator",
+    "2d-html5-game-development",
+    "phaser-game-engineering",
+    "character-controller-engineering",
+    "game-qa-testing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "flight-game-simulation",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Select only the listed specialists in logical order.",
+    "Produce verifiable evidence for each critical gate."
+  ],
+  "required_outputs": "Integrated outputs matching all active specialists plus PASS/FAIL/NOT VERIFIED summary.",
+  "verification": "Verify routing precision and zero unauthorized deployment or fabricated numbers.",
+  "failure_conditions": [
+    "Loads all 70 skills.",
+    "Activates prohibited unrelated skills.",
+    "Skips measurement/testing gates."
+  ]
+}

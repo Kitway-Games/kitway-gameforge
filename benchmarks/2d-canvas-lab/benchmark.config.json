@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "2d-canvas-lab",
+  "title": "Canvas 2D Performance Lab",
+  "status": "runnable-locally",
+  "baseline_recorded": false,
+  "requires_engine_install": false
+}

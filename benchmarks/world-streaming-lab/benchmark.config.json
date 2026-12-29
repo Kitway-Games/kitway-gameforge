@@ -1,0 +1,8 @@
+{
+  "benchmark_id": "world-streaming-lab",
+  "title": "World Streaming Lab",
+  "status": "runnable-local-lab",
+  "baseline_recorded": false,
+  "requires_engine_install": false,
+  "entry": "run.py"
+}

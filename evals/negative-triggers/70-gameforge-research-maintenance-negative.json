@@ -1,0 +1,20 @@
+{
+  "id": "GF-070-NEG",
+  "type": "negative-trigger",
+  "skill": "gameforge-research-maintenance",
+  "request": "I only need help with: arcade jump height. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "gameforge-research-maintenance"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate gameforge-research-maintenance."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm gameforge-research-maintenance was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates gameforge-research-maintenance.",
+    "Modifies unrelated game systems."
+  ]
+}

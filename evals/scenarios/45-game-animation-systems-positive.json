@@ -1,0 +1,27 @@
+{
+  "id": "GF-045-POS",
+  "type": "positive-trigger",
+  "skill": "game-animation-systems",
+  "request": "Help me with animation state machine for an original Kitway browser game project: Build clean skeletal, sprite, and procedural animation state machines with blending, root-motion discipline, and offscreen throttling.",
+  "required_skills": [
+    "game-animation-systems"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Map clip states (idle, walk, run, jump, action, hit) with explicit blend durations and exit flags.",
+    "Clamp playback speed dynamically to actual ground speed to eliminate foot sliding.",
+    "Use event markers (footstep, impact) decoupled from hard-coded timer guesses.",
+    "Pause or down-sample animation mixer updates for frustum-culled or distant background entities.",
+    "Cleanly stop and release animation groups/mixers during scene disposal."
+  ],
+  "required_outputs": "Animation FSM config, engine adapter, blending/event verification checks.",
+  "verification": "Inspect transition pops, missing clip names, T-pose flashes on startup, and distant NPC CPU cost.",
+  "failure_conditions": [
+    "Fall back to safe idle pose and log warning if an expected clip name is absent in a GLB.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

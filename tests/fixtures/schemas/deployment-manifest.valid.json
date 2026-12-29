@@ -1,0 +1,8 @@
+{
+  "game_slug": "harbor-drift",
+  "version": "0.1.0",
+  "storage_target": "cloudflare-r2",
+  "object_prefix": "games/harbor-drift/0.1.0/",
+  "previous_version": null,
+  "approved_by_owner": false
+}

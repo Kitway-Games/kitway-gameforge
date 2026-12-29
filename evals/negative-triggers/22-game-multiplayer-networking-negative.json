@@ -1,0 +1,20 @@
+{
+  "id": "GF-022-NEG",
+  "type": "negative-trigger",
+  "skill": "game-multiplayer-networking",
+  "request": "I only need help with: single-player puzzle. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-multiplayer-networking"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-multiplayer-networking."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-multiplayer-networking was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-multiplayer-networking.",
+    "Modifies unrelated game systems."
+  ]
+}

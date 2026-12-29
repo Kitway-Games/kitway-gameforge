@@ -1,0 +1,27 @@
+{
+  "id": "GF-016-POS",
+  "type": "positive-trigger",
+  "skill": "game-performance-profiling",
+  "request": "Help me with profile game for an original Kitway browser game project: Capture honest, repeatable FPS, frame-time percentile (median/p90/p95/p99), startup, transfer, and memory measurements.",
+  "required_skills": [
+    "game-performance-profiling"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Freeze test conditions: build hash, device, OS, browser, viewport, DPR, quality tier, cache state, warm-up duration.",
+    "Collect rAF frame intervals during active worst-case gameplay (not just title menu).",
+    "Capture long tasks, Resource Timing transfer sizes, time-to-first-playable, and console errors.",
+    "Compute effective FPS, median, p90, p95, p99, and >33.33ms slow-frame count.",
+    "Run scripts/performance/generate_performance_report.py and compare matched runs only."
+  ],
+  "required_outputs": "Structured JSON raw samples, Markdown performance report, bottleneck hypothesis list.",
+  "verification": "Validate positive finite intervals, sufficient sample length, and explicit limitations disclosure.",
+  "failure_conditions": [
+    "Discard corrupted/background-throttled runs and label short smoke runs as non-representative.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

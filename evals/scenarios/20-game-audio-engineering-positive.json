@@ -1,0 +1,27 @@
+{
+  "id": "GF-020-POS",
+  "type": "positive-trigger",
+  "skill": "game-audio-engineering",
+  "request": "Help me with game audio for an original Kitway browser game project: Implement browser-safe Web Audio music/SFX playback, gesture unlocking, voice pooling, volume groups, and clean disposal.",
+  "required_skills": [
+    "game-audio-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Create separate gain buses: Master, Music, SFX, and UI with persistent mute/volume state.",
+    "Lazy-create or resume AudioContext inside the first direct user gesture (click/pointerup/keydown).",
+    "Reuse decoded AudioBuffers and enforce max concurrent voices / cooldown throttling per SFX.",
+    "Suspend/resume cleanly on document visibilitychange and pause states.",
+    "Disconnect nodes and release buffers on full game teardown."
+  ],
+  "required_outputs": "Audio bus controller, event mapping, asset license records, lifecycle verification.",
+  "verification": "Test muted start, first-tap unlock, background tab switch, and rapid repeated collisions.",
+  "failure_conditions": [
+    "Catch autoplay NotAllowedError and decode errors gracefully; never block start transition on audio.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

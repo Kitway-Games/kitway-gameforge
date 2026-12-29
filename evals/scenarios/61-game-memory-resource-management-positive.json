@@ -1,0 +1,27 @@
+{
+  "id": "GF-061-POS",
+  "type": "positive-trigger",
+  "skill": "game-memory-resource-management",
+  "request": "Help me with memory leak for an original Kitway browser game project: Enforce explicit resource ownership, DisposableScope cleanup, listener/timer/worker teardown, and restart-cycle leak verification.",
+  "required_skills": [
+    "game-memory-resource-management"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Assign every texture, mesh, material, buffer, audio node, interval, listener, and worker to an owning scope.",
+    "Implement symmetrical `dispose()` running in reverse allocation order.",
+    "Separate long-lived shared caches from per-level disposable allocations with clear eviction limits.",
+    "Test 10-20 consecutive level transitions / restarts inspecting engine resource counters and heap where supported.",
+    "Cap cached audio/image/chunk buffers explicitly for low-RAM mobile browsers (especially iOS Safari)."
+  ],
+  "required_outputs": "Ownership map, disposal helper wiring, repeated-cycle counter comparison report.",
+  "verification": "Compare `textures`, `geometries`, `materials`, active listeners, and JS heap after cycle 2 vs cycle 12.",
+  "failure_conditions": [
+    "Treat unmeasured mobile RAM as NOT VERIFIED; never assume JS garbage collection frees GPU VRAM immediately.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-067-POS",
+  "type": "positive-trigger",
+  "skill": "game-dependency-license-management",
+  "request": "Help me with license check for an original Kitway browser game project: Track software dependencies, lockfiles, permissive vs copyleft licenses, asset provenance, and accurate third-party notices.",
+  "required_skills": [
+    "game-dependency-license-management"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Inventory direct and transitive dependencies from actual lockfiles/manifests.",
+    "Verify SPDX identifiers for code libraries and redistribution rights for every art/audio/font asset.",
+    "Confirm no unpinned wildcards or suspicious unknown packages exist.",
+    "Regenerate/update THIRD_PARTY_NOTICES.md and retain upstream license text where required.",
+    "Flag outdated or unverified licenses explicitly for human legal review."
+  ],
+  "required_outputs": "Dependency/license inventory, updated notices file, flagged exceptions list.",
+  "verification": "Ensure every bundled file/asset maps to an approved license entry or clear exception.",
+  "failure_conditions": [
+    "Block commercial redistribution when copyleft or ambiguous asset rights remain unresolved.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

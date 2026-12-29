@@ -1,0 +1,21 @@
+{
+  "id": "GF-021-EDGE",
+  "type": "edge-case",
+  "skill": "game-save-systems",
+  "request": "Handle save game when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "game-save-systems"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Save schema fields, max size estimate, privacy requirements, optional authorized cloud backend.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Preserve corrupt raw data under a backup key when possible instead of silently crashing on load."
+  ]
+}

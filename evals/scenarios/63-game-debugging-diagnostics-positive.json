@@ -1,0 +1,27 @@
+{
+  "id": "GF-063-POS",
+  "type": "positive-trigger",
+  "skill": "game-debugging-diagnostics",
+  "request": "Help me with debug bug for an original Kitway browser game project: Isolate intermittent bugs, physics glitches, blank canvases, and regressions via minimal reproduction, root-cause analysis, and tests.",
+  "required_skills": [
+    "game-debugging-diagnostics"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Capture exact browser console stack trace, failed network request, OS/browser version, and seed.",
+    "Strip unrelated systems down to the smallest deterministic reproduction case.",
+    "Use structured temporary diagnostic logging/assertions (removed or gated off in production).",
+    "Patch the root cause cleanly without breaking adjacent contracts.",
+    "Write an automated regression test reproducing the old failure and passing on the fix."
+  ],
+  "required_outputs": "Root-cause summary, minimal patch, regression test, cleaned diagnostics.",
+  "verification": "Verify the new test fails before the fix and passes after.",
+  "failure_conditions": [
+    "If a bug cannot be reproduced in current environment (e.g., iOS-only driver crash), log precise diagnostic telemetry needed and mark NOT VERIFIED.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

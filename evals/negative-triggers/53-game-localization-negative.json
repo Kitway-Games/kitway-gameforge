@@ -1,0 +1,20 @@
+{
+  "id": "GF-053-NEG",
+  "type": "negative-trigger",
+  "skill": "game-localization",
+  "request": "I only need help with: collision broad-phase. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-localization"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-localization."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-localization was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-localization.",
+    "Modifies unrelated game systems."
+  ]
+}

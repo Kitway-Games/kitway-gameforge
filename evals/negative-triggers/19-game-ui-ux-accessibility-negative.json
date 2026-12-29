@@ -1,0 +1,20 @@
+{
+  "id": "GF-019-NEG",
+  "type": "negative-trigger",
+  "skill": "game-ui-ux-accessibility",
+  "request": "I only need help with: GLB vertex weld. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-ui-ux-accessibility"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-ui-ux-accessibility."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-ui-ux-accessibility was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-ui-ux-accessibility.",
+    "Modifies unrelated game systems."
+  ]
+}

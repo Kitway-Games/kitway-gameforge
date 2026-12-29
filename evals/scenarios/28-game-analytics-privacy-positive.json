@@ -1,0 +1,27 @@
+{
+  "id": "GF-028-POS",
+  "type": "positive-trigger",
+  "skill": "game-analytics-privacy",
+  "request": "Help me with analytics for an original Kitway browser game project: Design minimal, consent-aware performance and gameplay telemetry that never slows gameplay or leaks personal data.",
+  "required_skills": [
+    "game-analytics-privacy"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Map each proposed event to a specific decision (e.g., level drop-off, load failure, crash).",
+    "Strip unnecessary PII (names, emails, raw IPs, precise geolocation, device fingerprinting).",
+    "Gate optional collection behind explicit consent and working opt-out control.",
+    "Queue and batch bounded events off the hot render loop via non-blocking sendBeacon/fetch.",
+    "Drop excess events cleanly if offline or endpoint fails."
+  ],
+  "required_outputs": "Event dictionary, consent/opt-out flow, retention table, zero-blocking verification.",
+  "verification": "Confirm disabled analytics produces zero optional network requests and zero exceptions offline.",
+  "failure_conditions": [
+    "Silently drop failed non-critical telemetry without alerting or interrupting the player.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

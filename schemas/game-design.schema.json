@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/game-design.schema.json",
+  "title": "Game Design",
+  "type": "object",
+  "required": [
+    "title",
+    "genre",
+    "core_loop",
+    "controls",
+    "win_condition",
+    "fail_condition"
+  ],
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "genre": {
+      "type": "string"
+    },
+    "core_loop": {
+      "type": "string"
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "win_condition": {
+      "type": "string"
+    },
+    "fail_condition": {
+      "type": "string"
+    }
+  }
+}

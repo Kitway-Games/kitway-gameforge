@@ -1,0 +1,20 @@
+{
+  "id": "GF-035-NEG",
+  "type": "negative-trigger",
+  "skill": "pixijs-game-engineering",
+  "request": "I only need help with: 3D shadow map. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "pixijs-game-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate pixijs-game-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm pixijs-game-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates pixijs-game-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

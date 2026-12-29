@@ -1,0 +1,9 @@
+{
+  "id": "Bad Slug!",
+  "title": "Harbor Drift",
+  "version": "0.1.0",
+  "engine": "babylon",
+  "dimension": "4d",
+  "profile": "mobile-first",
+  "entry": "index.html"
+}

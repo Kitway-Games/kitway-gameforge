@@ -1,0 +1,27 @@
+{
+  "id": "GF-033-POS",
+  "type": "positive-trigger",
+  "skill": "threejs-game-engineering",
+  "request": "Help me with Three.js for an original Kitway browser game project: Build custom Three.js 3D games and visual experiences with disciplined renderer config, InstancedMesh, GLTFLoader, and manual GPU disposal.",
+  "required_skills": [
+    "threejs-game-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Configure WebGLRenderer (powerPreference, outputColorSpace, toneMapping, capped pixelRatio).",
+    "Wire GLTFLoader with matching Draco/Meshopt/KTX2 decoder paths checked under relative URLs.",
+    "Use InstancedMesh for repeated geometry and share geometries/materials across entities.",
+    "Drive AnimationMixers from fixed/clamped dt and update camera controls cleanly.",
+    "Traverse and explicitly dispose geometries, materials, textures, and render targets on scene teardown."
+  ],
+  "required_outputs": "Structured Three.js renderer + game loop, decoder setup, disposal helper.",
+  "verification": "Verify `renderer.info.memory` geometries/textures return to baseline after scene reload.",
+  "failure_conditions": [
+    "Disable heavy EffectComposer bloom/SSAO on Low tier and handle `webglcontextlost` gracefully.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

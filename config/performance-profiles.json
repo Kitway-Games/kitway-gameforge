@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "note": "Initial configurable development goals — NOT measured results or universal guarantees.",
+  "profiles": {
+    "simple-2d": {
+      "target_fps": 60,
+      "fallback_fps": 30,
+      "target_p95_ms": 18.0,
+      "fallback_p95_ms": 33.33,
+      "initial_mib": 1.0,
+      "first_playable_seconds": 2.0
+    },
+    "advanced-2d": {
+      "target_fps": 60,
+      "fallback_fps": 30,
+      "target_p95_ms": 20.0,
+      "fallback_p95_ms": 33.33,
+      "initial_mib": 3.0,
+      "first_playable_seconds": 3.0
+    },
+    "2.5d": {
+      "target_fps": 60,
+      "fallback_fps": 30,
+      "target_p95_ms": 22.0,
+      "fallback_p95_ms": 33.33,
+      "initial_mib": 4.0,
+      "first_playable_seconds": 4.0
+    },
+    "lightweight-3d": {
+      "target_fps": 60,
+      "fallback_fps": 30,
+      "target_p95_ms": 24.0,
+      "fallback_p95_ms": 33.33,
+      "initial_mib": 5.0,
+      "first_playable_seconds": 5.0
+    },
+    "advanced-3d": {
+      "target_fps": 60,
+      "fallback_fps": 30,
+      "target_p95_ms": 28.0,
+      "fallback_p95_ms": 33.33,
+      "initial_mib": 10.0,
+      "first_playable_seconds": 8.0
+    },
+    "mobile-first-3d": {
+      "target_fps": 60,
+      "fallback_fps": 30,
+      "target_p95_ms": 26.0,
+      "fallback_p95_ms": 33.33,
+      "initial_mib": 4.0,
+      "first_playable_seconds": 5.0
+    }
+  }
+}

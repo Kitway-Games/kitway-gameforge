@@ -1,0 +1,27 @@
+{
+  "id": "GF-043-POS",
+  "type": "positive-trigger",
+  "skill": "character-controller-engineering",
+  "request": "Help me with character controller for an original Kitway browser game project: Build responsive 2D/3D character locomotion with grounding checks, slopes, steps, jumps, coyote time, moving platforms, and animation sync.",
+  "required_skills": [
+    "character-controller-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Transform movement input relative to camera yaw projected onto ground plane.",
+    "Implement reliable ground probe (raycast/spherecast) with slope normal angle check.",
+    "Add coyote time (e.g., 100ms), jump buffering (e.g., 100ms), and variable jump height.",
+    "Propagate moving-platform delta velocity/position safely so players never slide off.",
+    "Feed normalized speed/airborne/landing events into animation and audio systems."
+  ],
+  "required_outputs": "Kinematic character controller, tuning config, slope/ledge/platform unit tests.",
+  "verification": "Test 45-deg slopes, ceiling bonks, moving platforms, steep wall anti-stick, and 30/60Hz jump parity.",
+  "failure_conditions": [
+    "Push character gently out of accidental interpenetration using depenetration fallback.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

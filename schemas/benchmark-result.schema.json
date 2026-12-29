@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/benchmark-result.schema.json",
+  "title": "Benchmark Result",
+  "type": "object",
+  "required": [
+    "benchmark_id",
+    "timestamp",
+    "status",
+    "conditions",
+    "metrics"
+  ],
+  "properties": {
+    "benchmark_id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "NOT VERIFIED"
+      ]
+    },
+    "conditions": {
+      "type": "object"
+    },
+    "metrics": {
+      "type": "object"
+    }
+  }
+}

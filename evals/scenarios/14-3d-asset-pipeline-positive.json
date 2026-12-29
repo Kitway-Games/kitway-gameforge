@@ -1,0 +1,27 @@
+{
+  "id": "GF-014-POS",
+  "type": "positive-trigger",
+  "skill": "3d-asset-pipeline",
+  "request": "Help me with GLB optimization for an original Kitway browser game project: Inspect, clean, compress, and validate GLB/glTF models, textures, materials, LODs, and animations while preserving masters.",
+  "required_skills": [
+    "3d-asset-pipeline"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Run scripts/assets/audit_game_assets.py and inspect_glb.py to establish initial inventory.",
+    "Verify provenance/licenses before investing optimization effort.",
+    "Remove orphan nodes, duplicate meshes, unused textures, and excess material slots.",
+    "Generate screen-space-error LODs and test static region merges without breaking frustum culling.",
+    "Benchmark Meshopt vs Draco and KTX2/Basis on target engine loaders and devices."
+  ],
+  "required_outputs": "Optimized delivery variants, before/after byte table, updated asset manifest, visual QA notes.",
+  "verification": "Load optimized GLB in the target engine and inspect UV seams, normals, skinning, and animations.",
+  "failure_conditions": [
+    "Revert to last validated GLB variant whenever decoder overhead or visual artifacts exceed savings.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

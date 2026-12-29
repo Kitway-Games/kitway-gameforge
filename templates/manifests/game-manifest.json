@@ -1,0 +1,9 @@
+{
+  "id": "example-game",
+  "title": "Original Game Title",
+  "version": "0.1.0",
+  "engine": "canvas",
+  "dimension": "2d",
+  "profile": "simple-2d",
+  "entry": "./index.html"
+}

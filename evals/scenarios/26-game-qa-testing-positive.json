@@ -1,0 +1,27 @@
+{
+  "id": "GF-026-POS",
+  "type": "positive-trigger",
+  "skill": "game-qa-testing",
+  "request": "Help me with QA testing for an original Kitway browser game project: Verify real game behavior through unit tests, HTTP-served Playwright smoke tests, error collection, and regression suites.",
+  "required_skills": [
+    "game-qa-testing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Run static validation and deterministic unit tests first.",
+    "Serve production build over local HTTP (never file://).",
+    "Collect pageerror, console.error, requestfailed, and HTTP >= 400 responses.",
+    "Exercise start, movement/action, scoring/objective, pause/resume, restart, resize, and storage denial.",
+    "Add focused regression test for every discovered defect."
+  ],
+  "required_outputs": "Automated test suite, captured console/network report, defect list with repro steps.",
+  "verification": "Confirm tests fail properly when tested behavior is intentionally broken.",
+  "failure_conditions": [
+    "Distinguish container/environment issues from genuine game bugs; never suppress failing errors.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

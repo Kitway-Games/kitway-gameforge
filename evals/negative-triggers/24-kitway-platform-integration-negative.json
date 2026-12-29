@@ -1,0 +1,20 @@
+{
+  "id": "GF-024-NEG",
+  "type": "negative-trigger",
+  "skill": "kitway-platform-integration",
+  "request": "I only need help with: internal Godot C++. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "kitway-platform-integration"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate kitway-platform-integration."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm kitway-platform-integration was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates kitway-platform-integration.",
+    "Modifies unrelated game systems."
+  ]
+}

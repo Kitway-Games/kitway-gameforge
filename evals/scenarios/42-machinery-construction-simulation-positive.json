@@ -1,0 +1,27 @@
+{
+  "id": "GF-042-POS",
+  "type": "positive-trigger",
+  "skill": "machinery-construction-simulation",
+  "request": "Help me with construction simulator for an original Kitway browser game project: Implement articulated equipment (excavators, cranes, forklifts, tractors), multi-part rigs, load attachment, and task validation.",
+  "required_skills": [
+    "machinery-construction-simulation"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Build parent-child kinematic hierarchy (chassis -> turret -> boom -> stick -> bucket/hook).",
+    "Clamp joint min/max angles, angular velocity, and prevent self-intersection where visible.",
+    "Use simple trigger volumes / magnet snaps for picking up, transporting, and dropping cargo/soil loads.",
+    "Track multi-step mission goals (dig -> swing -> dump -> level) with visual target indicators.",
+    "Design dual-mode controls (mode switch or compact joysticks) so phones stay playable."
+  ],
+  "required_outputs": "Articulated rig controller, cargo state machine, mission tracker, joint limit tests.",
+  "verification": "Verify joint clamps, cargo release on restart, collision clearance, and touch operability.",
+  "failure_conditions": [
+    "Prevent dropped cargo from falling through terrain using floor clamp + respawn.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "playcanvas-3d-lab",
+  "title": "PlayCanvas 3D Lab",
+  "status": "methodology-and-config",
+  "baseline_recorded": false,
+  "requires_engine_install": true
+}

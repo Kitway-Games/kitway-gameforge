@@ -1,0 +1,27 @@
+{
+  "id": "GF-064-POS",
+  "type": "positive-trigger",
+  "skill": "game-replay-determinism",
+  "request": "Help me with deterministic for an original Kitway browser game project: Make game logic reproducible using seeded PRNG, fixed timesteps, input logs, and state checksums for debugging and ghosts.",
+  "required_skills": [
+    "game-replay-determinism"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Route all procedural/AI/drop randomness through an injectable SeededRandom instance.",
+    "Step gameplay exclusively on FixedTimestep integer ticks rather than variable `Date.now()`.",
+    "Record compact timestamped/tick-indexed input frames for bug repro or ghost playback.",
+    "Handle floating-point divergence across devices when comparing cross-browser replays.",
+    "Version replay formats and validate bounds on playback."
+  ],
+  "required_outputs": "Seeded simulation harness, replay serializer/player, determinism unit test.",
+  "verification": "Run identical seed + input tape twice confirming matching final state hash/score.",
+  "failure_conditions": [
+    "Detect incompatible replay schema versions cleanly and avoid crashes on corrupted tapes.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "schema_version": 1,
+  "dependencies": {
+    "gameforge-orchestrator": {
+      "required": [],
+      "recommended": [
+        "game-design-document",
+        "browser-game-engine-selector",
+        "game-release-auditor"
+      ]
+    },
+    "game-market-research": {
+      "required": [],
+      "recommended": [
+        "game-concept-originality",
+        "game-core-loop-design",
+        "game-design-document"
+      ]
+    },
+    "game-concept-originality": {
+      "required": [],
+      "recommended": [
+        "game-art-direction",
+        "game-dependency-license-management",
+        "game-release-auditor"
+      ]
+    },
+    "game-design-document": {
+      "required": [],
+      "recommended": [
+        "browser-game-engine-selector",
+        "game-core-loop-design",
+        "game-qa-testing"
+      ]
+    },
+    "browser-game-engine-selector": {
+      "required": [],
+      "recommended": [
+        "browser-game-architecture",
+        "babylonjs-game-engineering",
+        "playcanvas-game-engineering",
+        "phaser-game-engineering"
+      ]
+    },
+    "browser-game-architecture": {
+      "required": [],
+      "recommended": [
+        "game-memory-resource-management",
+        "game-qa-testing",
+        "game-build-bundle-optimization"
+      ]
+    },
+    "2d-html5-game-development": {
+      "required": [],
+      "recommended": [
+        "canvas-game-engineering",
+        "phaser-game-engineering",
+        "pixijs-game-engineering",
+        "game-2d-asset-pipeline"
+      ]
+    },
+    "3d-browser-game-development": {
+      "required": [],
+      "recommended": [
+        "babylonjs-game-engineering",
+        "playcanvas-game-engineering",
+        "threejs-game-engineering",
+        "3d-asset-pipeline"
+      ]
+    },
+    "gameplay-mechanics-controls": {
+      "required": [],
+      "recommended": [
+        "game-feel-polish",
+        "mobile-cross-device-optimization",
+        "game-ui-ux-accessibility"
+      ]
+    },
+    "game-physics-simulation": {
+      "required": [],
+      "recommended": [
+        "vehicle-driving-simulation",
+        "character-controller-engineering",
+        "game-replay-determinism"
+      ]
+    },
+    "game-ai-pathfinding": {
+      "required": [],
+      "recommended": [
+        "game-world-level-design",
+        "vehicle-driving-simulation",
+        "game-physics-simulation"
+      ]
+    },
+    "game-world-level-design": {
+      "required": [],
+      "recommended": [
+        "game-world-streaming",
+        "game-ai-pathfinding",
+        "progressive-game-loading"
+      ]
+    },
+    "game-art-direction": {
+      "required": [],
+      "recommended": [
+        "game-lighting-shadows",
+        "game-material-shader-engineering",
+        "game-ui-ux-accessibility"
+      ]
+    },
+    "3d-asset-pipeline": {
+      "required": [],
+      "recommended": [
+        "blender-game-asset-workflow",
+        "game-material-shader-engineering",
+        "game-performance-profiling"
+      ]
+    },
+    "browser-rendering-performance": {
+      "required": [],
+      "recommended": [
+        "game-performance-profiling",
+        "game-adaptive-quality",
+        "game-memory-resource-management"
+      ]
+    },
+    "game-performance-profiling": {
+      "required": [],
+      "recommended": [
+        "browser-rendering-performance",
+        "game-memory-resource-management",
+        "game-qa-testing"
+      ]
+    },
+    "progressive-game-loading": {
+      "required": [],
+      "recommended": [
+        "game-world-streaming",
+        "game-build-bundle-optimization",
+        "cloudflare-game-deployment"
+      ]
+    },
+    "mobile-cross-device-optimization": {
+      "required": [],
+      "recommended": [
+        "game-ui-ux-accessibility",
+        "game-adaptive-quality",
+        "browser-compatibility-testing"
+      ]
+    },
+    "game-ui-ux-accessibility": {
+      "required": [],
+      "recommended": [
+        "game-tutorial-onboarding",
+        "game-localization",
+        "mobile-cross-device-optimization"
+      ]
+    },
+    "game-audio-engineering": {
+      "required": [],
+      "recommended": [
+        "game-save-systems",
+        "browser-compatibility-testing",
+        "game-concept-originality"
+      ]
+    },
+    "game-save-systems": {
+      "required": [],
+      "recommended": [
+        "browser-game-security",
+        "game-audio-engineering",
+        "game-qa-testing"
+      ]
+    },
+    "game-multiplayer-networking": {
+      "required": [],
+      "recommended": [
+        "browser-game-security",
+        "game-replay-determinism",
+        "game-qa-testing"
+      ]
+    },
+    "browser-game-security": {
+      "required": [],
+      "recommended": [
+        "kitway-platform-integration",
+        "game-save-systems",
+        "game-release-auditor"
+      ]
+    },
+    "kitway-platform-integration": {
+      "required": [],
+      "recommended": [
+        "browser-game-security",
+        "cloudflare-game-deployment",
+        "game-package-validation"
+      ]
+    },
+    "cloudflare-game-deployment": {
+      "required": [],
+      "recommended": [
+        "kitway-platform-integration",
+        "browser-game-security",
+        "game-release-auditor"
+      ]
+    },
+    "game-qa-testing": {
+      "required": [],
+      "recommended": [
+        "browser-compatibility-testing",
+        "game-performance-profiling",
+        "game-release-auditor"
+      ]
+    },
+    "browser-compatibility-testing": {
+      "required": [],
+      "recommended": [
+        "mobile-cross-device-optimization",
+        "game-qa-testing",
+        "game-release-auditor"
+      ]
+    },
+    "game-analytics-privacy": {
+      "required": [],
+      "recommended": [
+        "browser-game-security",
+        "game-performance-profiling",
+        "game-release-auditor"
+      ]
+    },
+    "game-page-seo-metadata": {
+      "required": [],
+      "recommended": [
+        "kitway-platform-integration",
+        "game-release-auditor",
+        "game-concept-originality"
+      ]
+    },
+    "game-release-auditor": {
+      "required": [],
+      "recommended": [
+        "game-qa-testing",
+        "game-package-validation",
+        "kitway-platform-integration"
+      ]
+    },
+    "babylonjs-game-engineering": {
+      "required": [],
+      "recommended": [
+        "3d-browser-game-development",
+        "vehicle-driving-simulation",
+        "game-memory-resource-management"
+      ]
+    },
+    "playcanvas-game-engineering": {
+      "required": [],
+      "recommended": [
+        "3d-browser-game-development",
+        "3d-asset-pipeline",
+        "mobile-cross-device-optimization"
+      ]
+    },
+    "threejs-game-engineering": {
+      "required": [],
+      "recommended": [
+        "3d-browser-game-development",
+        "game-material-shader-engineering",
+        "game-memory-resource-management"
+      ]
+    },
+    "phaser-game-engineering": {
+      "required": [],
+      "recommended": [
+        "2d-html5-game-development",
+        "game-2d-asset-pipeline",
+        "gameplay-mechanics-controls"
+      ]
+    },
+    "pixijs-game-engineering": {
+      "required": [],
+      "recommended": [
+        "2d-html5-game-development",
+        "game-2d-asset-pipeline",
+        "browser-rendering-performance"
+      ]
+    },
+    "canvas-game-engineering": {
+      "required": [],
+      "recommended": [
+        "2d-html5-game-development",
+        "game-build-bundle-optimization",
+        "gameplay-mechanics-controls"
+      ]
+    },
+    "webgl-webgpu-engineering": {
+      "required": [],
+      "recommended": [
+        "game-material-shader-engineering",
+        "browser-rendering-performance",
+        "browser-compatibility-testing"
+      ]
+    },
+    "editor-engine-web-export": {
+      "required": [],
+      "recommended": [
+        "browser-game-engine-selector",
+        "cloudflare-game-deployment",
+        "kitway-platform-integration"
+      ]
+    },
+    "vehicle-driving-simulation": {
+      "required": [],
+      "recommended": [
+        "game-physics-simulation",
+        "game-camera-engineering",
+        "racing-game-systems"
+      ]
+    },
+    "racing-game-systems": {
+      "required": [],
+      "recommended": [
+        "vehicle-driving-simulation",
+        "game-ai-pathfinding",
+        "game-replay-determinism"
+      ]
+    },
+    "flight-game-simulation": {
+      "required": [],
+      "recommended": [
+        "game-camera-engineering",
+        "game-world-streaming",
+        "mobile-cross-device-optimization"
+      ]
+    },
+    "machinery-construction-simulation": {
+      "required": [],
+      "recommended": [
+        "vehicle-driving-simulation",
+        "game-animation-systems",
+        "game-ui-ux-accessibility"
+      ]
+    },
+    "character-controller-engineering": {
+      "required": [],
+      "recommended": [
+        "game-physics-simulation",
+        "game-animation-systems",
+        "game-camera-engineering"
+      ]
+    },
+    "game-camera-engineering": {
+      "required": [],
+      "recommended": [
+        "vehicle-driving-simulation",
+        "character-controller-engineering",
+        "game-ui-ux-accessibility"
+      ]
+    },
+    "game-animation-systems": {
+      "required": [],
+      "recommended": [
+        "character-controller-engineering",
+        "game-feel-polish",
+        "3d-asset-pipeline"
+      ]
+    },
+    "game-combat-action-systems": {
+      "required": [],
+      "recommended": [
+        "game-feel-polish",
+        "game-physics-simulation",
+        "game-vfx-particles"
+      ]
+    },
+    "game-core-loop-design": {
+      "required": [],
+      "recommended": [
+        "game-progression-balancing",
+        "game-tutorial-onboarding",
+        "game-feel-polish"
+      ]
+    },
+    "game-progression-balancing": {
+      "required": [],
+      "recommended": [
+        "game-core-loop-design",
+        "game-economy-design",
+        "game-playtesting-research"
+      ]
+    },
+    "game-economy-design": {
+      "required": [],
+      "recommended": [
+        "game-progression-balancing",
+        "game-save-systems",
+        "game-multiplayer-networking"
+      ]
+    },
+    "game-tutorial-onboarding": {
+      "required": [],
+      "recommended": [
+        "game-core-loop-design",
+        "game-ui-ux-accessibility",
+        "game-playtesting-research"
+      ]
+    },
+    "game-feel-polish": {
+      "required": [],
+      "recommended": [
+        "game-vfx-particles",
+        "game-audio-engineering",
+        "game-ui-ux-accessibility"
+      ]
+    },
+    "game-playtesting-research": {
+      "required": [],
+      "recommended": [
+        "game-tutorial-onboarding",
+        "game-core-loop-design",
+        "game-progression-balancing"
+      ]
+    },
+    "game-localization": {
+      "required": [],
+      "recommended": [
+        "game-ui-ux-accessibility",
+        "mobile-cross-device-optimization",
+        "game-page-seo-metadata"
+      ]
+    },
+    "game-lighting-shadows": {
+      "required": [],
+      "recommended": [
+        "game-art-direction",
+        "game-material-shader-engineering",
+        "game-adaptive-quality"
+      ]
+    },
+    "game-material-shader-engineering": {
+      "required": [],
+      "recommended": [
+        "webgl-webgpu-engineering",
+        "3d-asset-pipeline",
+        "browser-rendering-performance"
+      ]
+    },
+    "game-vfx-particles": {
+      "required": [],
+      "recommended": [
+        "game-feel-polish",
+        "game-material-shader-engineering",
+        "game-adaptive-quality"
+      ]
+    },
+    "game-2d-asset-pipeline": {
+      "required": [],
+      "recommended": [
+        "2d-html5-game-development",
+        "phaser-game-engineering",
+        "pixijs-game-engineering"
+      ]
+    },
+    "blender-game-asset-workflow": {
+      "required": [],
+      "recommended": [
+        "3d-asset-pipeline",
+        "game-lighting-shadows",
+        "game-animation-systems"
+      ]
+    },
+    "game-world-streaming": {
+      "required": [],
+      "recommended": [
+        "progressive-game-loading",
+        "game-memory-resource-management",
+        "game-world-level-design"
+      ]
+    },
+    "game-adaptive-quality": {
+      "required": [],
+      "recommended": [
+        "browser-rendering-performance",
+        "mobile-cross-device-optimization",
+        "game-performance-profiling"
+      ]
+    },
+    "game-memory-resource-management": {
+      "required": [],
+      "recommended": [
+        "browser-game-architecture",
+        "game-performance-profiling",
+        "game-world-streaming"
+      ]
+    },
+    "game-build-bundle-optimization": {
+      "required": [],
+      "recommended": [
+        "progressive-game-loading",
+        "game-package-validation",
+        "game-dependency-license-management"
+      ]
+    },
+    "game-debugging-diagnostics": {
+      "required": [],
+      "recommended": [
+        "game-qa-testing",
+        "game-replay-determinism",
+        "game-performance-profiling"
+      ]
+    },
+    "game-replay-determinism": {
+      "required": [],
+      "recommended": [
+        "game-physics-simulation",
+        "game-debugging-diagnostics",
+        "racing-game-systems"
+      ]
+    },
+    "game-worker-parallelism": {
+      "required": [],
+      "recommended": [
+        "browser-rendering-performance",
+        "game-ai-pathfinding",
+        "game-world-streaming"
+      ]
+    },
+    "game-package-validation": {
+      "required": [],
+      "recommended": [
+        "kitway-platform-integration",
+        "game-build-bundle-optimization",
+        "game-release-auditor"
+      ]
+    },
+    "game-dependency-license-management": {
+      "required": [],
+      "recommended": [
+        "game-concept-originality",
+        "game-release-auditor",
+        "game-build-bundle-optimization"
+      ]
+    },
+    "game-post-release-maintenance": {
+      "required": [],
+      "recommended": [
+        "game-debugging-diagnostics",
+        "game-release-auditor",
+        "cloudflare-game-deployment"
+      ]
+    },
+    "gameforge-skill-authoring": {
+      "required": [],
+      "recommended": [
+        "gameforge-orchestrator",
+        "gameforge-research-maintenance",
+        "game-qa-testing"
+      ]
+    },
+    "gameforge-research-maintenance": {
+      "required": [],
+      "recommended": [
+        "gameforge-skill-authoring",
+        "browser-game-engine-selector",
+        "browser-compatibility-testing"
+      ]
+    }
+  }
+}

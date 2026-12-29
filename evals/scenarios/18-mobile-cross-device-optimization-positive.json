@@ -1,0 +1,27 @@
+{
+  "id": "GF-018-POS",
+  "type": "positive-trigger",
+  "skill": "mobile-cross-device-optimization",
+  "request": "Help me with mobile optimization for an original Kitway browser game project: Adapt layouts, touch controls, DPR scaling, safe areas, thermal behavior, and quality tiers across phones, tablets, and desktops.",
+  "required_skills": [
+    "mobile-cross-device-optimization"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Configure viewport-fit=cover, 100dvh canvas sizing, touch-action: none, and CSS safe-area insets.",
+    "Ensure touch controls >= 44-48px targets with clear thumb-zone placement and multi-touch support.",
+    "Cap DPR sensibly (e.g., 1.5-2.0) and expose High/Medium/Low quality selector with manual override.",
+    "Handle portrait/landscape resize, orientation lock fallback, soft keyboard, and background throttling.",
+    "Track real-device Android/iOS thermal sustain runs separately from emulation."
+  ],
+  "required_outputs": "Responsive layout rules, touch overlay, device test matrix (PASS/FAIL/NOT VERIFIED).",
+  "verification": "Verify zero clipped HUD elements across 360x640, 390x844, 768x1024, and 1440x900 viewports.",
+  "failure_conditions": [
+    "Degrade visual effects gracefully and keep essential controls reachable in every aspect ratio.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

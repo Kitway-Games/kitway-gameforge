@@ -1,0 +1,27 @@
+{
+  "id": "GF-058-POS",
+  "type": "positive-trigger",
+  "skill": "blender-game-asset-workflow",
+  "request": "Help me with Blender export for an original Kitway browser game project: Prepare original, game-ready Blender models with clean scale, topology, pivots, UVs, baked PBR textures, and glTF 2.0 export profiles.",
+  "required_skills": [
+    "blender-game-asset-workflow"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Model at real-world scale (1 unit = 1 meter) with forward orientation documented (+Y up glTF export).",
+    "Apply transforms, merge duplicate vertices, verify outward face normals, remove hidden interior faces.",
+    "Minimize material slots per prop and pack UVs neatly with margin for mipmaps.",
+    "Bake complex procedural Blender nodes/lighting into clean PBR baseColor/normal/ORM PNGs.",
+    "Export GLB with explicit preset and verify immediately with inspect_glb.py and target engine."
+  ],
+  "required_outputs": "Documented Blender export profile, verified GLB output, provenance entry.",
+  "verification": "Re-import exported GLB or inspect in target engine to check scale, normals, pivot, and clip names.",
+  "failure_conditions": [
+    "Never delete or overwrite master `.blend` files during automated export cleanup.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

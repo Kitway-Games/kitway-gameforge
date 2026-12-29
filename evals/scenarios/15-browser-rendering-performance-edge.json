@@ -1,0 +1,21 @@
+{
+  "id": "GF-015-EDGE",
+  "type": "edge-case",
+  "skill": "browser-rendering-performance",
+  "request": "Handle optimize rendering when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "browser-rendering-performance"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Reproducible slow scene, baseline metrics from game-performance-profiling, render counters.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Revert any speculative tweak that increases frame time or introduces visual artifacts; note unmeasurable GPU timing."
+  ]
+}

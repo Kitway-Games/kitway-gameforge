@@ -1,0 +1,20 @@
+{
+  "id": "GF-066-NEG",
+  "type": "negative-trigger",
+  "skill": "game-package-validation",
+  "request": "I only need help with: art style. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-package-validation"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-package-validation."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-package-validation was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-package-validation.",
+    "Modifies unrelated game systems."
+  ]
+}

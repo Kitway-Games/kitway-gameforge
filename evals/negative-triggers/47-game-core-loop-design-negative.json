@@ -1,0 +1,20 @@
+{
+  "id": "GF-047-NEG",
+  "type": "negative-trigger",
+  "skill": "game-core-loop-design",
+  "request": "I only need help with: GLB header parse. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-core-loop-design"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-core-loop-design."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-core-loop-design was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-core-loop-design.",
+    "Modifies unrelated game systems."
+  ]
+}

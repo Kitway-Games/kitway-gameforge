@@ -1,0 +1,27 @@
+{
+  "id": "GF-050-POS",
+  "type": "positive-trigger",
+  "skill": "game-tutorial-onboarding",
+  "request": "Help me with onboarding for an original Kitway browser game project: Design frictionless first-play onboarding using interactive signifiers, progressive hints, and minimal text.",
+  "required_skills": [
+    "game-tutorial-onboarding"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Ensure Level 1 safely introduces movement and goal with zero lethal surprise traps.",
+    "Render compact contextual control glyphs matching the actual active input device (key caps vs touch icons).",
+    "Highlight target destination/interactable with gentle pulse/arrow/ghost outline.",
+    "Fade hints automatically as soon as the player demonstrates the action.",
+    "Keep a concise skippable controls card inside Pause for returning reference."
+  ],
+  "required_outputs": "First-60-second onboarding script, device-aware glyph rules, dismissal triggers.",
+  "verification": "Watch a fresh player (or clean session) complete Objective 1 without external explanation.",
+  "failure_conditions": [
+    "Never freeze gameplay behind multi-page blocking modal walls before the user has moved once.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-051-POS",
+  "type": "positive-trigger",
+  "skill": "game-feel-polish",
+  "request": "Help me with game feel for an original Kitway browser game project: Elevate responsiveness and satisfaction with crisp anticipation, hitstop, micro-shake, audio layering, easing, and visual feedback.",
+  "required_skills": [
+    "game-feel-polish"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Audit every key verb for simultaneous visual + audio + timing confirmation.",
+    "Apply subtle squash-and-stretch, eased UI transitions, landing dust, and pickup pop animations.",
+    "Use brief hitstop (30-70ms) and decaying damped shake sparingly on major impacts.",
+    "Layer rising pitch variation on consecutive combo/pickup sounds.",
+    "Ensure zero polish effect hides hitboxes, hazards, or slows input responsiveness."
+  ],
+  "required_outputs": "Feedback event matrix (action -> visual/audio/camera/timing), reduced-motion checks.",
+  "verification": "Verify every action feels distinct and confirm disabling motion effects turns off shake cleanly.",
+  "failure_conditions": [
+    "Dial back overlapping flashes/shakes if screen readability degrades during frantic play.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

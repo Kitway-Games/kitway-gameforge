@@ -1,0 +1,20 @@
+{
+  "id": "GF-043-NEG",
+  "type": "negative-trigger",
+  "skill": "character-controller-engineering",
+  "request": "I only need help with: R2 cache headers. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "character-controller-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate character-controller-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm character-controller-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates character-controller-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

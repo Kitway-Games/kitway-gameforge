@@ -1,0 +1,28 @@
+{
+  "id": "GF-001-POS",
+  "type": "positive-trigger",
+  "skill": "gameforge-orchestrator",
+  "request": "Help me with new game for an original Kitway browser game project: Coordinate end-to-end browser game development by classifying scope and routing only required specialists.",
+  "required_skills": [
+    "gameforge-orchestrator"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Classify genre, dimensionality (2D/2.5D/3D), and target devices.",
+    "Inspect workspace and existing constraints without overwriting unknown files.",
+    "Consult config/skills-registry.json and activate only stage-appropriate specialists.",
+    "Sequence Research -> Originality -> GDD -> Engine -> Architecture -> Vertical Slice -> Polish -> QA -> Profiling -> Audit.",
+    "Track gate statuses as PASS, FAIL, NOT VERIFIED, or NOT APPLICABLE with justification.",
+    "Block release promotion when any critical gate fails or remains unverified."
+  ],
+  "required_outputs": "Stage plan, active skill routing record, integrated deliverables, final release audit.",
+  "verification": "Confirm every requested artifact exists and every gate links to verifiable evidence.",
+  "failure_conditions": [
+    "Halt release approval if critical stages lack evidence; report blockers explicitly.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

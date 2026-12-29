@@ -1,0 +1,20 @@
+{
+  "id": "GF-033-NEG",
+  "type": "negative-trigger",
+  "skill": "threejs-game-engineering",
+  "request": "I only need help with: Babylon Havok. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "threejs-game-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate threejs-game-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm threejs-game-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates threejs-game-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

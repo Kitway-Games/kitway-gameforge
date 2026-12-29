@@ -1,0 +1,27 @@
+{
+  "id": "GF-004-POS",
+  "type": "positive-trigger",
+  "skill": "game-design-document",
+  "request": "Help me with GDD for an original Kitway browser game project: Produce a concise, testable, scope-controlled GDD aligning gameplay mechanics, budgets, and acceptance criteria.",
+  "required_skills": [
+    "game-design-document"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Write one-paragraph elevator pitch, core player fantasy, and explicit non-goals.",
+    "Define core loop, win/loss states, restart flow, scoring, and difficulty ramp.",
+    "Specify desktop, touch, and optional gamepad action mappings.",
+    "Select performance profile from config/performance-profiles.json and initial device matrix.",
+    "Break delivery into Vertical Slice, Alpha (playable loop), Beta (content/polish), and Release Candidate."
+  ],
+  "required_outputs": "Complete GDD Markdown, prioritized backlog (P0/P1/P2), testable acceptance criteria.",
+  "verification": "Confirm each P0 requirement maps to a concrete QA test case and zero conflicting rules exist.",
+  "failure_conditions": [
+    "Cut unessential scope creep before implementation; escalate unresolved design conflicts.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

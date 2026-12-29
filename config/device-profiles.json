@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "targets": [
+    {
+      "id": "android-low",
+      "label": "Entry-level Android Chrome",
+      "viewport": [
+        360,
+        640
+      ],
+      "input": "touch",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "android-mid",
+      "label": "Mid-range Android Chrome",
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "iphone-safari",
+      "label": "iPhone Safari",
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "ipad-safari",
+      "label": "iPad Safari",
+      "viewport": [
+        768,
+        1024
+      ],
+      "input": "touch",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "desktop-chrome",
+      "label": "Desktop Chrome",
+      "viewport": [
+        1440,
+        900
+      ],
+      "input": "keyboard-mouse",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "desktop-edge",
+      "label": "Desktop Edge",
+      "viewport": [
+        1440,
+        900
+      ],
+      "input": "keyboard-mouse",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "desktop-firefox",
+      "label": "Desktop Firefox",
+      "viewport": [
+        1440,
+        900
+      ],
+      "input": "keyboard-mouse",
+      "verification": "NOT VERIFIED"
+    },
+    {
+      "id": "macos-safari",
+      "label": "macOS Safari",
+      "viewport": [
+        1440,
+        900
+      ],
+      "input": "keyboard-mouse",
+      "verification": "NOT VERIFIED"
+    }
+  ]
+}

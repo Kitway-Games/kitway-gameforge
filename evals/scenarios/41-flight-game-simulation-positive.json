@@ -1,0 +1,27 @@
+{
+  "id": "GF-041-POS",
+  "type": "positive-trigger",
+  "skill": "flight-game-simulation",
+  "request": "Help me with flight simulator for an original Kitway browser game project: Build intuitive browser flight controllers covering simplified lift/drag/pitch/roll/yaw, stalls, landing gear, altitude, and camera feel.",
+  "required_skills": [
+    "flight-game-simulation"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Model throttle, forward airspeed, simplified lift curve, drag, pitch/roll/yaw rates, and stall recovery.",
+    "Separate keyboard/virtual-stick axes with optional pitch inversion setting.",
+    "Implement takeoff roll, ground contact/landing-gear check, gentle bounce, and runway zone detection.",
+    "Add minimal clean HUD instruments (airspeed, altitude, heading, horizon indicator).",
+    "Couple world streaming bounds with generous skybox/fog ceiling to hide clip edges."
+  ],
+  "required_outputs": "Flight controller, aerodynamic preset config, HUD instrument layout, test checks.",
+  "verification": "Test straight-and-level cruise, stall nose-drop recovery, soft vs hard landing threshold, and invert-pitch option.",
+  "failure_conditions": [
+    "Provide auto-level assist for mobile touch and clean respawn above runway after crash.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

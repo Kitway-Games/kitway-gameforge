@@ -1,0 +1,20 @@
+{
+  "id": "GF-050-NEG",
+  "type": "negative-trigger",
+  "skill": "game-tutorial-onboarding",
+  "request": "I only need help with: GLB buffer view. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-tutorial-onboarding"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-tutorial-onboarding."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-tutorial-onboarding was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-tutorial-onboarding.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "GF-036-NEG",
+  "type": "negative-trigger",
+  "skill": "canvas-game-engineering",
+  "request": "I only need help with: 3D skeletal animation. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "canvas-game-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate canvas-game-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm canvas-game-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates canvas-game-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

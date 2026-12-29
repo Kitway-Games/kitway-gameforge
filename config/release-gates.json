@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "critical_gates": [
+    "originality",
+    "asset-licensing",
+    "build-reproducibility",
+    "core-gameplay",
+    "desktop-input",
+    "mobile-touch-controls",
+    "responsive-layout",
+    "audio-lifecycle",
+    "storage-denial-recovery",
+    "loading-performance",
+    "frame-pacing",
+    "memory-lifecycle",
+    "browser-compatibility",
+    "console-errors",
+    "asset-dependencies",
+    "runtime-isolation",
+    "zip-portability",
+    "security-secrets-check",
+    "documentation",
+    "rollback-plan"
+  ],
+  "decisions": [
+    "BLOCKED",
+    "HOLD",
+    "DEVELOPMENT CANDIDATE",
+    "RELEASE CANDIDATE",
+    "READY FOR APPROVAL"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "collection": "kitway-gameforge",
+  "count": 0,
+  "skills": [
+    { "id": "INVALID_ID", "title": "Broken" }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-009-POS",
+  "type": "positive-trigger",
+  "skill": "gameplay-mechanics-controls",
+  "request": "Help me with player controls for an original Kitway browser game project: Implement responsive, refresh-rate-independent gameplay verbs and device-agnostic keyboard, mouse, touch, and gamepad inputs.",
+  "required_skills": [
+    "gameplay-mechanics-controls"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Define InputActions abstraction decoupled from DOM events.",
+    "Implement keyboard (preventDefault only on game keys), mouse/pointer capture, touch virtual controls, and optional gamepad deadzones.",
+    "Separate continuous axes from edge-triggered presses (with input buffering and coyote time where appropriate).",
+    "Clear all held states on window blur, visibilitychange, pointercancel, lostpointercapture, and state transitions.",
+    "Tune movement feel against fixed dt so 60Hz, 120Hz, and 30Hz monitors behave identically."
+  ],
+  "required_outputs": "Action map, input manager implementation, multi-input test cases.",
+  "verification": "Test simultaneous keys, mid-press tab switch, touch cancel, and rapid pause/resume toggling.",
+  "failure_conditions": [
+    "Provide accessible fallback controls when gamepad or pointer lock is unavailable/denied.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

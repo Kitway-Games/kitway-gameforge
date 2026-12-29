@@ -1,0 +1,20 @@
+{
+  "id": "GF-034-NEG",
+  "type": "negative-trigger",
+  "skill": "phaser-game-engineering",
+  "request": "I only need help with: Babylon ThinInstance. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "phaser-game-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate phaser-game-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm phaser-game-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates phaser-game-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

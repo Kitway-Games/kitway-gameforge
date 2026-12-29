@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kitway-gameforge"
+version = "0.1.0"
+description = "Modular AI Agent Skills repository for building, optimizing, testing, and delivering original 2D and 3D browser games."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0.1"]
+browser = ["playwright>=1.49.0"]
+dev = ["PyYAML>=6.0.1", "jsonschema>=4.23.0"]
+
+[tool.setuptools.packages.find]
+include = ["scripts*"]
+
+# Run unified CLI directly via:
+#   python3 tools/gameforge-cli/gameforge.py <command>
+

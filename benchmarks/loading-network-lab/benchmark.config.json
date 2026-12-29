@@ -1,0 +1,7 @@
+{
+  "benchmark_id": "loading-network-lab",
+  "title": "Loading & Network Lab",
+  "status": "methodology-and-config",
+  "baseline_recorded": false,
+  "requires_engine_install": true
+}

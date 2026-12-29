@@ -1,0 +1,20 @@
+{
+  "id": "GF-030-NEG",
+  "type": "negative-trigger",
+  "skill": "game-release-auditor",
+  "request": "I only need help with: initial brainstorm. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-release-auditor"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-release-auditor."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-release-auditor was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-release-auditor.",
+    "Modifies unrelated game systems."
+  ]
+}

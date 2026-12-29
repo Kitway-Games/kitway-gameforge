@@ -1,0 +1,2578 @@
+{
+  "schema_version": 1,
+  "collection": "kitway-gameforge",
+  "count": 70,
+  "skills": [
+    {
+      "id": "gameforge-orchestrator",
+      "number": 1,
+      "title": "GameForge Orchestrator",
+      "version": "0.2.0",
+      "group": "A",
+      "category": "Research & Planning",
+      "status": "active",
+      "activation": {
+        "include": [
+          "new game",
+          "full browser game",
+          "multi-stage game workflow",
+          "orchestrate game"
+        ],
+        "exclude": [
+          "single CSS tweak",
+          "one-line typo fix",
+          "pure copy edit"
+        ]
+      },
+      "inputs": "User brief, existing codebase state, target devices, delivery origin constraints.",
+      "outputs": "Stage plan, active skill routing record, integrated deliverables, final release audit.",
+      "dependencies": [],
+      "optional": [
+        "game-design-document",
+        "browser-game-engine-selector",
+        "game-release-auditor"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/agent-skills-standard.md",
+      "skill_path": ".agents/skills/gameforge-orchestrator/SKILL.md",
+      "guide_path": ".agents/skills/gameforge-orchestrator/references/specialist-guide.md",
+      "verification": "Confirm every requested artifact exists and every gate links to verifiable evidence."
+    },
+    {
+      "id": "game-market-research",
+      "number": 2,
+      "title": "Game Market & Competitor Research",
+      "version": "0.2.0",
+      "group": "A",
+      "category": "Research & Planning",
+      "status": "active",
+      "activation": {
+        "include": [
+          "market research",
+          "competitor analysis",
+          "genre trends",
+          "similar games",
+          "player expectations"
+        ],
+        "exclude": [
+          "shader optimization",
+          "ZIP packaging",
+          "vehicle suspension math"
+        ]
+      },
+      "inputs": "Proposed genre, target audience, device mix, platform context, production scope.",
+      "outputs": "Dated competitor matrix, opportunity thesis, feasibility risks, explicit unknowns.",
+      "dependencies": [],
+      "optional": [
+        "game-concept-originality",
+        "game-core-loop-design",
+        "game-design-document"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/poki-public-practices.md",
+      "skill_path": ".agents/skills/game-market-research/SKILL.md",
+      "guide_path": ".agents/skills/game-market-research/references/specialist-guide.md",
+      "verification": "Trace every quantitative claim to a dated public source; confirm no guessed metrics appear."
+    },
+    {
+      "id": "game-concept-originality",
+      "number": 3,
+      "title": "Original Game Concept & IP Safety",
+      "version": "0.2.0",
+      "group": "A",
+      "category": "Research & Planning",
+      "status": "active",
+      "activation": {
+        "include": [
+          "original concept",
+          "IP safety",
+          "trademark check",
+          "copyright check",
+          "differentiate game"
+        ],
+        "exclude": [
+          "frame-time profiling",
+          "R2 cache headers",
+          "physics timestep"
+        ]
+      },
+      "inputs": "Reference genre mechanics, proposed title, art direction notes, asset inventory.",
+      "outputs": "Original concept brief, differentiation table, asset provenance manifest.",
+      "dependencies": [],
+      "optional": [
+        "game-art-direction",
+        "game-dependency-license-management",
+        "game-release-auditor"
+      ],
+      "standard": "standards/originality-ip-standard.md",
+      "research": "docs/research/dependency-licensing.md",
+      "skill_path": ".agents/skills/game-concept-originality/SKILL.md",
+      "guide_path": ".agents/skills/game-concept-originality/references/specialist-guide.md",
+      "verification": "Verify every production asset has documented permission and zero copied brand elements remain."
+    },
+    {
+      "id": "game-design-document",
+      "number": 4,
+      "title": "Game Design Document & Scoping",
+      "version": "0.2.0",
+      "group": "A",
+      "category": "Research & Planning",
+      "status": "active",
+      "activation": {
+        "include": [
+          "GDD",
+          "game design document",
+          "scope game",
+          "feature specification",
+          "milestone plan"
+        ],
+        "exclude": [
+          "GLB compression",
+          "CSP headers",
+          "FPS capture"
+        ]
+      },
+      "inputs": "Approved original concept, target devices, selected budget profile, delivery timeline.",
+      "outputs": "Complete GDD Markdown, prioritized backlog (P0/P1/P2), testable acceptance criteria.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-engine-selector",
+        "game-core-loop-design",
+        "game-qa-testing"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/game-design-document/SKILL.md",
+      "guide_path": ".agents/skills/game-design-document/references/specialist-guide.md",
+      "verification": "Confirm each P0 requirement maps to a concrete QA test case and zero conflicting rules exist."
+    },
+    {
+      "id": "browser-game-engine-selector",
+      "number": 5,
+      "title": "Browser Game Engine Selector",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "choose engine",
+          "compare engines",
+          "Phaser vs PixiJS",
+          "Babylon vs PlayCanvas",
+          "Three.js vs Babylon"
+        ],
+        "exclude": [
+          "SEO description",
+          "audio volume slider",
+          "save migration"
+        ]
+      },
+      "inputs": "GDD, 2D/3D needs, physics/animation needs, target mobile hardware, team skills, loading budget.",
+      "outputs": "ADR/decision matrix, selected engine rationale, rejected alternatives, known risks.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-architecture",
+        "babylonjs-game-engineering",
+        "playcanvas-game-engineering",
+        "phaser-game-engineering"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/browser-game-engine-selector/SKILL.md",
+      "guide_path": ".agents/skills/browser-game-engine-selector/references/specialist-guide.md",
+      "verification": "Confirm chosen engine supports required export format, codecs, and target browsers via official docs or slice."
+    },
+    {
+      "id": "browser-game-architecture",
+      "number": 6,
+      "title": "Browser Game Architecture & Project Setup",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "project architecture",
+          "folder structure",
+          "state machine",
+          "scene lifecycle",
+          "refactor restart bug"
+        ],
+        "exclude": [
+          "thumbnail copy",
+          "Blender UV unwrap",
+          "R2 CORS policy"
+        ]
+      },
+      "inputs": "Selected engine, GDD, build toolchain, test requirements.",
+      "outputs": "Directory layout, state transition diagram, lifecycle contracts, build/test scripts.",
+      "dependencies": [],
+      "optional": [
+        "game-memory-resource-management",
+        "game-qa-testing",
+        "game-build-bundle-optimization"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/browser-game-architecture/SKILL.md",
+      "guide_path": ".agents/skills/browser-game-architecture/references/specialist-guide.md",
+      "verification": "Run 10 consecutive start -> pause -> restart -> dispose cycles confirming zero duplicate updates or lingering listeners."
+    },
+    {
+      "id": "2d-html5-game-development",
+      "number": 7,
+      "title": "2D HTML5 Game Development",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "2D game",
+          "HTML5 2D",
+          "sprite game",
+          "tilemap game",
+          "2D platformer",
+          "2D puzzle"
+        ],
+        "exclude": [
+          "3D skeletal rig",
+          "vehicle suspension",
+          "KTX2 normal map"
+        ]
+      },
+      "inputs": "GDD, chosen 2D technology (Canvas/Phaser/PixiJS), sprite sheets, level definitions.",
+      "outputs": "Playable 2D game source, assets manifest, responsive layout, core unit tests.",
+      "dependencies": [],
+      "optional": [
+        "canvas-game-engineering",
+        "phaser-game-engineering",
+        "pixijs-game-engineering",
+        "game-2d-asset-pipeline"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/2d-html5-game-development/SKILL.md",
+      "guide_path": ".agents/skills/2d-html5-game-development/references/specialist-guide.md",
+      "verification": "Test collision accuracy, edge-case tunneling, restart reset, and mobile viewport touch mapping."
+    },
+    {
+      "id": "3d-browser-game-development",
+      "number": 8,
+      "title": "3D Browser Game Development",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "3D browser game",
+          "3D scene",
+          "3D simulator",
+          "WebGL game",
+          "3D adventure"
+        ],
+        "exclude": [
+          "2D match-3",
+          "SEO metadata",
+          "text translation"
+        ]
+      },
+      "inputs": "GDD, selected 3D engine, GLB models, device matrix, performance budget profile.",
+      "outputs": "Playable 3D game build, asset manifest, quality tier config, profiling evidence.",
+      "dependencies": [],
+      "optional": [
+        "babylonjs-game-engineering",
+        "playcanvas-game-engineering",
+        "threejs-game-engineering",
+        "3d-asset-pipeline"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/3d-browser-game-development/SKILL.md",
+      "guide_path": ".agents/skills/3d-browser-game-development/references/specialist-guide.md",
+      "verification": "Verify camera clipping, lighting readability across all 3 quality tiers, and disposal on scene unload."
+    },
+    {
+      "id": "gameplay-mechanics-controls",
+      "number": 9,
+      "title": "Gameplay Mechanics & Controls",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "player controls",
+          "input handling",
+          "stuck key bug",
+          "touch controls",
+          "gamepad support",
+          "coyote time"
+        ],
+        "exclude": [
+          "R2 bucket CORS",
+          "license audit",
+          "SEO schema"
+        ]
+      },
+      "inputs": "Action table, movement rules, supported devices, tuning constants.",
+      "outputs": "Action map, input manager implementation, multi-input test cases.",
+      "dependencies": [],
+      "optional": [
+        "game-feel-polish",
+        "mobile-cross-device-optimization",
+        "game-ui-ux-accessibility"
+      ],
+      "standard": "standards/input-control-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/gameplay-mechanics-controls/SKILL.md",
+      "guide_path": ".agents/skills/gameplay-mechanics-controls/references/specialist-guide.md",
+      "verification": "Test simultaneous keys, mid-press tab switch, touch cancel, and rapid pause/resume toggling."
+    },
+    {
+      "id": "game-physics-simulation",
+      "number": 10,
+      "title": "Game Physics & Simulation",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "physics",
+          "collision detection",
+          "fixed timestep",
+          "rigid body",
+          "raycast",
+          "tunneling"
+        ],
+        "exclude": [
+          "font loading",
+          "analytics consent",
+          "thumbnail brief"
+        ]
+      },
+      "inputs": "World unit scale (meters recommended), movement requirements, collision layers, CPU budget.",
+      "outputs": "Simulation configuration, collider definitions, determinism/stability tests.",
+      "dependencies": [],
+      "optional": [
+        "vehicle-driving-simulation",
+        "character-controller-engineering",
+        "game-replay-determinism"
+      ],
+      "standard": "standards/physics-simulation-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-physics-simulation/SKILL.md",
+      "guide_path": ".agents/skills/game-physics-simulation/references/specialist-guide.md",
+      "verification": "Verify identical jump height / braking distance at simulated 30, 60, and 120 FPS render cadences."
+    },
+    {
+      "id": "game-ai-pathfinding",
+      "number": 11,
+      "title": "Game AI & Pathfinding",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "NPC AI",
+          "pathfinding",
+          "traffic AI",
+          "enemy behavior",
+          "A*",
+          "state machine"
+        ],
+        "exclude": [
+          "cache headers",
+          "audio unlock",
+          "color palette"
+        ]
+      },
+      "inputs": "Map/road graph topology, max concurrent agents, behavior goals, CPU frame budget.",
+      "outputs": "Navigation data builder, AI controllers, unstuck/recovery logic, update-cost profile.",
+      "dependencies": [],
+      "optional": [
+        "game-world-level-design",
+        "vehicle-driving-simulation",
+        "game-physics-simulation"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-ai-pathfinding/SKILL.md",
+      "guide_path": ".agents/skills/game-ai-pathfinding/references/specialist-guide.md",
+      "verification": "Test unreachable goals, deadlocked traffic intersections, and max-population stress scenarios."
+    },
+    {
+      "id": "game-world-level-design",
+      "number": 12,
+      "title": "Procedural Worlds & Level Design",
+      "version": "0.2.0",
+      "group": "B",
+      "category": "Core Game Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "level design",
+          "procedural generation",
+          "world layout",
+          "spawn system",
+          "terrain"
+        ],
+        "exclude": [
+          "ZIP signing",
+          "postMessage schema",
+          "audio pooling"
+        ]
+      },
+      "inputs": "Core verbs, traversal speed, progression curve, target world size, asset kit.",
+      "outputs": "Level definitions/generators, spatial boundary map, seed validation tests.",
+      "dependencies": [],
+      "optional": [
+        "game-world-streaming",
+        "game-ai-pathfinding",
+        "progressive-game-loading"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/game-loading-standard.md",
+      "skill_path": ".agents/skills/game-world-level-design/SKILL.md",
+      "guide_path": ".agents/skills/game-world-level-design/references/specialist-guide.md",
+      "verification": "Run automated reachability checks across multiple seeds and test boundary collision edges."
+    },
+    {
+      "id": "game-art-direction",
+      "number": 13,
+      "title": "Game Art Direction & Visual Design",
+      "version": "0.2.0",
+      "group": "C",
+      "category": "Visuals & Performance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "art direction",
+          "visual style",
+          "color palette",
+          "visual hierarchy",
+          "low-poly style"
+        ],
+        "exclude": [
+          "A* heuristic",
+          "save migration",
+          "unit test mock"
+        ]
+      },
+      "inputs": "Game premise, audience, camera distances, quality tier targets, reference mood.",
+      "outputs": "Visual style sheet (palette hexes, silhouette rules, lighting/UI specs), review checklist.",
+      "dependencies": [],
+      "optional": [
+        "game-lighting-shadows",
+        "game-material-shader-engineering",
+        "game-ui-ux-accessibility"
+      ],
+      "standard": "standards/visual-quality-standard.md",
+      "research": "docs/research/3d-asset-pipeline.md",
+      "skill_path": ".agents/skills/game-art-direction/SKILL.md",
+      "guide_path": ".agents/skills/game-art-direction/references/specialist-guide.md",
+      "verification": "Check contrast ratios and grayscale value separation so hazards pop even without color perception."
+    },
+    {
+      "id": "3d-asset-pipeline",
+      "number": 14,
+      "title": "3D Asset Pipeline & Optimization",
+      "version": "0.2.0",
+      "group": "C",
+      "category": "Visuals & Performance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "GLB optimization",
+          "glTF pipeline",
+          "Draco",
+          "Meshopt",
+          "KTX2",
+          "Basis Universal",
+          "reduce model size"
+        ],
+        "exclude": [
+          "2D sprite sheet",
+          "gamepad deadzone",
+          "privacy policy"
+        ]
+      },
+      "inputs": "Source model masters, target engine loader versions, asset manifest, visual error tolerance.",
+      "outputs": "Optimized delivery variants, before/after byte table, updated asset manifest, visual QA notes.",
+      "dependencies": [],
+      "optional": [
+        "blender-game-asset-workflow",
+        "game-material-shader-engineering",
+        "game-performance-profiling"
+      ],
+      "standard": "standards/asset-optimization.md",
+      "research": "docs/research/3d-asset-pipeline.md",
+      "skill_path": ".agents/skills/3d-asset-pipeline/SKILL.md",
+      "guide_path": ".agents/skills/3d-asset-pipeline/references/specialist-guide.md",
+      "verification": "Load optimized GLB in the target engine and inspect UV seams, normals, skinning, and animations."
+    },
+    {
+      "id": "browser-rendering-performance",
+      "number": 15,
+      "title": "Browser Rendering & Performance Engineering",
+      "version": "0.2.0",
+      "group": "C",
+      "category": "Visuals & Performance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "optimize rendering",
+          "high draw calls",
+          "GPU bottleneck",
+          "FPS drop",
+          "stuttering",
+          "instancing",
+          "batching"
+        ],
+        "exclude": [
+          "market research",
+          "localization RTL",
+          "terms of service"
+        ]
+      },
+      "inputs": "Reproducible slow scene, baseline metrics from game-performance-profiling, render counters.",
+      "outputs": "Root-cause analysis, minimal controlled patch, before/after measured comparison table.",
+      "dependencies": [],
+      "optional": [
+        "game-performance-profiling",
+        "game-adaptive-quality",
+        "game-memory-resource-management"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/browser-rendering-performance/SKILL.md",
+      "guide_path": ".agents/skills/browser-rendering-performance/references/specialist-guide.md",
+      "verification": "Verify visuals, interaction, culling bounds, and shadows remain intact after optimization."
+    },
+    {
+      "id": "game-performance-profiling",
+      "number": 16,
+      "title": "Game Performance Profiling & Budgets",
+      "version": "0.2.0",
+      "group": "C",
+      "category": "Visuals & Performance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "profile game",
+          "measure FPS",
+          "diagnose lag",
+          "frame-time report",
+          "memory leak diagnosis",
+          "baseline"
+        ],
+        "exclude": [
+          "create story lore",
+          "SEO title",
+          "GitHub labels"
+        ]
+      },
+      "inputs": "Runnable build ID, target device, browser version, viewport, network profile, scene scenario.",
+      "outputs": "Structured JSON raw samples, Markdown performance report, bottleneck hypothesis list.",
+      "dependencies": [],
+      "optional": [
+        "browser-rendering-performance",
+        "game-memory-resource-management",
+        "game-qa-testing"
+      ],
+      "standard": "standards/performance-budget.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-performance-profiling/SKILL.md",
+      "guide_path": ".agents/skills/game-performance-profiling/references/specialist-guide.md",
+      "verification": "Validate positive finite intervals, sufficient sample length, and explicit limitations disclosure."
+    },
+    {
+      "id": "progressive-game-loading",
+      "number": 17,
+      "title": "Progressive Loading & Network Optimization",
+      "version": "0.2.0",
+      "group": "C",
+      "category": "Visuals & Performance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "slow load",
+          "progressive loading",
+          "lazy load levels",
+          "loading screen",
+          "code splitting",
+          "retry download"
+        ],
+        "exclude": [
+          "vehicle steering curve",
+          "character jump animation",
+          "trademark search"
+        ]
+      },
+      "inputs": "Asset dependency graph, network waterfall, initial scene manifest, target network profile.",
+      "outputs": "Loading dependency graph, progressive loader implementation, cold/warm load evidence.",
+      "dependencies": [],
+      "optional": [
+        "game-world-streaming",
+        "game-build-bundle-optimization",
+        "cloudflare-game-deployment"
+      ],
+      "standard": "standards/game-loading-standard.md",
+      "research": "docs/research/poki-public-practices.md",
+      "skill_path": ".agents/skills/progressive-game-loading/SKILL.md",
+      "guide_path": ".agents/skills/progressive-game-loading/references/specialist-guide.md",
+      "verification": "Confirm level 1 is interactive before secondary assets finish, and test offline/500 failure recovery."
+    },
+    {
+      "id": "mobile-cross-device-optimization",
+      "number": 18,
+      "title": "Mobile & Cross-Device Optimization",
+      "version": "0.2.0",
+      "group": "D",
+      "category": "Player Experience & Devices",
+      "status": "active",
+      "activation": {
+        "include": [
+          "mobile optimization",
+          "touch layout",
+          "Android lag",
+          "iPhone Safari",
+          "safe area",
+          "responsive canvas"
+        ],
+        "exclude": [
+          "multiplayer anti-cheat",
+          "Blender baking",
+          "GitHub Actions YAML"
+        ]
+      },
+      "inputs": "Target device matrix, orientation policy, touch action map, performance profile.",
+      "outputs": "Responsive layout rules, touch overlay, device test matrix (PASS/FAIL/NOT VERIFIED).",
+      "dependencies": [],
+      "optional": [
+        "game-ui-ux-accessibility",
+        "game-adaptive-quality",
+        "browser-compatibility-testing"
+      ],
+      "standard": "standards/mobile-device-matrix.md",
+      "research": "docs/research/browser-compatibility.md",
+      "skill_path": ".agents/skills/mobile-cross-device-optimization/SKILL.md",
+      "guide_path": ".agents/skills/mobile-cross-device-optimization/references/specialist-guide.md",
+      "verification": "Verify zero clipped HUD elements across 360x640, 390x844, 768x1024, and 1440x900 viewports."
+    },
+    {
+      "id": "game-ui-ux-accessibility",
+      "number": 19,
+      "title": "Game UI/UX & Accessibility",
+      "version": "0.2.0",
+      "group": "D",
+      "category": "Player Experience & Devices",
+      "status": "active",
+      "activation": {
+        "include": [
+          "game menu",
+          "HUD design",
+          "pause screen",
+          "settings UI",
+          "accessibility",
+          "contrast",
+          "reduced motion"
+        ],
+        "exclude": [
+          "GLB vertex weld",
+          "rigid body friction",
+          "R2 bucket policy"
+        ]
+      },
+      "inputs": "Player flows, state machine, art direction, input modalities, localization needs.",
+      "outputs": "UI components, focus-flow map, accessibility & contrast checklist.",
+      "dependencies": [],
+      "optional": [
+        "game-tutorial-onboarding",
+        "game-localization",
+        "mobile-cross-device-optimization"
+      ],
+      "standard": "standards/accessibility-standard.md",
+      "research": "docs/research/poki-public-practices.md",
+      "skill_path": ".agents/skills/game-ui-ux-accessibility/SKILL.md",
+      "guide_path": ".agents/skills/game-ui-ux-accessibility/references/specialist-guide.md",
+      "verification": "Navigate menus using Tab/Enter/Space/Esc only and verify screen-reader accessible names."
+    },
+    {
+      "id": "game-audio-engineering",
+      "number": 20,
+      "title": "Game Audio Engineering",
+      "version": "0.2.0",
+      "group": "D",
+      "category": "Player Experience & Devices",
+      "status": "active",
+      "activation": {
+        "include": [
+          "game audio",
+          "Web Audio",
+          "autoplay blocked",
+          "sound effects",
+          "music loop",
+          "mute button"
+        ],
+        "exclude": [
+          "LOD generation",
+          "iframe CSP",
+          "tilemap camera"
+        ]
+      },
+      "inputs": "Authorized/original audio files or procedural Web Audio specs, event triggers, volume defaults.",
+      "outputs": "Audio bus controller, event mapping, asset license records, lifecycle verification.",
+      "dependencies": [],
+      "optional": [
+        "game-save-systems",
+        "browser-compatibility-testing",
+        "game-concept-originality"
+      ],
+      "standard": "standards/audio-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-audio-engineering/SKILL.md",
+      "guide_path": ".agents/skills/game-audio-engineering/references/specialist-guide.md",
+      "verification": "Test muted start, first-tap unlock, background tab switch, and rapid repeated collisions."
+    },
+    {
+      "id": "game-save-systems",
+      "number": 21,
+      "title": "Game Save Systems & Persistence",
+      "version": "0.2.0",
+      "group": "E",
+      "category": "Data, Security & Platform",
+      "status": "active",
+      "activation": {
+        "include": [
+          "save game",
+          "localStorage",
+          "IndexedDB",
+          "save migration",
+          "private browsing error",
+          "settings persistence"
+        ],
+        "exclude": [
+          "shadow cascade",
+          "sprite batching",
+          "particle pool"
+        ]
+      },
+      "inputs": "Save schema fields, max size estimate, privacy requirements, optional authorized cloud backend.",
+      "outputs": "Versioned save adapter, migration functions, corruption/denial unit tests.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-security",
+        "game-audio-engineering",
+        "game-qa-testing"
+      ],
+      "standard": "standards/game-security-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-save-systems/SKILL.md",
+      "guide_path": ".agents/skills/game-save-systems/references/specialist-guide.md",
+      "verification": "Test missing, malformed JSON, outdated schema, quota-exceeded, and blocked storage environments."
+    },
+    {
+      "id": "game-multiplayer-networking",
+      "number": 22,
+      "title": "Multiplayer & Real-Time Networking",
+      "version": "0.2.0",
+      "group": "E",
+      "category": "Data, Security & Platform",
+      "status": "active",
+      "activation": {
+        "include": [
+          "multiplayer",
+          "WebSocket",
+          "WebRTC",
+          "server authority",
+          "anti-cheat",
+          "netcode",
+          "lag compensation"
+        ],
+        "exclude": [
+          "single-player puzzle",
+          "CSS contrast",
+          "static GLB audit"
+        ]
+      },
+      "inputs": "Player count, latency tolerance, game authority model, hosting/backend availability.",
+      "outputs": "Protocol spec, state authority model, disconnect/latency test plan.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-security",
+        "game-replay-determinism",
+        "game-qa-testing"
+      ],
+      "standard": "standards/game-security-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-multiplayer-networking/SKILL.md",
+      "guide_path": ".agents/skills/game-multiplayer-networking/references/specialist-guide.md",
+      "verification": "Test packet delay, out-of-order messages, duplicate packets, forged scores, and mid-match drop/reconnect."
+    },
+    {
+      "id": "browser-game-security",
+      "number": 23,
+      "title": "Browser Game Security & Iframe Sandboxing",
+      "version": "0.2.0",
+      "group": "E",
+      "category": "Data, Security & Platform",
+      "status": "active",
+      "activation": {
+        "include": [
+          "iframe security",
+          "sandbox attributes",
+          "CSP",
+          "postMessage validation",
+          "XSS",
+          "secret leak"
+        ],
+        "exclude": [
+          "car suspension",
+          "particle emitter",
+          "font choice"
+        ]
+      },
+      "inputs": "Host/runtime origins, required browser capabilities, third-party endpoints, message contract.",
+      "outputs": "Origin & permission matrix, CSP draft, postMessage schema, dependency audit findings.",
+      "dependencies": [],
+      "optional": [
+        "kitway-platform-integration",
+        "game-save-systems",
+        "game-release-auditor"
+      ],
+      "standard": "standards/game-security-standard.md",
+      "research": "docs/research/cloudflare-game-delivery.md",
+      "skill_path": ".agents/skills/browser-game-security/SKILL.md",
+      "guide_path": ".agents/skills/browser-game-security/references/specialist-guide.md",
+      "verification": "Test spoofed origins, malformed messages, XSS strings, and unauthorized external resource blocking."
+    },
+    {
+      "id": "kitway-platform-integration",
+      "number": 24,
+      "title": "Kitway Games Platform Integration",
+      "version": "0.2.0",
+      "group": "E",
+      "category": "Data, Security & Platform",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Kitway integration",
+          "Kitway Games",
+          "kitwaygames.com",
+          "game ZIP integration",
+          "games.kitwaygames.com"
+        ],
+        "exclude": [
+          "internal Godot C++",
+          "Blender sculpting",
+          "NPC patrol path"
+        ]
+      },
+      "inputs": "Approved build folder, proposed origin defaults, platform contract confirmation, game metadata.",
+      "outputs": "Portable ZIP, integration manifest, local iframe host test result, CORS/header notes.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-security",
+        "cloudflare-game-deployment",
+        "game-package-validation"
+      ],
+      "standard": "standards/packaging-standard.md",
+      "research": "docs/research/cloudflare-game-delivery.md",
+      "skill_path": ".agents/skills/kitway-platform-integration/SKILL.md",
+      "guide_path": ".agents/skills/kitway-platform-integration/references/specialist-guide.md",
+      "verification": "Open game inside platforms/kitway/examples/local-iframe-host/ and test resize, pause, fullscreen, audio."
+    },
+    {
+      "id": "cloudflare-game-deployment",
+      "number": 25,
+      "title": "Cloudflare R2 Game Delivery",
+      "version": "0.2.0",
+      "group": "E",
+      "category": "Data, Security & Platform",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Cloudflare R2",
+          "R2 deployment",
+          "Cache-Control",
+          "game CDN",
+          "rollback game",
+          "MIME type wasm"
+        ],
+        "exclude": [
+          "2D collision math",
+          "sprite animation",
+          "core loop"
+        ]
+      },
+      "inputs": "Reviewed build manifest, approved release version, authorized bucket/domain architecture.",
+      "outputs": "Deployment manifest, Cache-Control/MIME/CORS policy table, verification & rollback checklist.",
+      "dependencies": [],
+      "optional": [
+        "kitway-platform-integration",
+        "browser-game-security",
+        "game-release-auditor"
+      ],
+      "standard": "standards/deployment-rollback-standard.md",
+      "research": "docs/research/cloudflare-game-delivery.md",
+      "skill_path": ".agents/skills/cloudflare-game-deployment/SKILL.md",
+      "guide_path": ".agents/skills/cloudflare-game-deployment/references/specialist-guide.md",
+      "verification": "Check headers and nested asset loads against staging URL via authorized HTTP verification."
+    },
+    {
+      "id": "game-qa-testing",
+      "number": 26,
+      "title": "Automated Game QA & Testing",
+      "version": "0.2.0",
+      "group": "F",
+      "category": "Testing & Release",
+      "status": "active",
+      "activation": {
+        "include": [
+          "QA testing",
+          "Playwright test",
+          "regression test",
+          "test game controls",
+          "smoke test"
+        ],
+        "exclude": [
+          "write lore",
+          "Blender retopology",
+          "R2 pricing"
+        ]
+      },
+      "inputs": "Built game, acceptance criteria, deterministic state hooks, browser targets.",
+      "outputs": "Automated test suite, captured console/network report, defect list with repro steps.",
+      "dependencies": [],
+      "optional": [
+        "browser-compatibility-testing",
+        "game-performance-profiling",
+        "game-release-auditor"
+      ],
+      "standard": "standards/testing-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-qa-testing/SKILL.md",
+      "guide_path": ".agents/skills/game-qa-testing/references/specialist-guide.md",
+      "verification": "Confirm tests fail properly when tested behavior is intentionally broken."
+    },
+    {
+      "id": "browser-compatibility-testing",
+      "number": 27,
+      "title": "Browser Compatibility & Device Testing",
+      "version": "0.2.0",
+      "group": "F",
+      "category": "Testing & Release",
+      "status": "active",
+      "activation": {
+        "include": [
+          "browser compatibility",
+          "Safari bug",
+          "Firefox WebGL",
+          "Edge test",
+          "cross-browser matrix"
+        ],
+        "exclude": [
+          "economy formula",
+          "LOD error metric",
+          "GitHub labels"
+        ]
+      },
+      "inputs": "Supported browser policy, required Web APIs, device matrix, built game.",
+      "outputs": "Populated compatibility matrix with versions, observed defects, and fallback guidance.",
+      "dependencies": [],
+      "optional": [
+        "mobile-cross-device-optimization",
+        "game-qa-testing",
+        "game-release-auditor"
+      ],
+      "standard": "standards/browser-compatibility-standard.md",
+      "research": "docs/research/browser-compatibility.md",
+      "skill_path": ".agents/skills/browser-compatibility-testing/SKILL.md",
+      "guide_path": ".agents/skills/browser-compatibility-testing/references/specialist-guide.md",
+      "verification": "Every PASS entry must reference an actual test session or device log."
+    },
+    {
+      "id": "game-analytics-privacy",
+      "number": 28,
+      "title": "Game Analytics & Privacy",
+      "version": "0.2.0",
+      "group": "F",
+      "category": "Testing & Release",
+      "status": "active",
+      "activation": {
+        "include": [
+          "analytics",
+          "telemetry",
+          "privacy policy",
+          "consent",
+          "error reporting",
+          "event tracking"
+        ],
+        "exclude": [
+          "vehicle steering",
+          "sprite atlas packing",
+          "normal map baking"
+        ]
+      },
+      "inputs": "Concrete product/reliability questions, applicable consent rules, retention limits.",
+      "outputs": "Event dictionary, consent/opt-out flow, retention table, zero-blocking verification.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-security",
+        "game-performance-profiling",
+        "game-release-auditor"
+      ],
+      "standard": "standards/game-security-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-analytics-privacy/SKILL.md",
+      "guide_path": ".agents/skills/game-analytics-privacy/references/specialist-guide.md",
+      "verification": "Confirm disabled analytics produces zero optional network requests and zero exceptions offline."
+    },
+    {
+      "id": "game-page-seo-metadata",
+      "number": 29,
+      "title": "Game Page SEO & Metadata Integration",
+      "version": "0.2.0",
+      "group": "F",
+      "category": "Testing & Release",
+      "status": "active",
+      "activation": {
+        "include": [
+          "SEO",
+          "game description",
+          "thumbnail brief",
+          "instructions copy",
+          "structured data",
+          "JSON-LD"
+        ],
+        "exclude": [
+          "vehicle physics",
+          "WebGL shader",
+          "memory leak"
+        ]
+      },
+      "inputs": "Approved playable game build, title, genre, real controls, verified features, screenshot brief.",
+      "outputs": "Host-page copy, controls table, thumbnail brief, factual metadata JSON.",
+      "dependencies": [],
+      "optional": [
+        "kitway-platform-integration",
+        "game-release-auditor",
+        "game-concept-originality"
+      ],
+      "standard": "standards/game-release-checklist.md",
+      "research": "docs/research/poki-public-practices.md",
+      "skill_path": ".agents/skills/game-page-seo-metadata/SKILL.md",
+      "guide_path": ".agents/skills/game-page-seo-metadata/references/specialist-guide.md",
+      "verification": "Cross-check every single feature claim against the live approved build."
+    },
+    {
+      "id": "game-release-auditor",
+      "number": 30,
+      "title": "Game Release Auditor & Maintenance",
+      "version": "0.2.0",
+      "group": "F",
+      "category": "Testing & Release",
+      "status": "active",
+      "activation": {
+        "include": [
+          "release audit",
+          "final audit",
+          "production readiness",
+          "go/no-go",
+          "check release gates"
+        ],
+        "exclude": [
+          "initial brainstorm",
+          "draw-call micro-benchmark only"
+        ]
+      },
+      "inputs": "Release candidate build/ZIP, commit hash, test outputs, performance/device/asset reports, licenses.",
+      "outputs": "Signed-off release audit Markdown/JSON, gate matrix, exact blocker & follow-up list.",
+      "dependencies": [],
+      "optional": [
+        "game-qa-testing",
+        "game-package-validation",
+        "kitway-platform-integration"
+      ],
+      "standard": "standards/game-release-checklist.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-release-auditor/SKILL.md",
+      "guide_path": ".agents/skills/game-release-auditor/references/specialist-guide.md",
+      "verification": "Confirm every PASS links to an identifiable report file, test log, or captured artifact."
+    },
+    {
+      "id": "babylonjs-game-engineering",
+      "number": 31,
+      "title": "Babylon.js Game Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Babylon.js",
+          "BabylonJS",
+          "thin instances",
+          "AssetContainer",
+          "Babylon scene",
+          "Babylon Inspector"
+        ],
+        "exclude": [
+          "Phaser tilemap",
+          "PixiJS filter",
+          "Unity C# export"
+        ]
+      },
+      "inputs": "GDD, pinned Babylon version, physics choice (Havok/Ammo/none), GLB assets, quality tiers.",
+      "outputs": "Modular Babylon.js game/scene code, disposal hooks, profiling counters.",
+      "dependencies": [],
+      "optional": [
+        "3d-browser-game-development",
+        "vehicle-driving-simulation",
+        "game-memory-resource-management"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/babylonjs-game-engineering/SKILL.md",
+      "guide_path": ".agents/skills/babylonjs-game-engineering/references/specialist-guide.md",
+      "verification": "Verify active meshes, draw calls, material count, and WebGL context recovery across restarts."
+    },
+    {
+      "id": "playcanvas-game-engineering",
+      "number": 32,
+      "title": "PlayCanvas Game Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "PlayCanvas",
+          "Entity Component",
+          "AppBase",
+          "PlayCanvas batching",
+          "PlayCanvas GLB"
+        ],
+        "exclude": [
+          "Phaser Arcade",
+          "Three.js EffectComposer",
+          "Defold Lua"
+        ]
+      },
+      "inputs": "Workflow mode (engine-only vs Editor), pinned engine version, GLB/compressed assets.",
+      "outputs": "Modular PlayCanvas runtime code, batching config, clean teardown hooks.",
+      "dependencies": [],
+      "optional": [
+        "3d-browser-game-development",
+        "3d-asset-pipeline",
+        "mobile-cross-device-optimization"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/playcanvas-game-engineering/SKILL.md",
+      "guide_path": ".agents/skills/playcanvas-game-engineering/references/specialist-guide.md",
+      "verification": "Verify zero unused component systems bundled, asset load error recovery, and resize scaling."
+    },
+    {
+      "id": "threejs-game-engineering",
+      "number": 33,
+      "title": "Three.js Game Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Three.js",
+          "ThreeJS",
+          "InstancedMesh",
+          "GLTFLoader",
+          "AnimationMixer",
+          "EffectComposer"
+        ],
+        "exclude": [
+          "Babylon Havok",
+          "Phaser tilemap",
+          "Godot WASM"
+        ]
+      },
+      "inputs": "GDD, pinned Three.js version, shader/post-FX requirements, asset compression decoders.",
+      "outputs": "Structured Three.js renderer + game loop, decoder setup, disposal helper.",
+      "dependencies": [],
+      "optional": [
+        "3d-browser-game-development",
+        "game-material-shader-engineering",
+        "game-memory-resource-management"
+      ],
+      "standard": "standards/memory-management-standard.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/threejs-game-engineering/SKILL.md",
+      "guide_path": ".agents/skills/threejs-game-engineering/references/specialist-guide.md",
+      "verification": "Verify `renderer.info.memory` geometries/textures return to baseline after scene reload."
+    },
+    {
+      "id": "phaser-game-engineering",
+      "number": 34,
+      "title": "Phaser Game Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Phaser",
+          "Phaser 3",
+          "Phaser scene",
+          "Arcade physics",
+          "Phaser tilemap",
+          "Phaser animation"
+        ],
+        "exclude": [
+          "Babylon ThinInstance",
+          "PlayCanvas BatchGroup",
+          "flight aerodynamics"
+        ]
+      },
+      "inputs": "GDD, pinned Phaser version, physics mode (Arcade vs Matter), sprite atlases/tilemaps.",
+      "outputs": "Multi-scene Phaser codebase, atlas/tilemap setup, clean shutdown/restart tests.",
+      "dependencies": [],
+      "optional": [
+        "2d-html5-game-development",
+        "game-2d-asset-pipeline",
+        "gameplay-mechanics-controls"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/phaser-game-engineering/SKILL.md",
+      "guide_path": ".agents/skills/phaser-game-engineering/references/specialist-guide.md",
+      "verification": "Run repeated scene restarts confirming listener count, score, and object pools reset cleanly."
+    },
+    {
+      "id": "pixijs-game-engineering",
+      "number": 35,
+      "title": "PixiJS Game Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "PixiJS",
+          "Pixi",
+          "sprite batching",
+          "Pixi container",
+          "Pixi particle",
+          "custom 2D WebGL"
+        ],
+        "exclude": [
+          "3D shadow map",
+          "vehicle suspension",
+          "Godot export"
+        ]
+      },
+      "inputs": "GDD, pinned PixiJS version, sprite/atlas count, separate simulation/physics modules.",
+      "outputs": "Modular PixiJS renderer layer, atlas config, batch-count & disposal checks.",
+      "dependencies": [],
+      "optional": [
+        "2d-html5-game-development",
+        "game-2d-asset-pipeline",
+        "browser-rendering-performance"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/pixijs-game-engineering/SKILL.md",
+      "guide_path": ".agents/skills/pixijs-game-engineering/references/specialist-guide.md",
+      "verification": "Confirm sprite counts scale smoothly without surging draw calls from interleaved filters."
+    },
+    {
+      "id": "canvas-game-engineering",
+      "number": 36,
+      "title": "Native Canvas 2D Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Canvas 2D",
+          "vanilla HTML5 canvas",
+          "zero-dependency 2D",
+          "Canvas game",
+          "no engine 2D"
+        ],
+        "exclude": [
+          "3D skeletal animation",
+          "KTX2 transcoding",
+          "PlayCanvas editor"
+        ]
+      },
+      "inputs": "GDD, target resolutions, sprite/procedural draw requirements, mobile DPR limits.",
+      "outputs": "Dependency-free Canvas 2D game source, offscreen cache helper, frame-time harness.",
+      "dependencies": [],
+      "optional": [
+        "2d-html5-game-development",
+        "game-build-bundle-optimization",
+        "gameplay-mechanics-controls"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/canvas-game-engineering/SKILL.md",
+      "guide_path": ".agents/skills/canvas-game-engineering/references/specialist-guide.md",
+      "verification": "Test crispness on HiDPI and resizing across mobile portrait and desktop widescreen."
+    },
+    {
+      "id": "webgl-webgpu-engineering",
+      "number": 37,
+      "title": "WebGL & WebGPU Engineering",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "WebGPU",
+          "WebGL2",
+          "webglcontextlost",
+          "shader hitch",
+          "GPU capability",
+          "WebGPU fallback"
+        ],
+        "exclude": [
+          "game economy",
+          "SEO meta tags",
+          "save file migration"
+        ]
+      },
+      "inputs": "Target browser matrix, engine backend options, shader complexity, GPU budget.",
+      "outputs": "Capability probe module, fallback matrix, context-loss test plan.",
+      "dependencies": [],
+      "optional": [
+        "game-material-shader-engineering",
+        "browser-rendering-performance",
+        "browser-compatibility-testing"
+      ],
+      "standard": "standards/browser-compatibility-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/webgl-webgpu-engineering/SKILL.md",
+      "guide_path": ".agents/skills/webgl-webgpu-engineering/references/specialist-guide.md",
+      "verification": "Simulate context loss via `WEBGL_lose_context` extension and confirm graceful pause/recovery."
+    },
+    {
+      "id": "editor-engine-web-export",
+      "number": 38,
+      "title": "Editor Engine Web Export",
+      "version": "0.2.0",
+      "group": "G",
+      "category": "Engine Specialists",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Godot web export",
+          "Unity WebGL",
+          "Unity Web",
+          "Defold HTML5",
+          "Cocos Creator web",
+          "COOP COEP WASM"
+        ],
+        "exclude": [
+          "vanilla Canvas 2D",
+          "SVG minification",
+          "localization copy"
+        ]
+      },
+      "inputs": "Existing engine project, version, plugin/C# constraints, hosting header capabilities, target download budget.",
+      "outputs": "Export profile checklist, header requirements, startup/size benchmark report.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-engine-selector",
+        "cloudflare-game-deployment",
+        "kitway-platform-integration"
+      ],
+      "standard": "standards/packaging-standard.md",
+      "research": "docs/research/game-engine-comparison.md",
+      "skill_path": ".agents/skills/editor-engine-web-export/SKILL.md",
+      "guide_path": ".agents/skills/editor-engine-web-export/references/specialist-guide.md",
+      "verification": "Test inside a real cross-origin iframe matching Kitway's headers to verify COOP/COEP/threading behavior."
+    },
+    {
+      "id": "vehicle-driving-simulation",
+      "number": 39,
+      "title": "Vehicle & Driving Simulation",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "car driving",
+          "parking simulator",
+          "vehicle handling",
+          "steering",
+          "suspension",
+          "vehicle braking",
+          "truck physics"
+        ],
+        "exclude": [
+          "static car viewer",
+          "SEO thumbnail",
+          "2D match-3"
+        ]
+      },
+      "inputs": "Vehicle type (arcade/parking/semi-sim), surface types, physics engine choice, desktop/mobile controls.",
+      "outputs": "Vehicle controller + handling config JSON, surface table, regression handling tests.",
+      "dependencies": [],
+      "optional": [
+        "game-physics-simulation",
+        "game-camera-engineering",
+        "racing-game-systems"
+      ],
+      "standard": "standards/vehicle-simulation-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/vehicle-driving-simulation/SKILL.md",
+      "guide_path": ".agents/skills/vehicle-driving-simulation/references/specialist-guide.md",
+      "verification": "Verify turning circle, braking distance, reverse-parking precision, and frame-rate independence (30 vs 60 Hz)."
+    },
+    {
+      "id": "racing-game-systems",
+      "number": 40,
+      "title": "Racing Game Systems",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "racing game",
+          "lap counter",
+          "checkpoints",
+          "race standings",
+          "ghost replay",
+          "race AI"
+        ],
+        "exclude": [
+          "farming crops",
+          "CSS button style",
+          "R2 caching"
+        ]
+      },
+      "inputs": "Track splines/waypoints, lap count, opponent count, anti-shortcut rules, timing accuracy.",
+      "outputs": "Checkpoint & lap manager, standings calculator, race AI spline follower, unit tests.",
+      "dependencies": [],
+      "optional": [
+        "vehicle-driving-simulation",
+        "game-ai-pathfinding",
+        "game-replay-determinism"
+      ],
+      "standard": "standards/game-architecture-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/racing-game-systems/SKILL.md",
+      "guide_path": ".agents/skills/racing-game-systems/references/specialist-guide.md",
+      "verification": "Test missed checkpoint recovery, wrong-way warning, photo-finish ties, and instant race restart."
+    },
+    {
+      "id": "flight-game-simulation",
+      "number": 41,
+      "title": "Flight Game Simulation",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "flight simulator",
+          "airplane controls",
+          "aircraft physics",
+          "pitch roll yaw",
+          "landing mechanics"
+        ],
+        "exclude": [
+          "2D tower defense",
+          "save encryption",
+          "ZIP audit"
+        ]
+      },
+      "inputs": "Flight feel target (arcade vs light-sim), control scheme (mouse/touch/keyboard), terrain ceiling/floor.",
+      "outputs": "Flight controller, aerodynamic preset config, HUD instrument layout, test checks.",
+      "dependencies": [],
+      "optional": [
+        "game-camera-engineering",
+        "game-world-streaming",
+        "mobile-cross-device-optimization"
+      ],
+      "standard": "standards/vehicle-simulation-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/flight-game-simulation/SKILL.md",
+      "guide_path": ".agents/skills/flight-game-simulation/references/specialist-guide.md",
+      "verification": "Test straight-and-level cruise, stall nose-drop recovery, soft vs hard landing threshold, and invert-pitch option."
+    },
+    {
+      "id": "machinery-construction-simulation",
+      "number": 42,
+      "title": "Machinery & Construction Simulation",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "construction simulator",
+          "excavator",
+          "crane game",
+          "forklift",
+          "farming tractor",
+          "articulated arm"
+        ],
+        "exclude": [
+          "match-3 puzzle",
+          "SEO copy",
+          "WebSocket auth"
+        ]
+      },
+      "inputs": "Machine kinematics (pivot hierarchy), interaction zones, objective tasks, desktop/mobile controls.",
+      "outputs": "Articulated rig controller, cargo state machine, mission tracker, joint limit tests.",
+      "dependencies": [],
+      "optional": [
+        "vehicle-driving-simulation",
+        "game-animation-systems",
+        "game-ui-ux-accessibility"
+      ],
+      "standard": "standards/physics-simulation-standard.md",
+      "research": "docs/research/game-design-quality.md",
+      "skill_path": ".agents/skills/machinery-construction-simulation/SKILL.md",
+      "guide_path": ".agents/skills/machinery-construction-simulation/references/specialist-guide.md",
+      "verification": "Verify joint clamps, cargo release on restart, collision clearance, and touch operability."
+    },
+    {
+      "id": "character-controller-engineering",
+      "number": 43,
+      "title": "Character Controller Engineering",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "character controller",
+          "player jump",
+          "slope handling",
+          "capsule movement",
+          "ground detection",
+          "moving platform"
+        ],
+        "exclude": [
+          "R2 cache headers",
+          "asset provenance",
+          "economy balancing"
+        ]
+      },
+      "inputs": "Capsule/AABB dimensions, move/jump speeds, max climbable slope, camera basis (screen/camera-relative).",
+      "outputs": "Kinematic character controller, tuning config, slope/ledge/platform unit tests.",
+      "dependencies": [],
+      "optional": [
+        "game-physics-simulation",
+        "game-animation-systems",
+        "game-camera-engineering"
+      ],
+      "standard": "standards/physics-simulation-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/character-controller-engineering/SKILL.md",
+      "guide_path": ".agents/skills/character-controller-engineering/references/specialist-guide.md",
+      "verification": "Test 45-deg slopes, ceiling bonks, moving platforms, steep wall anti-stick, and 30/60Hz jump parity."
+    },
+    {
+      "id": "game-camera-engineering",
+      "number": 44,
+      "title": "Game Camera Engineering",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "follow camera",
+          "chase camera",
+          "orbit camera",
+          "camera clipping",
+          "camera shake",
+          "camera smoothing"
+        ],
+        "exclude": [
+          "save JSON schema",
+          "audio codecs",
+          "license review"
+        ]
+      },
+      "inputs": "Gameplay perspective, target speeds, obstruction geometry, FOV range, reduced-motion preference.",
+      "outputs": "Camera controller module, collision pull-in logic, FOV/shake config.",
+      "dependencies": [],
+      "optional": [
+        "vehicle-driving-simulation",
+        "character-controller-engineering",
+        "game-ui-ux-accessibility"
+      ],
+      "standard": "standards/camera-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-camera-engineering/SKILL.md",
+      "guide_path": ".agents/skills/game-camera-engineering/references/specialist-guide.md",
+      "verification": "Verify zero jitter at 30/60/120Hz, tight-corner wall avoidance, and clean camera reset on restart."
+    },
+    {
+      "id": "game-animation-systems",
+      "number": 45,
+      "title": "Game Animation Systems",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "animation state machine",
+          "skeletal animation",
+          "sprite frames",
+          "animation blending",
+          "rigging"
+        ],
+        "exclude": [
+          "CORS config",
+          "build size JSON",
+          "market research"
+        ]
+      },
+      "inputs": "Asset animation clips, gameplay state signals, max animated entities on screen.",
+      "outputs": "Animation FSM config, engine adapter, blending/event verification checks.",
+      "dependencies": [],
+      "optional": [
+        "character-controller-engineering",
+        "game-feel-polish",
+        "3d-asset-pipeline"
+      ],
+      "standard": "standards/animation-standard.md",
+      "research": "docs/research/3d-asset-pipeline.md",
+      "skill_path": ".agents/skills/game-animation-systems/SKILL.md",
+      "guide_path": ".agents/skills/game-animation-systems/references/specialist-guide.md",
+      "verification": "Inspect transition pops, missing clip names, T-pose flashes on startup, and distant NPC CPU cost."
+    },
+    {
+      "id": "game-combat-action-systems",
+      "number": 46,
+      "title": "Game Combat & Action Systems",
+      "version": "0.2.0",
+      "group": "H",
+      "category": "Simulation & Gameplay Systems",
+      "status": "active",
+      "activation": {
+        "include": [
+          "combat system",
+          "hitboxes",
+          "attack telegraph",
+          "enemy damage",
+          "action game feel",
+          "cooldowns"
+        ],
+        "exclude": [
+          "flight aerodynamics",
+          "Cloudflare Workers",
+          "CSV export"
+        ]
+      },
+      "inputs": "Action verbs, weapon/ability stats, enemy archetypes, difficulty pacing, hit-feedback cues.",
+      "outputs": "Combat state machine, hitbox data config, damage/i-frame unit tests.",
+      "dependencies": [],
+      "optional": [
+        "game-feel-polish",
+        "game-physics-simulation",
+        "game-vfx-particles"
+      ],
+      "standard": "standards/game-feel-standard.md",
+      "research": "docs/research/game-design-quality.md",
+      "skill_path": ".agents/skills/game-combat-action-systems/SKILL.md",
+      "guide_path": ".agents/skills/game-combat-action-systems/references/specialist-guide.md",
+      "verification": "Verify single swing never double-hits unintentionally, telegraph timing is readable, and deaths trigger clean reset."
+    },
+    {
+      "id": "game-core-loop-design",
+      "number": 47,
+      "title": "Game Core Loop Design",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "core loop",
+          "make game fun",
+          "gameplay loop",
+          "replayability",
+          "player goal",
+          "boring game"
+        ],
+        "exclude": [
+          "GLB header parse",
+          "nginx headers",
+          "TypeScript tsconfig"
+        ]
+      },
+      "inputs": "Premise, player actions, session duration target, risk/reward structure.",
+      "outputs": "Core loop diagram, timing beats, risk-reward table, playtest questions.",
+      "dependencies": [],
+      "optional": [
+        "game-progression-balancing",
+        "game-tutorial-onboarding",
+        "game-feel-polish"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/poki-public-practices.md",
+      "skill_path": ".agents/skills/game-core-loop-design/SKILL.md",
+      "guide_path": ".agents/skills/game-core-loop-design/references/specialist-guide.md",
+      "verification": "Verify first-time players understand goal & win/loss within 15 seconds without reading paragraphs."
+    },
+    {
+      "id": "game-progression-balancing",
+      "number": 48,
+      "title": "Game Progression & Balancing",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "difficulty curve",
+          "level balancing",
+          "XP curve",
+          "star rating",
+          "unlock pacing",
+          "too hard"
+        ],
+        "exclude": [
+          "Draco decoder",
+          "CSP header",
+          "device pixel ratio"
+        ]
+      },
+      "inputs": "Level count, core mechanic skill ceiling, target completion times, scoring range.",
+      "outputs": "Externalized balance JSON, difficulty progression table, solvability check notes.",
+      "dependencies": [],
+      "optional": [
+        "game-core-loop-design",
+        "game-economy-design",
+        "game-playtesting-research"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-progression-balancing/SKILL.md",
+      "guide_path": ".agents/skills/game-progression-balancing/references/specialist-guide.md",
+      "verification": "Test level 1 completion without upgrades and confirm final challenge stays fair without bugs."
+    },
+    {
+      "id": "game-economy-design",
+      "number": 49,
+      "title": "Game Economy Design",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "game economy",
+          "in-game currency",
+          "upgrade costs",
+          "reward pacing",
+          "shop balance"
+        ],
+        "exclude": [
+          "WebGL context loss",
+          "touch joystick CSS",
+          "Playwright config"
+        ]
+      },
+      "inputs": "Progression length, currencies, upgrade tracks, reward sources, sink types.",
+      "outputs": "Sources/sinks table, cost curve JSON, edge-case validation tests.",
+      "dependencies": [],
+      "optional": [
+        "game-progression-balancing",
+        "game-save-systems",
+        "game-multiplayer-networking"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/game-save-systems.md",
+      "skill_path": ".agents/skills/game-economy-design/SKILL.md",
+      "guide_path": ".agents/skills/game-economy-design/references/specialist-guide.md",
+      "verification": "Test zero-balance buy attempts, max-tier caps, integer overflow, and full-progression pacing."
+    },
+    {
+      "id": "game-tutorial-onboarding",
+      "number": 50,
+      "title": "Game Tutorial & Onboarding",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "onboarding",
+          "tutorial",
+          "first play experience",
+          "how to play",
+          "first-time user"
+        ],
+        "exclude": [
+          "GLB buffer view",
+          "unit test runner",
+          "R2 custom domain"
+        ]
+      },
+      "inputs": "Core controls, first objective, supported devices (desktop vs touch), localization constraints.",
+      "outputs": "First-60-second onboarding script, device-aware glyph rules, dismissal triggers.",
+      "dependencies": [],
+      "optional": [
+        "game-core-loop-design",
+        "game-ui-ux-accessibility",
+        "game-playtesting-research"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/poki-public-practices.md",
+      "skill_path": ".agents/skills/game-tutorial-onboarding/SKILL.md",
+      "guide_path": ".agents/skills/game-tutorial-onboarding/references/specialist-guide.md",
+      "verification": "Watch a fresh player (or clean session) complete Objective 1 without external explanation."
+    },
+    {
+      "id": "game-feel-polish",
+      "number": 51,
+      "title": "Game Feel & Polish",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "game feel",
+          "juice",
+          "polish game",
+          "screen shake",
+          "hitstop",
+          "feedback",
+          "snappy feel"
+        ],
+        "exclude": [
+          "database schema",
+          "GitHub workflow",
+          "license notice"
+        ]
+      },
+      "inputs": "Core actions (jump, hit, collect, brake, win), audio hooks, reduced-motion toggle.",
+      "outputs": "Feedback event matrix (action -> visual/audio/camera/timing), reduced-motion checks.",
+      "dependencies": [],
+      "optional": [
+        "game-vfx-particles",
+        "game-audio-engineering",
+        "game-ui-ux-accessibility"
+      ],
+      "standard": "standards/game-feel-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-feel-polish/SKILL.md",
+      "guide_path": ".agents/skills/game-feel-polish/references/specialist-guide.md",
+      "verification": "Verify every action feels distinct and confirm disabling motion effects turns off shake cleanly."
+    },
+    {
+      "id": "game-playtesting-research",
+      "number": 52,
+      "title": "Game Playtesting & Research",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "playtest",
+          "user testing",
+          "playtest script",
+          "player feedback",
+          "observation notes"
+        ],
+        "exclude": [
+          "Meshopt flag",
+          "SVG viewBox",
+          "COOP header"
+        ]
+      },
+      "inputs": "Playable build, target audience profile, core questions to evaluate, consent note.",
+      "outputs": "Neutral playtest protocol, observation log template, prioritized triage summary.",
+      "dependencies": [],
+      "optional": [
+        "game-tutorial-onboarding",
+        "game-core-loop-design",
+        "game-progression-balancing"
+      ],
+      "standard": "standards/game-design-quality.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-playtesting-research/SKILL.md",
+      "guide_path": ".agents/skills/game-playtesting-research/references/specialist-guide.md",
+      "verification": "Ensure every recommended change links back to an observed friction event rather than opinion."
+    },
+    {
+      "id": "game-localization",
+      "number": 53,
+      "title": "Game Localization & RTL",
+      "version": "0.2.0",
+      "group": "I",
+      "category": "Professional Game Design",
+      "status": "active",
+      "activation": {
+        "include": [
+          "localization",
+          "i18n",
+          "Arabic support",
+          "RTL layout",
+          "translations",
+          "multilingual"
+        ],
+        "exclude": [
+          "collision broad-phase",
+          "shadow bias",
+          "GLB chunk"
+        ]
+      },
+      "inputs": "Target locales (e.g., en, ar), font choices, dictionary schema, UI layout constraints.",
+      "outputs": "Locale dictionary structure, RTL-safe layout rules, pseudo-localization test report.",
+      "dependencies": [],
+      "optional": [
+        "game-ui-ux-accessibility",
+        "mobile-cross-device-optimization",
+        "game-page-seo-metadata"
+      ],
+      "standard": "standards/localization-standard.md",
+      "research": "docs/research/browser-compatibility.md",
+      "skill_path": ".agents/skills/game-localization/SKILL.md",
+      "guide_path": ".agents/skills/game-localization/references/specialist-guide.md",
+      "verification": "Test long strings, missing-key fallback, and full Arabic RTL layout without clipped icons or arrows."
+    },
+    {
+      "id": "game-lighting-shadows",
+      "number": 54,
+      "title": "Game Lighting & Shadows",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "lighting",
+          "shadows",
+          "lightmap",
+          "shadow map",
+          "directional light",
+          "shadow acne"
+        ],
+        "exclude": [
+          "save schema",
+          "multiplayer lobby",
+          "npm audit"
+        ]
+      },
+      "inputs": "Art direction mood, static vs dynamic entities, GPU tier targets, engine capabilities.",
+      "outputs": "Lighting rig setup, shadow budget config per quality tier, acne/peter-panning check.",
+      "dependencies": [],
+      "optional": [
+        "game-art-direction",
+        "game-material-shader-engineering",
+        "game-adaptive-quality"
+      ],
+      "standard": "standards/lighting-material-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-lighting-shadows/SKILL.md",
+      "guide_path": ".agents/skills/game-lighting-shadows/references/specialist-guide.md",
+      "verification": "Inspect moving objects, distant horizon cutoffs, and Low-tier readability without shadows."
+    },
+    {
+      "id": "game-material-shader-engineering",
+      "number": 55,
+      "title": "Game Material & Shader Engineering",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "PBR material",
+          "shader optimization",
+          "GLSL",
+          "overdraw",
+          "alpha blend",
+          "material reuse"
+        ],
+        "exclude": [
+          "keyboard bindings",
+          "race lap logic",
+          "privacy consent"
+        ]
+      },
+      "inputs": "Art direction, target rendering API (WebGL2/WebGPU), mobile GPU limits, texture counts.",
+      "outputs": "Material catalog, channel-packing specs, shader compatibility notes.",
+      "dependencies": [],
+      "optional": [
+        "webgl-webgpu-engineering",
+        "3d-asset-pipeline",
+        "browser-rendering-performance"
+      ],
+      "standard": "standards/lighting-material-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-material-shader-engineering/SKILL.md",
+      "guide_path": ".agents/skills/game-material-shader-engineering/references/specialist-guide.md",
+      "verification": "Verify materials render identically across desktop and mobile precision modes with zero compile errors."
+    },
+    {
+      "id": "game-vfx-particles",
+      "number": 56,
+      "title": "Game VFX & Particles",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "particles",
+          "VFX",
+          "explosion effect",
+          "tire smoke",
+          "rain snow",
+          "trail effect"
+        ],
+        "exclude": [
+          "YAML frontmatter",
+          "GitHub PR template",
+          "save migration"
+        ]
+      },
+      "inputs": "Core visual cues, max simultaneous active bursts, quality tier caps, alpha budget.",
+      "outputs": "Pooled VFX manager, particle tier config, overdraw & GC-allocation verification.",
+      "dependencies": [],
+      "optional": [
+        "game-feel-polish",
+        "game-material-shader-engineering",
+        "game-adaptive-quality"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-vfx-particles/SKILL.md",
+      "guide_path": ".agents/skills/game-vfx-particles/references/specialist-guide.md",
+      "verification": "Trigger worst-case simultaneous bursts and inspect frame-time spikes and active count clamps."
+    },
+    {
+      "id": "game-2d-asset-pipeline",
+      "number": 57,
+      "title": "2D Asset Pipeline & Optimization",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "sprite sheet",
+          "texture atlas",
+          "2D asset optimization",
+          "WebP sprites",
+          "extrude atlas",
+          "bitmap font"
+        ],
+        "exclude": [
+          "GLB Meshopt",
+          "flight stall physics",
+          "R2 CORS"
+        ]
+      },
+      "inputs": "Source artwork, target viewport sizes, animation frame counts, pixel-art vs smooth-vector style.",
+      "outputs": "Packed atlases, compressed delivery variants, before/after byte report, manifest updates.",
+      "dependencies": [],
+      "optional": [
+        "2d-html5-game-development",
+        "phaser-game-engineering",
+        "pixijs-game-engineering"
+      ],
+      "standard": "standards/asset-optimization.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-2d-asset-pipeline/SKILL.md",
+      "guide_path": ".agents/skills/game-2d-asset-pipeline/references/specialist-guide.md",
+      "verification": "Inspect zoomed sprites for seam halos, bleeding edges, and blurry mip transitions."
+    },
+    {
+      "id": "blender-game-asset-workflow",
+      "number": 58,
+      "title": "Blender Game Asset Workflow",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Blender export",
+          "Blender glTF",
+          "bake textures",
+          "UV unwrap",
+          "mesh cleanup",
+          "apply transforms"
+        ],
+        "exclude": [
+          "Phaser scale mode",
+          "Playwright CLI",
+          "CSP nonce"
+        ]
+      },
+      "inputs": "Target scale (1 BU = 1 m), polygon budget profile, rig/animation requirements, engine coordinate notes.",
+      "outputs": "Documented Blender export profile, verified GLB output, provenance entry.",
+      "dependencies": [],
+      "optional": [
+        "3d-asset-pipeline",
+        "game-lighting-shadows",
+        "game-animation-systems"
+      ],
+      "standard": "standards/asset-optimization.md",
+      "research": "docs/research/3d-asset-pipeline.md",
+      "skill_path": ".agents/skills/blender-game-asset-workflow/SKILL.md",
+      "guide_path": ".agents/skills/blender-game-asset-workflow/references/specialist-guide.md",
+      "verification": "Re-import exported GLB or inspect in target engine to check scale, normals, pivot, and clip names."
+    },
+    {
+      "id": "game-world-streaming",
+      "number": 59,
+      "title": "Game World Streaming",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "world streaming",
+          "chunk loading",
+          "open world browser",
+          "load unload chunks",
+          "tile streaming"
+        ],
+        "exclude": [
+          "single-screen puzzle",
+          "audio volume slider",
+          "SEO schema"
+        ]
+      },
+      "inputs": "World bounds, player max velocity, draw distance, target memory envelope, chunk asset layout.",
+      "outputs": "Chunk coordinator, hysteresis config, abort/dispose tests, traversal trace.",
+      "dependencies": [],
+      "optional": [
+        "progressive-game-loading",
+        "game-memory-resource-management",
+        "game-world-level-design"
+      ],
+      "standard": "standards/game-loading-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-world-streaming/SKILL.md",
+      "guide_path": ".agents/skills/game-world-streaming/references/specialist-guide.md",
+      "verification": "Drive rapidly across chunk borders back-and-forth confirming zero memory growth or duplicate meshes."
+    },
+    {
+      "id": "game-adaptive-quality",
+      "number": 60,
+      "title": "Game Adaptive Quality",
+      "version": "0.2.0",
+      "group": "J",
+      "category": "Advanced Graphics & Assets",
+      "status": "active",
+      "activation": {
+        "include": [
+          "adaptive quality",
+          "dynamic resolution",
+          "auto graphics tier",
+          "FPS scaler",
+          "quality settings"
+        ],
+        "exclude": [
+          "license generator",
+          "marketplace research",
+          "save backup"
+        ]
+      },
+      "inputs": "Frame-time budget targets, visual knobs allowed to adjust, minimum resolution floor, manual user override.",
+      "outputs": "Quality tier config, hysteresis scaler module, oscillation unit tests.",
+      "dependencies": [],
+      "optional": [
+        "browser-rendering-performance",
+        "mobile-cross-device-optimization",
+        "game-performance-profiling"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-adaptive-quality/SKILL.md",
+      "guide_path": ".agents/skills/game-adaptive-quality/references/specialist-guide.md",
+      "verification": "Simulate sustained slow/fast frame streams verifying cooldowns, floor clamping, and manual lock."
+    },
+    {
+      "id": "game-memory-resource-management",
+      "number": 61,
+      "title": "Game Memory & Resource Management",
+      "version": "0.2.0",
+      "group": "K",
+      "category": "Production Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "memory leak",
+          "dispose textures",
+          "RAM growth",
+          "crash on restart",
+          "resource cleanup",
+          "iOS Safari reload"
+        ],
+        "exclude": [
+          "core loop",
+          "SEO keywords",
+          "GitHub topics"
+        ]
+      },
+      "inputs": "Engine type, scene transitions, asset cache rules, audio/worker lifecycles.",
+      "outputs": "Ownership map, disposal helper wiring, repeated-cycle counter comparison report.",
+      "dependencies": [],
+      "optional": [
+        "browser-game-architecture",
+        "game-performance-profiling",
+        "game-world-streaming"
+      ],
+      "standard": "standards/memory-management-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-memory-resource-management/SKILL.md",
+      "guide_path": ".agents/skills/game-memory-resource-management/references/specialist-guide.md",
+      "verification": "Compare `textures`, `geometries`, `materials`, active listeners, and JS heap after cycle 2 vs cycle 12."
+    },
+    {
+      "id": "game-build-bundle-optimization",
+      "number": 62,
+      "title": "Game Build & Bundle Optimization",
+      "version": "0.2.0",
+      "group": "K",
+      "category": "Production Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "bundle size",
+          "tree shaking",
+          "minify build",
+          "code splitting",
+          "reduce JS size",
+          "vite build size"
+        ],
+        "exclude": [
+          "NPC AI",
+          "color contrast",
+          "car suspension"
+        ]
+      },
+      "inputs": "Bundler config, package.json, build output dir, initial JS budget profile.",
+      "outputs": "Before/after size JSON & Markdown delta report, cleaned bundler config.",
+      "dependencies": [],
+      "optional": [
+        "progressive-game-loading",
+        "game-package-validation",
+        "game-dependency-license-management"
+      ],
+      "standard": "standards/packaging-standard.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-build-bundle-optimization/SKILL.md",
+      "guide_path": ".agents/skills/game-build-bundle-optimization/references/specialist-guide.md",
+      "verification": "Re-run full build and smoke test after stripping imports to confirm zero missing runtime chunks."
+    },
+    {
+      "id": "game-debugging-diagnostics",
+      "number": 63,
+      "title": "Game Debugging & Diagnostics",
+      "version": "0.2.0",
+      "group": "K",
+      "category": "Production Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "debug bug",
+          "reproduce crash",
+          "blank canvas",
+          "root cause analysis",
+          "intermittent bug",
+          "fix exception"
+        ],
+        "exclude": [
+          "market research",
+          "thumbnail copy",
+          "initial GDD"
+        ]
+      },
+      "inputs": "Bug report, sanitized logs, failing revision, browser/device context, seed/input steps.",
+      "outputs": "Root-cause summary, minimal patch, regression test, cleaned diagnostics.",
+      "dependencies": [],
+      "optional": [
+        "game-qa-testing",
+        "game-replay-determinism",
+        "game-performance-profiling"
+      ],
+      "standard": "standards/testing-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-debugging-diagnostics/SKILL.md",
+      "guide_path": ".agents/skills/game-debugging-diagnostics/references/specialist-guide.md",
+      "verification": "Verify the new test fails before the fix and passes after."
+    },
+    {
+      "id": "game-replay-determinism",
+      "number": 64,
+      "title": "Game Replay & Determinism",
+      "version": "0.2.0",
+      "group": "K",
+      "category": "Production Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "deterministic",
+          "seeded random",
+          "input replay",
+          "reproducible bug",
+          "ghost car data"
+        ],
+        "exclude": [
+          "CSS layout",
+          "R2 CORS",
+          "game title brainstorming"
+        ]
+      },
+      "inputs": "Simulation state fields, random sources, floating-point tolerances, input recording frequency.",
+      "outputs": "Seeded simulation harness, replay serializer/player, determinism unit test.",
+      "dependencies": [],
+      "optional": [
+        "game-physics-simulation",
+        "game-debugging-diagnostics",
+        "racing-game-systems"
+      ],
+      "standard": "standards/physics-simulation-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-replay-determinism/SKILL.md",
+      "guide_path": ".agents/skills/game-replay-determinism/references/specialist-guide.md",
+      "verification": "Run identical seed + input tape twice confirming matching final state hash/score."
+    },
+    {
+      "id": "game-worker-parallelism",
+      "number": 65,
+      "title": "Game Worker Parallelism",
+      "version": "0.2.0",
+      "group": "K",
+      "category": "Production Engineering",
+      "status": "active",
+      "activation": {
+        "include": [
+          "Web Worker",
+          "OffscreenCanvas",
+          "main thread blocked",
+          "parallel generation",
+          "worker pool"
+        ],
+        "exclude": [
+          "UI button color",
+          "save JSON",
+          "SEO metadata"
+        ]
+      },
+      "inputs": "Measured main-thread bottleneck, data payload size, serialization frequency, fallback requirement.",
+      "outputs": "Worker protocol, transferable message schema, fallback path, before/after trace.",
+      "dependencies": [],
+      "optional": [
+        "browser-rendering-performance",
+        "game-ai-pathfinding",
+        "game-world-streaming"
+      ],
+      "standard": "standards/performance-engineering.md",
+      "research": "docs/research/browser-performance-engineering.md",
+      "skill_path": ".agents/skills/game-worker-parallelism/SKILL.md",
+      "guide_path": ".agents/skills/game-worker-parallelism/references/specialist-guide.md",
+      "verification": "Measure end-to-end latency including transfer time, plus worker teardown on scene restart."
+    },
+    {
+      "id": "game-package-validation",
+      "number": 66,
+      "title": "Game Package Validation",
+      "version": "0.2.0",
+      "group": "L",
+      "category": "Repository & Maintenance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "validate ZIP",
+          "broken game package",
+          "package game",
+          "relative paths",
+          "portable build",
+          "ZIP audit"
+        ],
+        "exclude": [
+          "art style",
+          "difficulty curve",
+          "vehicle suspension"
+        ]
+      },
+      "inputs": "Production build directory or candidate ZIP archive, allowed external origins (if any).",
+      "outputs": "Validated portable ZIP, SHA-256 manifest, static/nested-path audit report.",
+      "dependencies": [],
+      "optional": [
+        "kitway-platform-integration",
+        "game-build-bundle-optimization",
+        "game-release-auditor"
+      ],
+      "standard": "standards/packaging-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-package-validation/SKILL.md",
+      "guide_path": ".agents/skills/game-package-validation/references/specialist-guide.md",
+      "verification": "Verify extracted ZIP launches with zero 404s under `/nested/path/index.html`."
+    },
+    {
+      "id": "game-dependency-license-management",
+      "number": 67,
+      "title": "Dependency & License Management",
+      "version": "0.2.0",
+      "group": "L",
+      "category": "Repository & Maintenance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "license check",
+          "dependency audit",
+          "THIRD_PARTY_NOTICES",
+          "asset licenses",
+          "SPDX",
+          "open source license"
+        ],
+        "exclude": [
+          "camera lerp",
+          "particle physics",
+          "level layout"
+        ]
+      },
+      "inputs": "package.json, lockfiles, requirements files, asset manifest, distribution scope.",
+      "outputs": "Dependency/license inventory, updated notices file, flagged exceptions list.",
+      "dependencies": [],
+      "optional": [
+        "game-concept-originality",
+        "game-release-auditor",
+        "game-build-bundle-optimization"
+      ],
+      "standard": "standards/asset-provenance-standard.md",
+      "research": "docs/research/dependency-licensing.md",
+      "skill_path": ".agents/skills/game-dependency-license-management/SKILL.md",
+      "guide_path": ".agents/skills/game-dependency-license-management/references/specialist-guide.md",
+      "verification": "Ensure every bundled file/asset maps to an approved license entry or clear exception."
+    },
+    {
+      "id": "game-post-release-maintenance",
+      "number": 68,
+      "title": "Game Post-Release Maintenance",
+      "version": "0.2.0",
+      "group": "L",
+      "category": "Repository & Maintenance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "post-release",
+          "hotfix",
+          "triage bug",
+          "rollback version",
+          "maintenance plan",
+          "patch release"
+        ],
+        "exclude": [
+          "initial concept brainstorm",
+          "brand new engine choice"
+        ]
+      },
+      "inputs": "Live release manifest, bug reports, previous archived version, change request.",
+      "outputs": "Triage summary, minimal patch plan, release note, rollback verification checklist.",
+      "dependencies": [],
+      "optional": [
+        "game-debugging-diagnostics",
+        "game-release-auditor",
+        "cloudflare-game-deployment"
+      ],
+      "standard": "standards/deployment-rollback-standard.md",
+      "research": "docs/research/testing-and-benchmarking.md",
+      "skill_path": ".agents/skills/game-post-release-maintenance/SKILL.md",
+      "guide_path": ".agents/skills/game-post-release-maintenance/references/specialist-guide.md",
+      "verification": "Confirm rollback to previous version path works cleanly in staging/manifest checks."
+    },
+    {
+      "id": "gameforge-skill-authoring",
+      "number": 69,
+      "title": "GameForge Skill Authoring",
+      "version": "0.2.0",
+      "group": "L",
+      "category": "Repository & Maintenance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "create skill",
+          "edit skill",
+          "update SKILL.md",
+          "invalid skill metadata",
+          "author Agent Skill",
+          "deprecate skill"
+        ],
+        "exclude": [
+          "build 2D puzzle",
+          "vehicle steering",
+          "R2 caching"
+        ]
+      },
+      "inputs": "Skill purpose, distinct scope (check overlap with existing 70), spec rules, standards links.",
+      "outputs": "Canonical skill dir, specialist guide, registry entry, 3 eval scenarios, passing validation.",
+      "dependencies": [],
+      "optional": [
+        "gameforge-orchestrator",
+        "gameforge-research-maintenance",
+        "game-qa-testing"
+      ],
+      "standard": "standards/skill-authoring-standard.md",
+      "research": "docs/research/agent-skills-standard.md",
+      "skill_path": ".agents/skills/gameforge-skill-authoring/SKILL.md",
+      "guide_path": ".agents/skills/gameforge-skill-authoring/references/specialist-guide.md",
+      "verification": "Ensure frontmatter parses cleanly, all relative links resolve, and zero placeholder terms remain."
+    },
+    {
+      "id": "gameforge-research-maintenance",
+      "number": 70,
+      "title": "GameForge Research Maintenance",
+      "version": "0.2.0",
+      "group": "L",
+      "category": "Repository & Maintenance",
+      "status": "active",
+      "activation": {
+        "include": [
+          "update research",
+          "stale documentation",
+          "source freshness",
+          "check deprecated APIs",
+          "review sources"
+        ],
+        "exclude": [
+          "arcade jump height",
+          "sprite atlas padding",
+          "ZIP root check"
+        ]
+      },
+      "inputs": "docs/research/sources.json, review policy intervals, official upstream release notes.",
+      "outputs": "Freshness report, updated sources.json, research-changelog entry, deprecation notices.",
+      "dependencies": [],
+      "optional": [
+        "gameforge-skill-authoring",
+        "browser-game-engine-selector",
+        "browser-compatibility-testing"
+      ],
+      "standard": "standards/skill-authoring-standard.md",
+      "research": "docs/research/research-methodology.md",
+      "skill_path": ".agents/skills/gameforge-research-maintenance/SKILL.md",
+      "guide_path": ".agents/skills/gameforge-research-maintenance/references/specialist-guide.md",
+      "verification": "Confirm all source records conform to schemas/research-source.schema.json and link properly."
+    }
+  ]
+}

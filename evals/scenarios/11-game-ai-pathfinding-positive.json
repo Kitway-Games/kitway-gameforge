@@ -1,0 +1,27 @@
+{
+  "id": "GF-011-POS",
+  "type": "positive-trigger",
+  "skill": "game-ai-pathfinding",
+  "request": "Help me with NPC AI for an original Kitway browser game project: Create scalable NPC behavior, traffic systems, A* / navmesh pathfinding, and distance-throttled decision loops.",
+  "required_skills": [
+    "game-ai-pathfinding"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Model navigation graph, grid, road lanes, or navmesh separately from visual meshes.",
+    "Implement explicit FSM states with clear enter/update/exit transitions and timers.",
+    "Budget pathfinding requests per frame via queue and cache valid paths until invalidated.",
+    "Apply staggered AI update frequencies by distance/visibility (e.g., 30-60Hz near, 2-5Hz far).",
+    "Add stuck detection, yield rules for intersections, and bounded retry recovery."
+  ],
+  "required_outputs": "Navigation data builder, AI controllers, unstuck/recovery logic, update-cost profile.",
+  "verification": "Test unreachable goals, deadlocked traffic intersections, and max-population stress scenarios.",
+  "failure_conditions": [
+    "Transition stalled agents cleanly to wait/reroute/despawn instead of infinite per-frame replanning.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

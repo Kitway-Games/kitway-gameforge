@@ -1,0 +1,27 @@
+{
+  "id": "GF-048-POS",
+  "type": "positive-trigger",
+  "skill": "game-progression-balancing",
+  "request": "Help me with difficulty curve for an original Kitway browser game project: Design smooth difficulty curves, pacing beats, unlock cadence, star ratings, and tunable data tables free of unwinnable spikes.",
+  "required_skills": [
+    "game-progression-balancing"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Introduce one mechanic or twist at a time (Teach -> Practice -> Combine -> Test).",
+    "Alternate tension peaks with brief breathing/reward moments.",
+    "Set reachable 1-star pass thresholds with rewarding optional 2-3 star mastery targets.",
+    "Validate level solvability bounds against worst-case player speed/resources.",
+    "Record tuning hypotheses and revise using real playtest completion rates."
+  ],
+  "required_outputs": "Externalized balance JSON, difficulty progression table, solvability check notes.",
+  "verification": "Test level 1 completion without upgrades and confirm final challenge stays fair without bugs.",
+  "failure_conditions": [
+    "Insert dynamic assist/checkpoints where repeated failures cluster unexpectedly.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

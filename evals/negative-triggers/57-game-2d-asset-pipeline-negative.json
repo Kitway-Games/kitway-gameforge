@@ -1,0 +1,20 @@
+{
+  "id": "GF-057-NEG",
+  "type": "negative-trigger",
+  "skill": "game-2d-asset-pipeline",
+  "request": "I only need help with: GLB Meshopt. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-2d-asset-pipeline"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-2d-asset-pipeline."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-2d-asset-pipeline was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-2d-asset-pipeline.",
+    "Modifies unrelated game systems."
+  ]
+}

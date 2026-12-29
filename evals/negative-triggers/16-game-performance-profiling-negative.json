@@ -1,0 +1,20 @@
+{
+  "id": "GF-016-NEG",
+  "type": "negative-trigger",
+  "skill": "game-performance-profiling",
+  "request": "I only need help with: create story lore. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-performance-profiling"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-performance-profiling."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-performance-profiling was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-performance-profiling.",
+    "Modifies unrelated game systems."
+  ]
+}

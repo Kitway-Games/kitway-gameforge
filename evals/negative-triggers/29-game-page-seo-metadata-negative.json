@@ -1,0 +1,20 @@
+{
+  "id": "GF-029-NEG",
+  "type": "negative-trigger",
+  "skill": "game-page-seo-metadata",
+  "request": "I only need help with: vehicle physics. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate game-page-seo-metadata."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm game-page-seo-metadata was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates game-page-seo-metadata.",
+    "Modifies unrelated game systems."
+  ]
+}

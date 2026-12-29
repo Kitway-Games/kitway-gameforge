@@ -1,0 +1,27 @@
+{
+  "id": "GF-066-POS",
+  "type": "positive-trigger",
+  "skill": "game-package-validation",
+  "request": "Help me with validate ZIP for an original Kitway browser game project: Validate standalone HTML5 game builds and ZIP archives for root index.html, relative paths, forbidden files, and offline portability.",
+  "required_skills": [
+    "game-package-validation"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Confirm `index.html` resides directly at archive/build root (not double-nested folder).",
+    "Scan HTML/CSS/glTF/JS static references via check_relative_paths.py & check_external_resources.py.",
+    "Flag oversized assets, missing files, suspicious extensions, and hidden dotfiles.",
+    "Extract to a clean temp directory and test serving under a nested subdirectory path.",
+    "Produce build manifest with SHA-256 hashes and exact file byte inventory."
+  ],
+  "required_outputs": "Validated portable ZIP, SHA-256 manifest, static/nested-path audit report.",
+  "verification": "Verify extracted ZIP launches with zero 404s under `/nested/path/index.html`.",
+  "failure_conditions": [
+    "Fail packaging cleanly with explicit violating file list; never silently strip broken files.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

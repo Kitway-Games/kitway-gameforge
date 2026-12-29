@@ -1,0 +1,20 @@
+{
+  "id": "GF-008-NEG",
+  "type": "negative-trigger",
+  "skill": "3d-browser-game-development",
+  "request": "I only need help with: 2D match-3. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "3d-browser-game-development"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate 3d-browser-game-development."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm 3d-browser-game-development was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates 3d-browser-game-development.",
+    "Modifies unrelated game systems."
+  ]
+}

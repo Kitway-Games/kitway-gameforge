@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "assets/hero.glb",
+      "creator": "Kitway Games Studio",
+      "source": "original-in-house",
+      "license": "Apache-2.0",
+      "permission_basis": "first-party-creation",
+      "modified": false,
+      "redistribution_allowed": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-037-POS",
+  "type": "positive-trigger",
+  "skill": "webgl-webgpu-engineering",
+  "request": "Help me with WebGPU for an original Kitway browser game project: Manage graphics backend selection, capability detection, shader compilation stutters, context/device loss recovery, and GPU limits.",
+  "required_skills": [
+    "webgl-webgpu-engineering"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Feature-detect `navigator.gpu` + adapter/device request inside try/catch before WebGPU init.",
+    "Register `webglcontextlost` (preventDefault) and `webglcontextrestored` handlers on every canvas.",
+    "Pre-compile/warm up critical shaders during loading so first combat/camera turn doesn't hitch.",
+    "Respect `MAX_TEXTURE_SIZE`, `MAX_VERTEX_UNIFORM_VECTORS`, and mobile half-float render target limits.",
+    "Document precision qualifiers (`highp`/`mediump`) for mobile shader compatibility."
+  ],
+  "required_outputs": "Capability probe module, fallback matrix, context-loss test plan.",
+  "verification": "Simulate context loss via `WEBGL_lose_context` extension and confirm graceful pause/recovery.",
+  "failure_conditions": [
+    "Never show a permanent black screen if WebGPU adapter or WebGL2 fails; fall back or explain clearly.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

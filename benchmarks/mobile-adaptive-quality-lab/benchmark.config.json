@@ -1,0 +1,8 @@
+{
+  "benchmark_id": "mobile-adaptive-quality-lab",
+  "title": "Mobile Adaptive Quality Lab",
+  "status": "runnable-local-lab",
+  "baseline_recorded": false,
+  "requires_engine_install": false,
+  "entry": "run.py"
+}

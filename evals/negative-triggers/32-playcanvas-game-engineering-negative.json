@@ -1,0 +1,20 @@
+{
+  "id": "GF-032-NEG",
+  "type": "negative-trigger",
+  "skill": "playcanvas-game-engineering",
+  "request": "I only need help with: Phaser Arcade. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "playcanvas-game-engineering"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate playcanvas-game-engineering."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm playcanvas-game-engineering was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates playcanvas-game-engineering.",
+    "Modifies unrelated game systems."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "GF-062-POS",
+  "type": "positive-trigger",
+  "skill": "game-build-bundle-optimization",
+  "request": "Help me with bundle size for an original Kitway browser game project: Minimize JavaScript/WASM/CSS initial transfer via tree-shaking, code splitting, dependency audits, and reproducible production builds.",
+  "required_skills": [
+    "game-build-bundle-optimization"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Run scripts/packaging/analyze_build_size.py to capture initial baseline JSON.",
+    "Check for duplicate bundled libraries (e.g., two engine copies or whole lodash/debug inspectors).",
+    "Replace barrel `import *` with targeted ES imports where supported.",
+    "Split optional level chunks, debug overlays, and heavy decoders into lazy dynamic imports.",
+    "Verify source maps are excluded from public portable ZIPs unless explicitly requested."
+  ],
+  "required_outputs": "Before/after size JSON & Markdown delta report, cleaned bundler config.",
+  "verification": "Re-run full build and smoke test after stripping imports to confirm zero missing runtime chunks.",
+  "failure_conditions": [
+    "Retain committed lockfile and reproducible build flags; document any un-tree-shakeable engine floor.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

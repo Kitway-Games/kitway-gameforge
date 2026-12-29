@@ -1,0 +1,20 @@
+{
+  "id": "GF-007-NEG",
+  "type": "negative-trigger",
+  "skill": "2d-html5-game-development",
+  "request": "I only need help with: 3D skeletal rig. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "2d-html5-game-development"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate 2d-html5-game-development."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm 2d-html5-game-development was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates 2d-html5-game-development.",
+    "Modifies unrelated game systems."
+  ]
+}

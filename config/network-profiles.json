@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "note": "Synthetic test conditions only.",
+  "profiles": {
+    "constrained": {
+      "download_mbps": 1.5,
+      "latency_ms": 300
+    },
+    "limited-mobile": {
+      "download_mbps": 4.0,
+      "latency_ms": 150
+    },
+    "typical-mobile": {
+      "download_mbps": 10.0,
+      "latency_ms": 80
+    },
+    "fast": {
+      "download_mbps": 30.0,
+      "latency_ms": 30
+    },
+    "local": {
+      "download_mbps": null,
+      "latency_ms": 0
+    }
+  }
+}

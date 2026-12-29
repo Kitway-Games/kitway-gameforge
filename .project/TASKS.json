@@ -1,0 +1,32 @@
+{
+  "repository": "kitway-gameforge",
+  "version": "0.1.0",
+  "updated_at": "2026-12-28",
+  "phases": [
+    { "id": "P01", "title": "Environment, Spec Audit, and Repository Skeleton", "status": "done" },
+    { "id": "P02", "title": "Core Configs, Metadata, LICENSE, and Root Docs", "status": "done" },
+    { "id": "P03", "title": "70 Canonical Agent Skills (.agents/skills/)", "status": "done" },
+    { "id": "P04", "title": "Engineering Standards (30 docs)", "status": "done" },
+    { "id": "P05", "title": "Engine Knowledge Packs (10 engines)", "status": "done" },
+    { "id": "P06", "title": "Shared Domain Knowledge Guides (14 guides)", "status": "done" },
+    { "id": "P07", "title": "Genre & Architecture Blueprints (30 blueprints)", "status": "done" },
+    { "id": "P08", "title": "Reusable Strict TypeScript Modules (30 files, 5 test suites)", "status": "done" },
+    { "id": "P09", "title": "12 Playable Zero-Dependency HTML5 Canvas Game Templates", "status": "done", "evidence": "validate_templates.py + node --check + 12/12 headless Chromium smoke checks (0 errors)" },
+    { "id": "P10", "title": "Asset Pipeline Docs, Manifest Validation, and GLB/glTF Tools", "status": "done" },
+    { "id": "P11", "title": "Automation Scripts (37 Python scripts) & Unified GameForge CLI", "status": "done" },
+    { "id": "P12", "title": "12 Draft 2020-12 JSON Schemas + Positive/Negative Fixtures (12 files)", "status": "done" },
+    { "id": "P13", "title": "Benchmarks (6 runnable zero-dependency labs; 6 methodology configs)", "status": "partial", "note": "6 runnable labs pass locally; engine-specific GPU/FPS baselines require real hardware and installed engines" },
+    { "id": "P14", "title": "Performance Measurement, Analysis, Comparison & Budget Tools", "status": "done", "note": "Tooling verified; physical device measurements NOT VERIFIED" },
+    { "id": "P15", "title": "Automated Testing (19 Python unit tests + 20 TS/Node tests)", "status": "done" },
+    { "id": "P16", "title": "AI Skill Evaluation Scenarios (224 scenarios + routing evaluator)", "status": "partial", "note": "Static coverage & routing harness pass; live multi-model LLM behavioral evals NOT VERIFIED" },
+    { "id": "P17", "title": "Research Docs & Source Freshness Registry (14 docs + sources.json)", "status": "done" },
+    { "id": "P18", "title": "Architecture Decision Records (10 ADRs)", "status": "done" },
+    { "id": "P19", "title": "Multi-Agent Integration Guides (7 integrations)", "status": "done" },
+    { "id": "P20", "title": "Prompt Library & Ordering Guide (prompts/01..06)", "status": "done" },
+    { "id": "P21", "title": "GitHub Actions Workflows (11 safety-validated workflows)", "status": "done", "note": "Local static safety checks PASS; remote GitHub Actions execution NOT VERIFIED until pushed" },
+    { "id": "P22", "title": "Documentation, Status Reports, and File Tree", "status": "done" },
+    { "id": "P23", "title": "Local Validation, Template Browser Smoke & Preview UI Build", "status": "done" },
+    { "id": "P24", "title": "GitHub Publishing Preparation (no live push performed)", "status": "done", "note": "Remote push and repository creation require owner action" },
+    { "id": "P25", "title": "Final Honest Audit & Checkpoint Sync", "status": "done" }
+  ]
+}

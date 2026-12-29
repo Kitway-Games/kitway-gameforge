@@ -1,0 +1,27 @@
+{
+  "id": "GF-052-POS",
+  "type": "positive-trigger",
+  "skill": "game-playtesting-research",
+  "request": "Help me with playtest for an original Kitway browser game project: Plan structured human playtesting sessions, record unbiased observations, triage friction points, and drive iterative fixes.",
+  "required_skills": [
+    "game-playtesting-research"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Define 3-5 neutral tasks (start, complete goal, pause/adjust audio, retry).",
+    "Instruct facilitators NOT to explain controls during initial unassisted attempt.",
+    "Log exact timestamps of confusion, accidental death, missed signifiers, and delight.",
+    "Group findings by severity: Blocking -> High Friction -> Tuning -> Polish.",
+    "Convert verified issues into concrete backlog fixes and re-test."
+  ],
+  "required_outputs": "Neutral playtest protocol, observation log template, prioritized triage summary.",
+  "verification": "Ensure every recommended change links back to an observed friction event rather than opinion.",
+  "failure_conditions": [
+    "Flag missing external human playtests honestly as NOT VERIFIED.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

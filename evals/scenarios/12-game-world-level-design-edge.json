@@ -1,0 +1,21 @@
+{
+  "id": "GF-012-EDGE",
+  "type": "edge-case",
+  "skill": "game-world-level-design",
+  "request": "Handle level design when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "game-world-level-design"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Core verbs, traversal speed, progression curve, target world size, asset kit.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Reject invalid generated seeds and fall back to a verified default seed."
+  ]
+}

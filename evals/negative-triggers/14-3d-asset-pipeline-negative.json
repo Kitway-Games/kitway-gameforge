@@ -1,0 +1,20 @@
+{
+  "id": "GF-014-NEG",
+  "type": "negative-trigger",
+  "skill": "3d-asset-pipeline",
+  "request": "I only need help with: 2D sprite sheet. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "3d-asset-pipeline"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate 3d-asset-pipeline."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm 3d-asset-pipeline was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates 3d-asset-pipeline.",
+    "Modifies unrelated game systems."
+  ]
+}

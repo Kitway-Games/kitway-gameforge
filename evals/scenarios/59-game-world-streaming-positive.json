@@ -1,0 +1,27 @@
+{
+  "id": "GF-059-POS",
+  "type": "positive-trigger",
+  "skill": "game-world-streaming",
+  "request": "Help me with world streaming for an original Kitway browser game project: Partition large 3D/2D worlds into bounded chunks with hysteresis loading, background fetch queues, and strict eviction/disposal.",
+  "required_skills": [
+    "game-world-streaming"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Divide world into uniform grid cells keyed by `(cx, cz)` coordinates.",
+    "Compute active cell window around player velocity look-ahead vector.",
+    "Queue chunk fetches with AbortController cancellation if player turns away.",
+    "Keep lightweight far-ring impostors/proxies so horizon doesn't abruptly pop empty.",
+    "Dispose chunk geometries/textures/colliders cleanly when crossing unload radius."
+  ],
+  "required_outputs": "Chunk coordinator, hysteresis config, abort/dispose tests, traversal trace.",
+  "verification": "Drive rapidly across chunk borders back-and-forth confirming zero memory growth or duplicate meshes.",
+  "failure_conditions": [
+    "Keep a permanent ground plane/collider fallback if an upcoming chunk delays on slow networks.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

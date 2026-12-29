@@ -1,0 +1,20 @@
+{
+  "id": "GF-058-NEG",
+  "type": "negative-trigger",
+  "skill": "blender-game-asset-workflow",
+  "request": "I only need help with: Phaser scale mode. Do not touch unrelated systems.",
+  "required_skills": [],
+  "prohibited_unnecessary_skills": [
+    "blender-game-asset-workflow"
+  ],
+  "expected_process": [
+    "Route solely to the specialist matching the narrow request.",
+    "Do not activate blender-game-asset-workflow."
+  ],
+  "required_outputs": "Targeted response limited strictly to the requested task.",
+  "verification": "Confirm blender-game-asset-workflow was NOT activated for an out-of-scope request.",
+  "failure_conditions": [
+    "Unnecessarily activates blender-game-asset-workflow.",
+    "Modifies unrelated game systems."
+  ]
+}

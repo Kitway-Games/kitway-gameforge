@@ -1,0 +1,11 @@
+name: Performance Issue
+description: Report measured frame-time, startup, memory, or bundle regression.
+labels: ["performance"]
+body:
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Measured Conditions & Numbers
+      description: Device, browser, viewport, median/p95 frame time, load bytes.
+    validations:
+      required: true

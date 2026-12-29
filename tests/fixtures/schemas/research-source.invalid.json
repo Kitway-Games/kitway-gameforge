@@ -1,0 +1,10 @@
+{
+  "id": "bad-source",
+  "title": "Invalid URL Source",
+  "url": "ftp://example.com/file",
+  "publisher": "Example",
+  "category": "engine",
+  "reviewed_on": "2026-12-28",
+  "next_review": "2027-03-28",
+  "review_status": "pending"
+}

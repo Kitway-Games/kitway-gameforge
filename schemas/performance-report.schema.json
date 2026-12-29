@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kitwaygames.com/schemas/performance-report.schema.json",
+  "title": "Performance Report",
+  "type": "object",
+  "required": [
+    "device",
+    "browser",
+    "conditions",
+    "frame_ms"
+  ],
+  "properties": {
+    "device": {
+      "type": "string"
+    },
+    "browser": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "string"
+    },
+    "frame_ms": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      }
+    },
+    "load_ms": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "playable_ms": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "gpu_time_ms": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  }
+}

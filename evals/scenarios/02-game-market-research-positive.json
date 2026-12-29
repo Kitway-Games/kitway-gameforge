@@ -1,0 +1,27 @@
+{
+  "id": "GF-002-POS",
+  "type": "positive-trigger",
+  "skill": "game-market-research",
+  "request": "Help me with market research for an original Kitway browser game project: Analyze browser game genres, player expectations, session lengths, and public competitor mechanics without inventing metrics.",
+  "required_skills": [
+    "game-market-research"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Define the exact audience, device split (mobile vs desktop), and target session length.",
+    "Inspect publicly accessible comparable games and record URLs plus observation dates.",
+    "Break down onboarding time, controls, core loop clarity, visual style, and friction points.",
+    "Identify realistic differentiation opportunities within browser constraints.",
+    "Estimate technical feasibility against Kitway performance profiles."
+  ],
+  "required_outputs": "Dated competitor matrix, opportunity thesis, feasibility risks, explicit unknowns.",
+  "verification": "Trace every quantitative claim to a dated public source; confirm no guessed metrics appear.",
+  "failure_conditions": [
+    "Remove unsupported statistics and explicitly flag unavailable market data as unknown.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

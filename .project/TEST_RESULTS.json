@@ -1,0 +1,108 @@
+{
+  "updated_at": "2026-12-28",
+  "environment": {
+    "os": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "node": "v22.24.0",
+    "browser_tool": "playwright-cli (headless chromium)"
+  },
+  "executed_checks": [
+    {
+      "name": "validate_templates.py",
+      "status": "PASS",
+      "detail": "12/12 templates have real game.js, valid manifests, and pass node --check"
+    },
+    {
+      "name": "validate_frontmatter.py",
+      "status": "PASS",
+      "detail": "70/70 SKILL.md frontmatter blocks valid"
+    },
+    {
+      "name": "validate_references.py",
+      "status": "PASS",
+      "detail": "387 Markdown files checked, 0 broken local links"
+    },
+    {
+      "name": "validate_registry.py",
+      "status": "PASS",
+      "detail": "skills-registry.json and inventory.json match .agents/skills/"
+    },
+    {
+      "name": "validate_schemas.py",
+      "status": "PASS",
+      "detail": "12 Draft 2020-12 schemas and repository instances pass (exclusiveMinimum/Maximum enforced)"
+    },
+    {
+      "name": "validate_workflows.py",
+      "status": "PASS",
+      "detail": "11/11 GitHub Actions workflows pass safety/structure rules"
+    },
+    {
+      "name": "validate_repository.py",
+      "status": "PASS",
+      "detail": "Static checks, Python compileall, and unit tests pass"
+    },
+    {
+      "name": "python unittest discover -s tests",
+      "status": "PASS",
+      "detail": "Ran 19 tests in 1.354s \u2014 OK"
+    },
+    {
+      "name": "npx tsx --test modules/**/*.test.ts src/game/tideSparks.test.ts",
+      "status": "PASS",
+      "detail": "20/20 tests pass (0 fail, 849.79ms)"
+    },
+    {
+      "name": "benchmarks/physics-simulation-lab/run.py",
+      "status": "PASS",
+      "detail": "400 bodies, 5 steps, naive 33.039ms vs spatial hash 3.119ms (10.59x), exact_match=true"
+    },
+    {
+      "name": "benchmarks/memory-lifecycle-lab/run.py",
+      "status": "PASS",
+      "detail": "200 cycles, 3200 created/disposed, 0 leaked handles"
+    },
+    {
+      "name": "benchmarks/world-streaming-lab/run.py",
+      "status": "PASS",
+      "detail": "12x12 grid, max_active_chunks=9, 364 loads/unloads, 0 leaked"
+    },
+    {
+      "name": "benchmarks/mobile-adaptive-quality-lab/run.py",
+      "status": "PASS",
+      "detail": "30 synthetic frames, cooldown=4, 4 switches, final_tier=high"
+    },
+    {
+      "name": "playwright-cli template smoke checks (12/12 templates)",
+      "status": "PASS",
+      "detail": "All 12 report ready=true, window.gameState function, canvasCount=1, 0 console errors, 0 warnings"
+    },
+    {
+      "name": "skill-quality-review-audit",
+      "status": "PASS",
+      "detail": "70/70 skills upgraded to v0.2.0 with concrete examples, deep distinct specialist-guide.md docs, 0 broken plain-text paths, 0 echoed reference tables"
+    }
+  ],
+  "not_verified": [
+    {
+      "name": "physical_device_qa",
+      "status": "NOT VERIFIED",
+      "reason": "No physical iOS/Android/desktop GPU hardware in container"
+    },
+    {
+      "name": "remote_github_actions",
+      "status": "NOT VERIFIED",
+      "reason": "Repository has not been pushed to GitHub"
+    },
+    {
+      "name": "live_llm_behavioral_evals",
+      "status": "NOT VERIFIED",
+      "reason": "Requires external LLM API credentials and billing"
+    },
+    {
+      "name": "engine_hardware_benchmarks",
+      "status": "NOT VERIFIED",
+      "reason": "Engine-specific labs (babylon/phaser/pixijs/playcanvas/threejs/loading) remain methodology-and-config with baseline_recorded=false"
+    }
+  ]
+}

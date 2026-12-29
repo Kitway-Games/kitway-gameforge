@@ -1,0 +1,27 @@
+{
+  "id": "GF-003-POS",
+  "type": "positive-trigger",
+  "skill": "game-concept-originality",
+  "request": "Help me with original concept for an original Kitway browser game project: Design original game identities, rules, environments, and verified asset-rights records free of copied IP.",
+  "required_skills": [
+    "game-concept-originality"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Strip reference inspirations down to abstract verbs and player goals.",
+    "Invent a distinct theme, title, visual palette, world rules, and progression twist.",
+    "Flag risky title similarities for formal trademark search before commercial launch.",
+    "Require creator, source URL, license, modification status, and redistribution basis for every external asset.",
+    "Quarantine any asset with ambiguous or non-commercial licensing."
+  ],
+  "required_outputs": "Original concept brief, differentiation table, asset provenance manifest.",
+  "verification": "Verify every production asset has documented permission and zero copied brand elements remain.",
+  "failure_conditions": [
+    "Reject disputed or unverified assets immediately and substitute original procedural or cleared alternatives.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

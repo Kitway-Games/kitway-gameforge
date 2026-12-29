@@ -1,0 +1,27 @@
+{
+  "id": "GF-057-POS",
+  "type": "positive-trigger",
+  "skill": "game-2d-asset-pipeline",
+  "request": "Help me with sprite sheet for an original Kitway browser game project: Prepare crisp, compact sprite sheets, texture atlases, WebP/AVIF/PNG assets, SVG icons, and bitmap fonts for fast 2D loading.",
+  "required_skills": [
+    "game-2d-asset-pipeline"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Audit raw 2D dimensions against actual maximum on-screen rendered pixel size.",
+    "Pack related sprites per scene into power-of-two atlases (e.g., 1024x1024 or 2048x2048 max).",
+    "Compare lossless PNG vs WebP (and SVG for crisp icons) with transparency check.",
+    "Generate crisp alpha-bleed edges and matching JSON frame coordinates.",
+    "Track provenance and license per source file in the asset manifest."
+  ],
+  "required_outputs": "Packed atlases, compressed delivery variants, before/after byte report, manifest updates.",
+  "verification": "Inspect zoomed sprites for seam halos, bleeding edges, and blurry mip transitions.",
+  "failure_conditions": [
+    "Keep source PSD/SVG/PNG masters separate outside dist/; revert lossy format if banding appears.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}

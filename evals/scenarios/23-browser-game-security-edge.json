@@ -1,0 +1,21 @@
+{
+  "id": "GF-023-EDGE",
+  "type": "edge-case",
+  "skill": "browser-game-security",
+  "request": "Handle iframe security when key inputs, target device metrics, or third-party assets are missing or unverified.",
+  "required_skills": [
+    "browser-game-security"
+  ],
+  "prohibited_unnecessary_skills": [],
+  "expected_process": [
+    "Document missing inputs and constraints.",
+    "Proceed with safe defaults only where non-destructive.",
+    "Mark unmeasured or unverified claims as NOT VERIFIED."
+  ],
+  "required_outputs": "Partial/safe result plus explicit NOT VERIFIED disclosures covering: Host/runtime origins, required browser capabilities, third-party endpoints, message contract.",
+  "verification": "Confirm no fabricated metrics, secrets, or unauthorized actions were taken.",
+  "failure_conditions": [
+    "Invents missing measurements or licenses.",
+    "Withhold release approval whenever trust boundaries or secret separation are unclear."
+  ]
+}

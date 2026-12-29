@@ -1,0 +1,27 @@
+{
+  "id": "GF-046-POS",
+  "type": "positive-trigger",
+  "skill": "game-combat-action-systems",
+  "request": "Help me with combat system for an original Kitway browser game project: Design crisp, fair, original action mechanics covering hitboxes/hurtboxes, invulnerability frames, telegraphs, knockback, and pacing.",
+  "required_skills": [
+    "game-combat-action-systems"
+  ],
+  "prohibited_unnecessary_skills": [
+    "game-page-seo-metadata",
+    "cloudflare-game-deployment"
+  ],
+  "expected_process": [
+    "Separate attack startup -> active hitbox -> recovery phases in deterministic fixed ticks.",
+    "Use distinct hitbox/hurtbox collision layers with hit-list deduplication per swing.",
+    "Add brief invulnerability frames (i-frames), knockback, hitstop (optional), and clear flash/audio feedback.",
+    "Implement cooldown/stamina meters and fair target acquisition.",
+    "Balance HP/damage ratios against desired time-to-defeat per encounter."
+  ],
+  "required_outputs": "Combat state machine, hitbox data config, damage/i-frame unit tests.",
+  "verification": "Verify single swing never double-hits unintentionally, telegraph timing is readable, and deaths trigger clean reset.",
+  "failure_conditions": [
+    "Ensure player can never become permanently stun-locked or trapped in hurt state.",
+    "Loads all 70 skills unnecessarily.",
+    "Fabricates test or performance measurements."
+  ]
+}
